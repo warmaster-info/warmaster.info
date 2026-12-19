@@ -38,6 +38,7 @@ jobs:
         ./antora-translations
         npx antora antora-playbook_en.yml
         npx antora antora-playbook_fr.yml
+        npx antora antora-playbook_es.yml
     - name: Duplicate English index page as home page and set favicon
       run: |
         sed 's/<head>/<head><base href=".\/en\/">/' < ./output/en/index.html > ./output/index.html

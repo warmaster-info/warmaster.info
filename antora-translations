@@ -22,7 +22,7 @@ echo -e "${RED}Updating translations.${NC}"
 echo -e " ${RED}                    ${NC}"
 echo
 
-languages=${1:-fr}
+languages=${1:-fr es}
 
 branch=$(git branch --show-current)
 if [[ $branch != "main" ]]; then

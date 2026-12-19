@@ -1,0 +1,42 @@
+site:
+  url: https://warmaster.info/es
+  title: Warmaster Revolution
+  start_page: ROOT::index.adoc
+  keys:
+    language: es
+content:
+  edit_url: ~
+  sources:
+    - url: .
+      start_path: ./es/home
+      branches: HEAD
+    - url: .
+      start_path: ./es/revolution
+      branches: HEAD
+output:
+  clean: false
+  dir: ./output/es
+runtime:
+  fetch: true
+  cache_dir: ./cache
+ui:
+  bundle:
+    url: https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/HEAD/raw/build/ui-bundle.zip?job=bundle-stable
+    snapshot: true
+  supplemental_files: ./supplemental_ui
+urls:
+  html_extension_style: drop
+asciidoc:
+  attributes:
+    idprefix: ''
+    idseparator: '-'
+    xrefstyle: short
+    page-pagination: yes
+    page-toctitle: 'Page contents'
+    language: es
+    null: ␀
+antora:
+  extensions:
+  - require: '@antora/lunr-extension'
+    index_latest_only: true
+    languages: [es]
