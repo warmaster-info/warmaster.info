@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title ====
@@ -43,8 +43,8 @@ msgstr ""
 msgid ""
 "This Questions and Answers section is a compilations of general questions "
 "from https://www.wm-revolution.com/articles/wm-journal.html[_Warmaster "
-"Journal_] issues https://drive.google.com/file/"
-"d/1qqcirXOqV8xs74O8Z2m6De4Mohed450I/view[_2024_], https://drive.google.com/"
+"Journal_] issues https://drive.google.com/file/d/"
+"1qqcirXOqV8xs74O8Z2m6De4Mohed450I/view[_2024_], https://drive.google.com/"
 "file/d/1xiKY7KI2OqyHFE8evy-OEqz3LMUgQkt6/view[_2025_] and other sources as "
 "noted."
 msgstr ""
@@ -322,8 +322,8 @@ msgstr ""
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:111
 msgid ""
 "→ Rulebook: xref:command.adoc#sequence-of-movement[Command – Sequence of "
-"movement] (xref:command.adoc#initiative-charge-1[Figure 1], xref:command."
-"adoc#initiative-charge-2[Figure 2])."
+"movement] (xref:command.adoc#initiative-charge-1[Figure 1], "
+"xref:command.adoc#initiative-charge-2[Figure 2])."
 msgstr ""
 
 #. type: Title ===
@@ -546,8 +546,8 @@ msgstr ""
 msgid ""
 "Once the character has been displaced, the enemy unit may continue its move "
 "if possible. Remember that a flying unit that is moved via an order to "
-"displace a character has landed, so cannot continue moving without an [."
-"edit]#additional# order."
+"displace a character has landed, so cannot continue moving without an "
+"[.edit]#additional# order."
 msgstr ""
 
 #. type: Plain text
@@ -581,8 +581,8 @@ msgstr ""
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:261
 msgid ""
 "→ Rulebook: xref:movement.adoc#the-charge-move[Movement – The charge move], "
-"xref:movement.adoc#forming-a-battle-line[Forming a battle line], xref:"
-"movement.adoc#contact-with-other-enemy[Contact with other enemy]"
+"xref:movement.adoc#forming-a-battle-line[Forming a battle line], "
+"xref:movement.adoc#contact-with-other-enemy[Contact with other enemy]"
 msgstr ""
 
 #. type: Plain text
@@ -657,10 +657,11 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:337
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:31
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:143
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:176
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:184
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:24
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:33
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:145
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:178
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:186
 msgid "Yes."
 msgstr ""
 
@@ -699,7 +700,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:352
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:116
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:118
 msgid "No."
 msgstr ""
 
@@ -744,8 +745,9 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:376
 msgid ""
-"→ Rulebook: xref:shooting.adoc#targets[Shooting – Targets], xref:shooting."
-"adoc#shooting-at-charging-enemy[Shooting – Shooting at charging enemy]."
+"→ Rulebook: xref:shooting.adoc#targets[Shooting – Targets], "
+"xref:shooting.adoc#shooting-at-charging-enemy[Shooting – Shooting at "
+"charging enemy]."
 msgstr ""
 
 #. type: Title ===
@@ -1047,31 +1049,33 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:505
-#, no-wrap
 msgid ""
-"*Basic pursuit* – If a stand can pursue straight forwards so that its front edge contacts a retreating enemy stand,\n"
-"it must do this. Once all stands from the unit that can pursue straight forwards have done so, any remaining\n"
-"stands in the pursuing unit can be placed into formation as the owning player wishes, including into support, or\n"
-"into the flanks or rear of the retreating enemy, provided they do not exceed a full pace move.\n"
+"*Basic pursuit* – If a stand can pursue straight forwards so that its front "
+"edge contacts a retreating enemy stand, it must do this. Once all stands "
+"from the unit that can pursue straight forwards have done so, any remaining "
+"stands in the pursuing unit can be placed into formation as the owning "
+"player wishes, including into support, or into the flanks or rear of the "
+"retreating enemy, provided they do not exceed a full pace move."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:511
-#, no-wrap
 msgid ""
-"*Indirect pursuit* – If there are no enemy stands directly in front of a pursuing unit's stands, and it can draw line\n"
-"of sight to the retreating unit, then take any one stand from the pursuing unit that has a clear path to the\n"
-"retreating enemy and move it into base contact with the nearest visible retreating enemy stand, exactly as you\n"
-"would for a charge. Any remaining pursuing stands can then be placed as you wish in the same way as for basic\n"
-"pursuits.\n"
+"*Indirect pursuit* – If there are no enemy stands directly in front of a "
+"pursuing unit's stands, and it can draw line of sight to the retreating "
+"unit, then take any one stand from the pursuing unit that has a clear path "
+"to the retreating enemy and move it into base contact with the nearest "
+"visible retreating enemy stand, exactly as you would for a charge. Any "
+"remaining pursuing stands can then be placed as you wish in the same way as "
+"for basic pursuits."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:515
 msgid ""
-"→ Rulebook: xref:combat.adoc#moving-pursuers[Combat – Moving pursuers], xref:"
-"combat.adoc#basic-pursuit[Combat – Basic pursuit], xref:combat.adoc#indirect-"
-"pursuit[Combat – Indirect pursuit]."
+"→ Rulebook: xref:combat.adoc#moving-pursuers[Combat – Moving pursuers], "
+"xref:combat.adoc#basic-pursuit[Combat – Basic pursuit], "
+"xref:combat.adoc#indirect-pursuit[Combat – Indirect pursuit]."
 msgstr ""
 
 #. type: Block title

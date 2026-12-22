@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-02-15 16:19+0100\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title =
@@ -34,15 +34,16 @@ msgstr ""
 #. type: Plain text
 #: en/home/modules/ROOT/pages/index.adoc:14
 msgid ""
-"This website contains the _Warmaster Revolution_ xref:revolution:rules:index."
-"adoc[rules] (version {compendium-version}) and xref:revolution:armies:index."
-"adoc[army lists] (version {armies-version}) for easier electronic browsing "
-"and searching.  Some text has been reorganised or slightly reworded, based "
-"on similar changes in later editions of _Warmaster_, but _there are no "
-"changes to the rules of the game_.  These edits are marked with dotted "
-"underlines or coloured borders, see xref:revolution:rules:editors-note."
-"adoc#website-editors-note[this explanation] for details.  Many minor "
-"spelling and grammar improvements are not marked."
+"This website contains the _Warmaster Revolution_ "
+"xref:revolution:rules:index.adoc[rules] (version {compendium-version}) and "
+"xref:revolution:armies:index.adoc[army lists] (version {armies-version}) for "
+"easier electronic browsing and searching.  Some text has been reorganised or "
+"slightly reworded, based on similar changes in later editions of "
+"_Warmaster_, but _there are no changes to the rules of the game_.  These "
+"edits are marked with dotted underlines or coloured borders, see "
+"xref:revolution:rules:editors-note.adoc#website-editors-note[this "
+"explanation] for details.  Many minor spelling and grammar improvements are "
+"not marked."
 msgstr ""
 
 #. type: Plain text
@@ -64,38 +65,38 @@ msgstr ""
 #: en/home/modules/ROOT/pages/index.adoc:20
 msgid ""
 "xref:revolution:armies:index.adoc[image:revolution:armies:warmaster-"
-"revolution-armies-cover-2.webp[Warmaster Revolution Armies,width=2480,"
-"height=3508]]"
+"revolution-armies-cover-2.webp[Warmaster Revolution "
+"Armies,width=2480,height=3508]]"
 msgstr ""
 
 #. type: Plain text
 #: en/home/modules/ROOT/pages/index.adoc:24
 msgid ""
-"xref:revolution:experimental-rules:terrain.adoc[image:revolution:rules:"
-"warmaster-revolution-experimental-rules-cover.webp[Warmaster Experimental "
-"Rules,width=2480,height=3508]]"
+"xref:revolution:experimental-"
+"rules:terrain.adoc[image:revolution:rules:warmaster-revolution-experimental-"
+"rules-cover.webp[Warmaster Experimental Rules,width=2480,height=3508]]"
 msgstr ""
 
 #. type: Plain text
 #: en/home/modules/ROOT/pages/index.adoc:25
 msgid ""
-"xref:revolution:experimental-units:index.adoc[image:revolution:rules:"
-"warmaster-revolution-experimental-units-cover.webp[Warmaster Experimental "
-"Units,width=2480,height=3508]]"
+"xref:revolution:experimental-"
+"units:index.adoc[image:revolution:rules:warmaster-revolution-experimental-"
+"units-cover.webp[Warmaster Experimental Units,width=2480,height=3508]]"
 msgstr ""
 
 #. type: Plain text
 #: en/home/modules/ROOT/pages/index.adoc:26
 msgid ""
-"xref:revolution:additional-scenarios:index.adoc[image:revolution:rules:"
-"warmaster-revolution-additional-scenarios-cover.webp[Warmaster Additional "
-"Scenarios,width=2480,height=3508]]"
+"xref:revolution:additional-"
+"scenarios:index.adoc[image:revolution:rules:warmaster-revolution-additional-"
+"scenarios-cover.webp[Warmaster Additional Scenarios,width=2480,height=3508]]"
 msgstr ""
 
 #. type: Plain text
 #: en/home/modules/ROOT/pages/index.adoc:27
 msgid ""
-"xref:revolution:resources:1000pt-armies.adoc[image:revolution:rules:"
-"warmaster-revolution-resources-cover.webp[Warmaster Resources,width=2480,"
-"height=3508]]"
+"xref:revolution:resources:1000pt-"
+"armies.adoc[image:revolution:rules:warmaster-revolution-resources-"
+"cover.webp[Warmaster Resources,width=2480,height=3508]]"
 msgstr ""

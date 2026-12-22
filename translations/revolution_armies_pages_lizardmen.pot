@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title ===
@@ -28,7 +28,7 @@ msgstr ""
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -61,47 +61,47 @@ msgstr ""
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:197
-#: en/revolution/modules/armies/pages/albion.adoc:210
+#: en/revolution/modules/armies/pages/albion.adoc:194
+#: en/revolution/modules/armies/pages/albion.adoc:207
 #: en/revolution/modules/armies/pages/araby.adoc:277
-#: en/revolution/modules/armies/pages/beastmen.adoc:218
-#: en/revolution/modules/armies/pages/beastmen.adoc:235
+#: en/revolution/modules/armies/pages/beastmen.adoc:221
+#: en/revolution/modules/armies/pages/beastmen.adoc:238
 #: en/revolution/modules/armies/pages/bretonnia.adoc:264
 #: en/revolution/modules/armies/pages/bretonnia.adoc:283
 #: en/revolution/modules/armies/pages/cathay.adoc:248
-#: en/revolution/modules/armies/pages/chaos.adoc:200
-#: en/revolution/modules/armies/pages/chaos.adoc:235
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:277
-#: en/revolution/modules/armies/pages/daemons.adoc:222
-#: en/revolution/modules/armies/pages/daemons.adoc:238
-#: en/revolution/modules/armies/pages/dark-elves.adoc:223
-#: en/revolution/modules/armies/pages/goblins.adoc:203
-#: en/revolution/modules/armies/pages/goblins.adoc:236
+#: en/revolution/modules/armies/pages/chaos.adoc:207
+#: en/revolution/modules/armies/pages/chaos.adoc:242
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:281
+#: en/revolution/modules/armies/pages/daemons.adoc:226
+#: en/revolution/modules/armies/pages/daemons.adoc:242
+#: en/revolution/modules/armies/pages/dark-elves.adoc:226
+#: en/revolution/modules/armies/pages/goblins.adoc:209
+#: en/revolution/modules/armies/pages/goblins.adoc:242
 #: en/revolution/modules/armies/pages/high-elves.adoc:196
 #: en/revolution/modules/armies/pages/high-elves.adoc:231
-#: en/revolution/modules/armies/pages/kislev.adoc:249
+#: en/revolution/modules/armies/pages/kislev.adoc:252
 #: en/revolution/modules/armies/pages/lizardmen.adoc:238
 #: en/revolution/modules/armies/pages/lizardmen.adoc:294
-#: en/revolution/modules/armies/pages/norse.adoc:201
-#: en/revolution/modules/armies/pages/norse.adoc:255
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:210
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:249
+#: en/revolution/modules/armies/pages/norse.adoc:204
+#: en/revolution/modules/armies/pages/norse.adoc:258
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:206
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:245
 #: en/revolution/modules/armies/pages/orcs.adoc:193
-#: en/revolution/modules/armies/pages/skaven.adoc:259
-#: en/revolution/modules/armies/pages/skaven.adoc:276
+#: en/revolution/modules/armies/pages/skaven.adoc:265
+#: en/revolution/modules/armies/pages/skaven.adoc:282
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:185
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:255
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:196
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:247
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:196
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:199
 #: en/revolution/modules/armies/pages/wood-elves.adoc:227
 #: en/revolution/modules/armies/pages/wood-elves.adoc:256
 #: en/revolution/modules/armies/partials/empire-spells.adoc:5
@@ -111,8 +111,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/armies/pages/araby.adoc:248
-#: en/revolution/modules/armies/pages/daemons.adoc:202
-#: en/revolution/modules/armies/pages/dark-elves.adoc:260
+#: en/revolution/modules/armies/pages/daemons.adoc:206
+#: en/revolution/modules/armies/pages/dark-elves.adoc:263
 #: en/revolution/modules/armies/pages/lizardmen.adoc:256
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:235
 msgid "[.cost]#4+ to cast# [.points]#Range 60cm#"
@@ -136,11 +136,11 @@ msgid "Army rules"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:279
-#: en/revolution/modules/armies/pages/kislev.adoc:232
+#: en/revolution/modules/armies/pages/dark-elves.adoc:282
+#: en/revolution/modules/armies/pages/kislev.adoc:235
 #: en/revolution/modules/armies/pages/lizardmen.adoc:275
-#: en/revolution/modules/armies/pages/norse.adoc:226
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:181
+#: en/revolution/modules/armies/pages/norse.adoc:229
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:184
 msgid "[.cost]#5+ to cast# [.points]#Range N/A#"
 msgstr ""
 
@@ -153,85 +153,71 @@ msgstr ""
 
 #. type: Attribute :skinks:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:19
-#, no-wrap
 msgid "Skinks"
 msgstr ""
 
 #. type: Attribute :saurus:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:20
-#, no-wrap
 msgid "Saurus"
 msgstr ""
 
 #. type: Attribute :temple-guard:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:21
-#, no-wrap
 msgid "Temple Guard"
 msgstr ""
 
 #. type: Attribute :salamanders:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:22
-#, no-wrap
 msgid "Salamanders"
 msgstr ""
 
 #. type: Attribute :kroxigor:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:23
-#, no-wrap
 msgid "Kroxigor"
 msgstr ""
 
 #. type: Attribute :cold-one-riders:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:24
-#, no-wrap
 msgid "Cold One Riders"
 msgstr ""
 
 #. type: Attribute :terradons:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:25
-#, no-wrap
 msgid "Terradons"
 msgstr ""
 
 #. type: Attribute :stegadon:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:26
-#, no-wrap
 msgid "Stegadon"
 msgstr ""
 
 #. type: Attribute :slann-mage-palanquin:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:27
-#, no-wrap
 msgid "Slann Mage Palanquin"
 msgstr ""
 
 #. type: Attribute :saurus-hero:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:28
-#, no-wrap
 msgid "Saurus Hero"
 msgstr ""
 
 #. type: Attribute :skink-hero:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:29
-#, no-wrap
 msgid "Skink Hero"
 msgstr ""
 
 #. type: Attribute :skink-shaman:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:30
-#, no-wrap
 msgid "Skink Shaman"
 msgstr ""
 
 #. type: Attribute :stegadon-mount:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:31
-#, no-wrap
 msgid "Stegadon Mount"
 msgstr ""
 
 #. type: Attribute :carnosaur:
 #: en/revolution/modules/armies/pages/lizardmen.adoc:32
-#, no-wrap
 msgid "Carnosaur"
 msgstr ""
 

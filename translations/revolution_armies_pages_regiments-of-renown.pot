@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Attribute :albion:
@@ -35,7 +35,7 @@ msgstr ""
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -68,9 +68,9 @@ msgstr ""
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr ""
@@ -320,7 +320,6 @@ msgstr ""
 
 #. type: Attribute :lumpin-croops-cocks:
 #: en/revolution/modules/armies/pages/regiments-of-renown.adoc:35
-#, no-wrap
 msgid "Lumpin Croop’s Cocks"
 msgstr ""
 
@@ -340,7 +339,6 @@ msgstr ""
 
 #. type: Attribute :mengils-manflyers:
 #: en/revolution/modules/armies/pages/regiments-of-renown.adoc:38
-#, no-wrap
 msgid "Mengil’s Manflyers"
 msgstr ""
 
@@ -353,7 +351,6 @@ msgstr ""
 
 #. type: Attribute :bearmen-of-urslo:
 #: en/revolution/modules/armies/pages/regiments-of-renown.adoc:40
-#, no-wrap
 msgid "Bearmen of Urslo"
 msgstr ""
 
@@ -401,13 +398,11 @@ msgstr ""
 
 #. type: Attribute :tichi-huichis-raiders:
 #: en/revolution/modules/armies/pages/regiments-of-renown.adoc:47
-#, no-wrap
 msgid "Tichi Huichi’s Raiders"
 msgstr ""
 
 #. type: Attribute :birdmen-of-catrazza:
 #: en/revolution/modules/armies/pages/regiments-of-renown.adoc:48
-#, no-wrap
 msgid "Birdmen of Catrazza"
 msgstr ""
 
@@ -420,7 +415,6 @@ msgstr ""
 
 #. type: Attribute :asarnil-the-dragonlord:
 #: en/revolution/modules/armies/pages/regiments-of-renown.adoc:50
-#, no-wrap
 msgid "Asarnil The Dragonlord"
 msgstr ""
 
@@ -440,7 +434,6 @@ msgstr ""
 
 #. type: Attribute :the-empire:
 #: en/revolution/modules/armies/pages/regiments-of-renown.adoc:79
-#, no-wrap
 msgid "The Empire"
 msgstr ""
 
@@ -481,7 +474,6 @@ msgstr ""
 
 #. type: Attribute :shoot-360-15cm:
 #: en/revolution/modules/armies/pages/regiments-of-renown.adoc:104
-#, no-wrap
 msgid "Units with Throwing Weapons"
 msgstr ""
 

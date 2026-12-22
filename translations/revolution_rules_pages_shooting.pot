@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title ===
@@ -36,8 +36,8 @@ msgstr ""
 #. type: Title ==
 #: en/revolution/modules/rules/pages/game-sequence.adoc:64
 #: en/revolution/modules/rules/pages/shooting.adoc:2
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:159
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:77
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:170
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:79
 #, no-wrap
 msgid "Shooting"
 msgstr ""
@@ -149,8 +149,8 @@ msgid ""
 "out (and can be seen) and stands inside a wood can see each other up to 2cm "
 "away. It is therefore possible for archers to line up at the edge of a wood "
 "and shoot out without exposing themselves to a charge from enemy cavalry, "
-"chariots or other enemy for whom the wood is impenetrable.  See xref:"
-"movement.adoc#terrain[Terrain]."
+"chariots or other enemy for whom the wood is impenetrable.  See "
+"xref:movement.adoc#terrain[Terrain]."
 msgstr ""
 
 #.  Caption added
@@ -164,10 +164,10 @@ msgstr ""
 #: en/revolution/modules/rules/pages/shooting.adoc:136
 msgid ""
 "Some units can see all round – they have 360 degree vision – and you will "
-"find this indicated in the unit’s description (for example, xref:armies:"
-"goblins.adoc#wolf-riders[Wolf Riders]). This means when shooting at the "
-"enemy a line of sight can be drawn from any free edge of any stand in the "
-"unit."
+"find this indicated in the unit’s description (for example, "
+"xref:armies:goblins.adoc#wolf-riders[Wolf Riders]). This means when shooting "
+"at the enemy a line of sight can be drawn from any free edge of any stand in "
+"the unit."
 msgstr ""
 
 #. type: Title ==
@@ -449,11 +449,11 @@ msgid ""
 "changing its formation or orientation. The direction of the drive back is "
 "established by placing a ruler or other straight edge between the closest "
 "shooting enemy stand and the closest part of the unit as shown in <<drive-"
-"back>>. This is similar to an evade move as described in the xref::movement."
-"adoc#the-evade[Movement section], but note that in the case of an evade, the "
-"unit can change its formation and stands can change their orientation as "
-"they move, in the case of a drive back, a unit can do neither of these "
-"things but must move back as a block. See <<drive-back>>."
+"back>>. This is similar to an evade move as described in the "
+"xref::movement.adoc#the-evade[Movement section], but note that in the case "
+"of an evade, the unit can change its formation and stands can change their "
+"orientation as they move, in the case of a drive back, a unit can do neither "
+"of these things but must move back as a block. See <<drive-back>>."
 msgstr ""
 
 #. type: Title ===
@@ -594,12 +594,12 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/shooting.adoc:504
 msgid ""
-"Hits inflicted on the charging enemy unit are carried over into the combat [."
-"bo5a]#phase#. When it comes to working out combat results, these hits count "
-"as having been struck in the first combat round. If enough shooting hits are "
-"caused to destroy one or more charging stands, then casualties are removed "
-"immediately and do not therefore fight in the Combat phase. Remember – the "
-"total number of shooting hits count as having been struck in the first "
+"Hits inflicted on the charging enemy unit are carried over into the combat "
+"[.bo5a]#phase#. When it comes to working out combat results, these hits "
+"count as having been struck in the first combat round. If enough shooting "
+"hits are caused to destroy one or more charging stands, then casualties are "
+"removed immediately and do not therefore fight in the Combat phase. Remember "
+"– the total number of shooting hits count as having been struck in the first "
 "combat round even where whole stands have been removed, as shown in diagrams "
 "<<shooting-at-chargers>> and <<shooting-hits-carried-over>>."
 msgstr ""
@@ -651,7 +651,7 @@ msgstr ""
 
 #. type: Title ====
 #: en/revolution/modules/rules/pages/shooting.adoc:541
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1709
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1669
 #, no-wrap
 msgid "Special situations"
 msgstr ""

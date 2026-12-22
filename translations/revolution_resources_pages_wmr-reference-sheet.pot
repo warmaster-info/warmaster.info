@@ -1,0 +1,667 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2026-12-18 15:08+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title =
+#: en/home/modules/ROOT/pages/index.adoc:1
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:1
+#: en/revolution/modules/rules/pages/index.adoc:1
+#, no-wrap
+msgid "Warmaster Revolution"
+msgstr ""
+
+#.  https://www.scribd.com/document/663317260/Warmaster-Reference-Sheet
+#.  https://www.scribd.com/document/916971940/Warmaster-QF-Sheet
+#.  https://www.scribd.com/document/718280550/Warmaster-Quick-Reference-Basic-10
+#. type: Title ==
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:14
+#, no-wrap
+msgid "1. Command & Initiative"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:17
+msgid "Movement happens in order:"
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:18
+#, no-wrap
+msgid "i) Initiative movement"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:21
+msgid ""
+"Units [.small]#(except{br}artillery)# *charge* or [.small]#(except{br}"
+"flyers)# *evade* directly away from the nearest enemy unit within 20cm.  Not "
+"allowed if confused; cannot be ordered afterwards."
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:22
+#, no-wrap
+msgid "ii) Flyers home back"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:25
+msgid ""
+"Flying units [.small]#(even if{br}confused)# more than 20cm from all "
+"friendly characters can home back D6×10cm before orders are issued. "
+"[.small]#Maintain formation, move{br}is optional after dice roll.#"
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:26
+#, no-wrap
+msgid "iii) Ordered movement"
+msgstr ""
+
+#. type: Block title
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:28
+#, no-wrap
+msgid "Command range"
+msgstr ""
+
+#. type: Table
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:33
+#, no-wrap
+msgid ""
+"| General | Hero | Wizard | Flyers\n"
+"| ∞       | 60cm | 20cm   | Within 20cm\n"
+msgstr ""
+
+#. type: Block title
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:35
+#, no-wrap
+msgid "Command modifiers (–1)"
+msgstr ""
+
+#. type: Table
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:41
+#, no-wrap
+msgid ""
+"|Per full 20cm distance         |Each successive order to unit\n"
+"|Enemy within 20cm of unit      |Within dense terrain\n"
+"|Per casualty                   |\n"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:44
+msgid ""
+"Roll 2D6 against Leadership value, a hero/wizard rolling 12 *blunders*.  A "
+"failed first order to a unit allows a half-pace move.  Units can be ordered "
+"by only a single character up to 3 times, in strict sequence."
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:46
+msgid ""
+"Up to 4 units can be brigaded and issued an order, must end their move as a "
+"brigade except for units charging."
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:48
+msgid "Confused units or units in combat cannot be ordered."
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:49
+#, no-wrap
+msgid "iv) Character movement"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:52
+msgid "Characters move up to 60cm, or 100cm if flying."
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:53
+#, no-wrap
+msgid "Distances and terrain"
+msgstr ""
+
+#. type: Title ==
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:55
+#: en/revolution/modules/rules/pages/movement.adoc:2
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:106
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:63
+#, no-wrap
+msgid "Movement"
+msgstr ""
+
+#. type: Table
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:65
+#, no-wrap
+msgid ""
+"| Type               |  Full | Half\n"
+"\n"
+"| Infantry, monsters |  20cm | 10cm\n"
+"| Cavalry, chariots  |  30cm | 15cm\n"
+"| Artillery          |  10cm |  5cm\n"
+"| Machines         2+| Varies\n"
+"| Flyers             | 100cm | 10cm\n"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:68
+msgid ""
+"Irregular formations move at half pace except when evading/charging. "
+"Fortified units always move at half pace."
+msgstr ""
+
+#. type: Title ==
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:69
+#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:53
+#: en/revolution/modules/rules/pages/flying-units.adoc:121
+#: en/revolution/modules/rules/pages/flying-units-at-a-glance.adoc:25
+#: en/revolution/modules/rules/pages/movement.adoc:274
+#: en/revolution/modules/rules/pages/movement.adoc:916
+#: en/revolution/modules/rules/pages/movement-at-a-glance.adoc:30
+#, no-wrap
+msgid "Terrain"
+msgstr ""
+
+#. type: Table
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:85
+#, no-wrap
+msgid ""
+"| Terrain type                • Access                         • Effects\n"
+"| *Hills, slopes*             • Open to all                    • Inf/artil defended if higher\n"
+"| *Broken/marshy ground*      • Inf only                       • Inf defended, −1 Command\n"
+"| *Loose terrain*             • Inf/cav/monst only             • No charge bonus\n"
+"| *Woods, tall scrub*         • Infantry only                  • Inf defended, −1 Command, 2cm visibility\n"
+"| *Villages, towns*           • Open to all                    • Inf/artil defended, −1 Command, 2cm visibility\n"
+"| *Rivers, cliffs etc*        • Impassable\n"
+"| *Roads, tracks*             • Can cross restricted terrain,  • if so, inf defended\n"
+"| *Streams*                   • Inf/cav/monst only             • Inf defended along edge\n"
+"| *Bridges*                   • Open to all\n"
+"| *Fords*                     • Inf/cav/monst only\n"
+"| *Low linear obstacles*      • Inf/cav/monst only             • Inf/artil defended\n"
+"| *High linear obstacles*     • Inf only                       • Inf fortified\n"
+msgstr ""
+
+#. type: Title ==
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:87
+#, no-wrap
+msgid "2. Shooting"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:90
+msgid ""
+"Units may shoot once at closest visible enemy, 30cm range unless specified."
+msgstr ""
+
+#. type: Block title
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:91
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:132
+#, no-wrap
+msgid "Score to hit"
+msgstr ""
+
+#. type: Table
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:95
+#, no-wrap
+msgid "|Targets in the open: 4+ | Defended: 5+ | Fortified: 6+\n"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:98
+msgid ""
+"Wizards may cast one spell, not restricted to closest enemy.  [.small]#A "
+"single-target spell can{br}affect a unit only once per turn.#"
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:99
+#, no-wrap
+msgid "Drive backs"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:102
+msgid ""
+"Move shot units _D6-per-successful-hit_ cm away from nearest attacker "
+"[.small]#without changing{br}formation or facing#, retreating player chooses "
+"order to resolve."
+msgstr ""
+
+#. type: Table
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:106
+#, no-wrap
+msgid "|Target defended: –1 die  | Target fortified: –2 dice\n"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:109
+msgid "If any die shows 6, unit is confused."
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:111
+msgid "If the total is greater than the full pace move, unit is destroyed."
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:112
+#, no-wrap
+msgid "Stand and shoot"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:115
+msgid ""
+"Unengaged stands can shoot at enemy charging their unit within LOS at any "
+"point of the charge.  No drive backs, instead hits carry over into first "
+"combat round."
+msgstr ""
+
+#. type: Title ==
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:116
+#, no-wrap
+msgid "3. Combat"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:119
+msgid "The active player decides the order of combats."
+msgstr ""
+
+#. type: Block title
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:120
+#, no-wrap
+msgid "Attacks per stand"
+msgstr ""
+
+#. type: Table
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:130
+#, no-wrap
+msgid ""
+"| Charging enemy in the open           | +1\n"
+"| Monster/chariot charging in the open | +1\n"
+"| Pursuit attack                       | +1\n"
+"| Pursuit attack per additional 3cm    | +1\n"
+"| Fighting terrifying enemy            | –1\n"
+"| Enemy facing own side or rear        | –1\n"
+"| Confused                             | –1\n"
+msgstr ""
+
+#. type: Table
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:136
+#, no-wrap
+msgid "|Normal: 4+ | Defended: 5+ | Fortified: 6+\n"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:139
+msgid ""
+"*Combat result:* each inflicted hit [.small]#up to unit’s{br}total hits# + "
+"each supporting infantry stand."
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:140
+#, no-wrap
+msgid "Winner"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:143
+msgid "May fall back up to 3D6 cm"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:144
+msgid "May stand"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:145
+msgid "May pursue surviving enemy"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:146
+msgid ""
+"Move stands straight forward if possible, remaining stands placed freely, "
+"indirect pursuit allowed"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:147
+msgid ""
+"Infantry cannot pursue cavalry or chariots unless they charged them in the "
+"flank or rear"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:148
+msgid "Artillery never pursue"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:149
+msgid "Fortified units never pursue or advance"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:150
+msgid "Cannot pursue into terrain they cannot enter"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:151
+msgid "Non-flyers cannot pursue flyers [.small]#except flank/{br}rear charges#"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:152
+msgid "May advance once per turn, 20cm, if enemy destroyed"
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:153
+#, no-wrap
+msgid "Draw"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:156
+msgid ""
+"Both sides fall back up to 3D6 cm, minimum 1cm away from enemy after this "
+"move. Roll to see who moves first."
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:158
+msgid "A defended or fortified unit may stand its ground"
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:159
+#, no-wrap
+msgid "Loser"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:162
+msgid "Retreats difference in combat results in cm, divided by number of units"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:163
+msgid ""
+"[.small]#With supporters, directly away from the most touching stands with "
+"no change in formation or facing#"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:164
+msgid "Artillery are destroyed if they retreat"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:166
+msgid "Retreating stands are destroyed if the path of the retreat crosses:"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:168
+msgid "An enemy stand"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:169
+msgid "Friendly units in combat"
+msgstr ""
+
+#. type: Labeled list
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:170
+#: en/revolution/modules/rules/pages/combat.adoc:699
+#: en/revolution/modules/rules/pages/movement.adoc:984
+#, no-wrap
+msgid "Impassable terrain"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:171
+msgid "Friendly units that do not make way"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:173
+msgid ""
+"_After two rounds of combat, the combat is unresolved and continues in the "
+"next player's turn._"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:175
+msgid "Remove all odd hits from finished combats."
+msgstr ""
+
+#. type: Title =
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:176
+#: en/revolution/modules/rules/pages/confusion.adoc:2
+#, no-wrap
+msgid "Confusion"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:179
+msgid "Units become confused"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:181
+msgid "When a drive-back from shooting die roll is 6,"
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:182
+#, no-wrap
+msgid "On a roll of 6 when"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:185
+msgid "Driven back/falling back into impassable terrain"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:186
+msgid "Forcing friends to make way"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:187
+msgid "Making way for a friendly unit"
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:188
+#, no-wrap
+msgid "Automatically when"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:191
+msgid "Burst through by evaders"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:192
+msgid "Driven back/falling back into enemies or combat"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:193
+msgid "Unable to fall back to 1cm from enemy or combat"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:194
+msgid "Driven back/falling back into unyielding friends"
+msgstr ""
+
+#. type: Title ===
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:195
+#, no-wrap
+msgid "Effect of confusion"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:198
+msgid "Cannot move in the command phase by initiative or orders"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:199
+msgid "–1 attack modifier in combat"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:200
+msgid "Cannot support"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:201
+msgid "Cease being confused at the end of their command phase"
+msgstr ""
+
+#. type: Content of: <svg><g><text><tspan>
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:202
+#: en/revolution/modules/rules/pages/characters-at-a-glance.adoc:5
+#: en/revolution/modules/rules/pages/flying-units.adoc:189
+#: en/revolution/modules/rules/pages/flying-units-at-a-glance.adoc:31
+#: en/revolution/modules/rules/pages/game-values.adoc:84
+#: en/revolution/modules/rules/images/siege-and-fortresses/the-watchtower.svg:2018
+#, no-wrap
+msgid "Characters"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:205
+msgid "Can move through units and be moved through units"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:206
+msgid "Cannot be seen, shot or charged by the enemy"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:207
+msgid "Slain if their unit is destroyed by combat or shooting"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:208
+msgid ""
+"Fight, advance, pursue, retreat or stand ground with their unit unless "
+"unable due to terrain"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:209
+msgid ""
+"If contacted by enemy, must move up to 30cm to join the nearest unit, or "
+"else is destroyed"
+msgstr ""
+
+#. type: Block title
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:210
+#, no-wrap
+msgid "Blunder"
+msgstr ""
+
+#. type: Table
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:217
+#, no-wrap
+msgid ""
+"| 1   | Unit has –1 to command for the rest of the battle. If in a brigade pick one unit. Penalty applies to a brigade containing affected unit.\n"
+"| 2–3 | Halt if no visible enemy within a full pace move.  Otherwise, move by shortest route to get beyond a full pace move from all enemy units.\n"
+"| 4–5 | Does not move and cannot receive any further orders this phase.\n"
+"| 6   | Unit moves at full pace towards the nearest visible enemy unit, will charge them if possible. Otherwise halt, no more orders this phase.\n"
+msgstr ""
+
+#. type: Title ==
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:219
+#, no-wrap
+msgid "End of the battle"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:222
+msgid ""
+"Battle ends after a predetermined number of turns, a player concedes or an "
+"army withdraws."
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:224
+msgid ""
+"An army withdraws if the general is slain, or more than half of units are "
+"lost.  The game ends immediately."
+msgstr ""
+
+#. type: Title ==
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:225
+#: en/revolution/modules/rules/pages/battlefields.adoc:276
+#: en/revolution/modules/rules/pages/battlefields.adoc:334
+#: en/revolution/modules/rules/pages/battlefields.adoc:388
+#: en/revolution/modules/rules/pages/battlefields.adoc:448
+#: en/revolution/modules/rules/pages/battlefields.adoc:488
+#: en/revolution/modules/rules/pages/battlefields.adoc:553
+#: en/revolution/modules/rules/pages/battlefields.adoc:640
+#: en/revolution/modules/rules/pages/end-of-the-battle.adoc:70
+#: en/revolution/modules/rules/pages/end-of-the-battle-at-a-glance.adoc:20
+#, no-wrap
+msgid "Victory points"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:228
+msgid ""
+"Each player earns the points value of destroyed enemy units and characters "
+"including magic items"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:229
+msgid "Half points for enemy units reduced from 3 or 4 stands to one"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:230
+msgid "Most victor points wins the game"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:231
+msgid "Conceding earns 0 points"
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/resources/pages/wmr-reference-sheet.adoc:232
+msgid "Withdrawing armies cannot win, but may draw"
+msgstr ""

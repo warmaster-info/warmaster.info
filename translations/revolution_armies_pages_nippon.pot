@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title ===
@@ -28,7 +28,7 @@ msgstr ""
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -61,9 +61,9 @@ msgstr ""
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr ""
@@ -94,91 +94,76 @@ msgstr ""
 
 #. type: Attribute :ashigaru:
 #: en/revolution/modules/armies/pages/nippon.adoc:20
-#, no-wrap
 msgid "Ashigaru"
 msgstr ""
 
 #. type: Attribute :ashigaru-bowmen:
 #: en/revolution/modules/armies/pages/nippon.adoc:21
-#, no-wrap
 msgid "Ashigaru Bowmen"
 msgstr ""
 
 #. type: Attribute :ashigaru-teppo:
 #: en/revolution/modules/armies/pages/nippon.adoc:22
-#, no-wrap
 msgid "Ashigaru Teppo"
 msgstr ""
 
 #. type: Attribute :samurai:
 #: en/revolution/modules/armies/pages/nippon.adoc:23
-#, no-wrap
 msgid "Samurai"
 msgstr ""
 
 #. type: Attribute :mikata:
 #: en/revolution/modules/armies/pages/nippon.adoc:24
-#, no-wrap
 msgid "Mikata (Ronin & Monks)"
 msgstr ""
 
 #. type: Attribute :ninja:
 #: en/revolution/modules/armies/pages/nippon.adoc:25
-#, no-wrap
 msgid "Ninja"
 msgstr ""
 
 #. type: Attribute :oni:
 #: en/revolution/modules/armies/pages/nippon.adoc:26
-#, no-wrap
 msgid "Oni"
 msgstr ""
 
 #. type: Attribute :samurai-cavalry:
 #: en/revolution/modules/armies/pages/nippon.adoc:27
-#, no-wrap
 msgid "Samurai Cavalry"
 msgstr ""
 
 #. type: Attribute :komainu:
 #: en/revolution/modules/armies/pages/nippon.adoc:28
-#, no-wrap
 msgid "Komainu"
 msgstr ""
 
 #. type: Attribute :tengu:
 #: en/revolution/modules/armies/pages/nippon.adoc:29
-#, no-wrap
 msgid "Tengu"
 msgstr ""
 
 #. type: Attribute :shogun:
 #: en/revolution/modules/armies/pages/nippon.adoc:30
-#, no-wrap
 msgid "Shogun"
 msgstr ""
 
 #. type: Attribute :daimyo:
 #: en/revolution/modules/armies/pages/nippon.adoc:31
-#, no-wrap
 msgid "Daimyo"
 msgstr ""
 
 #. type: Attribute :shugenja:
 #: en/revolution/modules/armies/pages/nippon.adoc:32
-#, no-wrap
 msgid "Shugenja"
 msgstr ""
 
 #. type: Attribute :tatsu:
 #: en/revolution/modules/armies/pages/nippon.adoc:33
-#, no-wrap
 msgid "Tatsu"
 msgstr ""
 
 #. type: Attribute :shrine:
 #: en/revolution/modules/armies/pages/nippon.adoc:34
-#, no-wrap
 msgid "Shrine"
 msgstr ""
 

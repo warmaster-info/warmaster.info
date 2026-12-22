@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Block title
@@ -34,9 +34,9 @@ msgstr ""
 #: en/revolution/modules/rules/pages/movement.adoc:538
 #: en/revolution/modules/rules/pages/movement.adoc:706
 #: en/revolution/modules/rules/pages/movement.adoc:767
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:224
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:229
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:232
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:226
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:231
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:234
 #, no-wrap
 msgid "{empty}"
 msgstr ""
@@ -75,8 +75,7 @@ msgstr ""
 #.  First one is not in Bo5A.
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:16
-#, no-wrap
-msgid "*Burst through by evaders.*\n"
+msgid "*Burst through by evaders.*"
 msgstr ""
 
 #. type: Plain text
@@ -91,8 +90,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:25
-#, no-wrap
-msgid "*Driven back [.bo5a]#on a 6# by shooting*\n"
+msgid "*Driven back [.bo5a]#on a 6# by shooting*"
 msgstr ""
 
 #. type: Plain text
@@ -105,8 +103,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:31
-#, no-wrap
-msgid "*Driven back/falling back into impassable terrain*\n"
+msgid "*Driven back/falling back into impassable terrain*"
 msgstr ""
 
 #. type: Plain text
@@ -121,8 +118,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:39
-#, no-wrap
-msgid "*Driven back/falling back into enemy [.edit]#contact# or combat*\n"
+msgid "*Driven back/falling back into enemy [.edit]#contact# or combat*"
 msgstr ""
 
 #. type: Plain text
@@ -138,8 +134,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:51
-#, no-wrap
-msgid "*Unable to Fall back to 1cm from enemy or combat*\n"
+msgid "*Unable to Fall back to 1cm from enemy or combat*"
 msgstr ""
 
 #. type: Plain text
@@ -152,8 +147,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:58
-#, no-wrap
-msgid "*[.bo5a]#Friends making way on a 6#*\n"
+msgid "*[.bo5a]#Friends making way on a 6#*"
 msgstr ""
 
 #. type: Plain text
@@ -168,8 +162,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:68
-#, no-wrap
-msgid "*Driven back through friends who do not make way*\n"
+msgid "*Driven back through friends who do not make way*"
 msgstr ""
 
 #. type: Plain text
@@ -184,8 +177,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:77
-#, no-wrap
-msgid "*Making way [.bo5a]#on a 6#*\n"
+msgid "*Making way [.bo5a]#on a 6#*"
 msgstr ""
 
 #. type: Plain text
@@ -227,8 +219,8 @@ msgstr ""
 #: en/revolution/modules/rules/pages/confusion.adoc:110
 msgid ""
 "In the above cases, the possibility of confusion is not considered as stands "
-"are destroyed instead. See the rules for Combat for details on xref:combat."
-"adoc#retreats[retreats from combat]."
+"are destroyed instead. See the rules for Combat for details on "
+"xref:combat.adoc#retreats[retreats from combat]."
 msgstr ""
 
 #. type: Title ==
@@ -253,9 +245,9 @@ msgstr ""
 msgid ""
 "A unit which is confused cannot use Initiative and it cannot be issued "
 "Orders. This means that a confused unit will not usually be able to move at "
-"all in the Command phase. See the xref:command.adoc[Command phase] and xref:"
-"flying-units.adoc[Flying Units]. Note that confused units are able to move "
-"in other phases and must do so where the rules require it."
+"all in the Command phase. See the xref:command.adoc[Command phase] and "
+"xref:flying-units.adoc[Flying Units]. Note that confused units are able to "
+"move in other phases and must do so where the rules require it."
 msgstr ""
 
 #. type: Plain text
@@ -269,8 +261,8 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:141
 msgid ""
-"A confused infantry unit cannot support in combat.  See the rules for xref:"
-"combat.adoc#support[Support in Combat]."
+"A confused infantry unit cannot support in combat.  See the rules for "
+"xref:combat.adoc#support[Support in Combat]."
 msgstr ""
 
 #. type: Plain text

@@ -7,20 +7,20 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title ==
 #: en/revolution/modules/rules/pages/characters-at-a-glance.adoc:23
 #: en/revolution/modules/rules/pages/combat.adoc:2
 #: en/revolution/modules/rules/pages/game-sequence.adoc:78
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:89
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:91
 #, no-wrap
 msgid "Combat"
 msgstr ""
@@ -43,9 +43,9 @@ msgstr ""
 #: en/revolution/modules/rules/pages/movement.adoc:538
 #: en/revolution/modules/rules/pages/movement.adoc:706
 #: en/revolution/modules/rules/pages/movement.adoc:767
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:224
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:229
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:232
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:226
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:231
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:234
 #, no-wrap
 msgid "{empty}"
 msgstr ""
@@ -53,32 +53,33 @@ msgstr ""
 #. type: Title ==
 #: en/revolution/modules/rules/pages/game-sequence.adoc:64
 #: en/revolution/modules/rules/pages/shooting.adoc:2
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:159
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:77
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:170
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:79
 #, no-wrap
 msgid "Shooting"
 msgstr ""
 
 #. type: Title ==
 #: en/revolution/modules/rules/pages/movement.adoc:2
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:103
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:61
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:106
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:63
 #, no-wrap
 msgid "Movement"
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:337
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:31
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:143
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:176
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:184
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:24
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:33
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:145
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:178
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:186
 msgid "Yes."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:352
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:116
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:118
 msgid "No."
 msgstr ""
 
@@ -92,9 +93,9 @@ msgstr ""
 #: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:4
 msgid ""
 "This Questions and Answers section is a compilations of unit-specific "
-"questions from https://www.wm-revolution.com/articles/wm-journal."
-"html[_Warmaster Journal_] issues https://drive.google.com/file/"
-"d/1qqcirXOqV8xs74O8Z2m6De4Mohed450I/view[_2024_], https://drive.google.com/"
+"questions from https://www.wm-revolution.com/articles/wm-"
+"journal.html[_Warmaster Journal_] issues https://drive.google.com/file/d/"
+"1qqcirXOqV8xs74O8Z2m6De4Mohed450I/view[_2024_], https://drive.google.com/"
 "file/d/1xiKY7KI2OqyHFE8evy-OEqz3LMUgQkt6/view[_2025_] and other sources as "
 "noted."
 msgstr ""
@@ -140,99 +141,99 @@ msgid "Can the Chaos Dwarf General with the Sorcerer upgrade take a Lammasu moun
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:24
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:26
 msgid ""
 "→ Armies book: xref:armies:chaos-dwarfs.adoc#lammasu[Chaos Dwarfs – Special "
 "rule for Lammasu]."
 msgstr ""
 
 #. type: Title ==
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:26
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:28
 #, no-wrap
 msgid "Command and initiative"
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:29
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:31
 #, no-wrap
 msgid "For the Daemonic Instability table, does a General with a Wizard upgrade count as a wizard?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:33
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:35
 msgid ""
 "→ Armies book: xref:armies:daemons.adoc#army-rules[Daemons – Army rules]."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:35
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:37
 #, no-wrap
 msgid "What units count as humans for the Ogre special charge rule?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:38
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:40
 msgid ""
 "The Ogre special rule forcing them to charge humans affects the following:"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:40
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:42
 msgid "Empire – all units."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:41
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:43
 msgid "Bretonnia – all units."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:42
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:44
 msgid "Araby – all units."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:43
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:45
 msgid "Witch Hunters – all units."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:44
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:46
 msgid "Dogs of War – all units except Ogres, Dwarfs, Giant."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:45
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:47
 msgid "Kislev – all units except Bears."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:46
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:48
 msgid "Norse – all units except Giant, Mammoth, Valkyries."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:47
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:49
 msgid "Cathay – all units except Terracotta Warriors and Maneaters."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:48
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:50
 msgid "Nippon – all units except Oni, Komainu, Tengu."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:49
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:51
 msgid "Chaos – only Warriors, Marauders, Marauder cavalry, Knights, Chariots."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:50
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:52
 msgid "Albion – only Warriors, Slingers, Cavalry, Chariots."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:53
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:55
 msgid ""
 "Note that the actual models used to represent the unit type are irrelevant, "
 "it is the unit type that counts, so for example Samurai Ratmen miniatures "
@@ -240,23 +241,23 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:59
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:61
 msgid ""
 "→ Armies book: xref:armies:albion.adoc#ogres[Albion – Special rules for "
-"Ogres], xref:armies:chaos.adoc#ogres[Chaos – Special rules for Ogres], xref:"
-"armies:dogs-of-war.adoc#ogres[Dogs of War – Special rules for Ogres], xref:"
-"armies:ogre-kingdoms.adoc#bull-ogres[Ogre Kingdoms – Special rules for Bull "
-"Ogres], xref:armies:orcs.adoc#ogres[Orcs – Special rules for Ogres]."
+"Ogres], xref:armies:chaos.adoc#ogres[Chaos – Special rules for Ogres], "
+"xref:armies:dogs-of-war.adoc#ogres[Dogs of War – Special rules for Ogres], "
+"xref:armies:ogre-kingdoms.adoc#bull-ogres[Ogre Kingdoms – Special rules for "
+"Bull Ogres], xref:armies:orcs.adoc#ogres[Orcs – Special rules for Ogres]."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:64
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:66
 #, no-wrap
 msgid "How does laagering and unlaagering of a War Wagon work?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:73
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:75
 msgid ""
 "At the beginning of the move, if you have your War Wagon in a column "
 "formation and you desire to form a laager move any one stand up to 5 cm "
@@ -271,20 +272,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:75
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:77
 msgid ""
 "→ Armies book: xref:armies:kislev.adoc#war-wagon[Kislev – Special rules for "
 "War Wagon]."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:80
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:82
 #, no-wrap
 msgid "If a unit has a special rule that states not to roll for being driven back from shooting (e.g. Flagellants), is that unit immune to confusion from shooting, or do you still roll to see if they’re confused?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:85
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:87
 msgid ""
 "The unit special rules for fanatic style units will state that “They can't "
 "be driven back by shooting and do not roll for drive backs.” As you don't "
@@ -293,20 +294,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:87
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:89
 msgid ""
 "→ Armies book: xref:armies:empire.adoc#flagellants[Empire – Special rule for "
 "Flagellants], several others."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:92
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:94
 #, no-wrap
 msgid "When Trolls regenerate, does each stand heal one wound, or does the unit heal a wound?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:99
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:101
 msgid ""
 "The unit recovers one outstanding hit that round, after casualties are "
 "removed. Remember hits are recorded against units as a whole, rather than "
@@ -318,7 +319,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:103
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:105
 msgid ""
 "→ Armies book: xref:armies:chaos.adoc#trolls[Chaos – Special rule for "
 "Trolls], xref:armies:goblins.adoc#trolls[Goblins – Special rule for Trolls], "
@@ -326,46 +327,46 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:105
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:107
 #, no-wrap
 msgid "Can Dogs of War Pikemen be supported by two stands per side, as their long edge base allows two units with conventional basing to be placed in base to base contact?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:109
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:111
 msgid ""
 "Yes, provided the supporting Infantry stands can fit all of the side edge of "
 "their base adjacent to the Pikemen stands side."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:111
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:113
 msgid ""
 "→ Armies book: xref:armies:dogs-of-war.adoc#pikemen[Dogs of War – Special "
 "rule for Pikemen]."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:113
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:115
 #, no-wrap
 msgid "Should the Skaven Doom Wheel gain its bonus D6 attacks when using the xref:combat.adoc#advance[optional rules for advances] when the enemy is destroyed in one round?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:118
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:120
 msgid ""
 "→ Armies book: xref:armies:skaven.adoc#doom-wheel[Skaven – Special rule for "
 "Doom Wheel]."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:119
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:121
 #, no-wrap
 msgid "Does the Banner of Shielding affect the evade-in-any-direction optional rule?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:122
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:124
 msgid ""
 "_Can a Cavalry unit with base 6+ save and the Banner of Shielding (thereby "
 "conferring 5+ save) use the optional “evade in any direction” rule? Or does "
@@ -373,7 +374,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:125
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:127
 msgid ""
 "Banners that provide bonuses to the unit’s statistic profile do not affect "
 "other rules. So a cavalry unit with a base 6+ save and the Banner of "
@@ -381,96 +382,96 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:128
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:130
 msgid ""
 "Likewise, a Cavalry unit with no save does not gain the optional evade in "
 "any direction rule by taking the Banner of Shielding."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:131
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:133
 msgid ""
-"→ Rulebook: xref:movement.adoc#the-evade[Movement – The evade], xref:magic."
-"adoc#banner-of-shielding[Magic – The Banner of Shielding]."
+"→ Rulebook: xref:movement.adoc#the-evade[Movement – The evade], "
+"xref:magic.adoc#banner-of-shielding[Magic – The Banner of Shielding]."
 msgstr ""
 
 #. type: Title ==
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:133
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:135
 #, no-wrap
 msgid "Magic items and spells"
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:136
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:138
 #, no-wrap
 msgid "Does a wizard need line of sight to a target a unit with a spell?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:139
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:141
 msgid ""
 "Refer to the spell description for the spell. It will state whether the "
 "caster requires line of sight or not."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:141
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:143
 #, no-wrap
 msgid "Some spells such as the Empire _Ball of Flame_ state that the caster draws a line from themselves to work out the spell's effect. Does this have to be a straight line?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:145
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:147
 msgid ""
 "→ Armies book: xref:armies:empire.adoc#ball-of-flame[Empire – Ball of Flame]."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:147
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:149
 #, no-wrap
 msgid "Can the Norse spell _Eye of the Raven_ be used to reroll an opponent’s D6 dice roll?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:151
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:153
 msgid "No. The spell only affects a single D6 rolled by the Norse player."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:153
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:155
 msgid ""
 "→ Armies book: xref:armies:norse.adoc#eye-of-the-raven[Norse – Eye of the "
 "Raven]."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:155
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:157
 #, no-wrap
 msgid "Must a Fenbeast that is summoned in to combat be placed with its front edge in contact with the enemy?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:158
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:160
 msgid ""
 "Yes. You are not permitted to place the Fenbeast side-on to contact more "
 "stands."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:160
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:162
 msgid ""
 "→ Armies book: xref:armies:albion.adoc#summon-fenbeast[Albion – Summon "
 "Fenbeast]."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:162
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:164
 #, no-wrap
 msgid "How does the drive back roll for the Gerroff!!! spell work?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:168
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:170
 msgid ""
 "Roll one D6 and multiply the roll by 5 cm, giving a result of either 5, 10, "
 "15, 20, 25 or 30 cm. This move is made directly towards the target’s own "
@@ -480,20 +481,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:171
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:173
 msgid ""
-"→ Armies book: xref:armies:goblins.adoc#gerroff[Goblins – Gerroff!!!], xref:"
-"armies:orcs.adoc#gerroff[Orcs – Gerroff!!!]."
+"→ Armies book: xref:armies:goblins.adoc#gerroff[Goblins – Gerroff!!!], "
+"xref:armies:orcs.adoc#gerroff[Orcs – Gerroff!!!]."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:173
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:175
 #, no-wrap
 msgid "A Slann using a Wand of Power fails to cast a spell, but doesn't roll a 1, and is entitled to a reroll. Will the +1 from the Wand also apply to the Re-Roll?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:179
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:181
 #, no-wrap
 msgid ""
 "→ Armies book: xref:armies:lizardmen.adoc#slann-mage[Lizardmen – Special rules for Slann Mage].\n"
@@ -501,13 +502,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:181
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:183
 #, no-wrap
 msgid "Can a Nippon Shugenja or Chaos Dwarf Sorcerer on Lammasu use a Scroll of Dispelling after attempting to anti magic an enemy spell?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:188
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:190
 #, no-wrap
 msgid ""
 "→ Armies book: xref:armies:chaos-dwarfs.adoc#lammasu[Chaos Dwarfs – Special rules for Lammasu], xref:armies:nippon.adoc#shugenja[Nippon – Special rules for Shugenja].\n"
@@ -515,13 +516,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:190
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:192
 #, no-wrap
 msgid "How does the Norse spell Spite of Low’Key interact with the Dark Elf General’s special rule?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:194
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:196
 msgid ""
 "It has no effect, as a Dark Elf character has to roll a double 6 to be "
 "affected by the rule, and Spite of Low’Key only triggers when the character "
@@ -529,7 +530,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:197
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:199
 msgid ""
 "→ Armies book: xref:armies:norse.adoc#spite-of-lowkey[Norse – Spite of "
 "Low’Key], xref:armies:dark-elves.adoc#general[Dark Elves – Special rules for "
@@ -537,50 +538,50 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:199
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:201
 #, no-wrap
 msgid "What is the range of the Araby Djinn’s shooting attack?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:203
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:205
 msgid ""
 "It has the same range shooting attack as the unit it has joined. If the unit "
 "has no shooting attack, use 30 cm."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:205
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:207
 msgid ""
 "→ Armies book: xref:armies:araby.adoc#djinn[Araby – Special rules for Djinn]."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:207
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:209
 #, no-wrap
 msgid "Can a Kislev General who is upgraded to be a Tzarina, and therefore rides a sled, also take a Bear mount?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:210
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:212
 msgid "No. The Tzarina’s sled prevents her from also riding a Bear."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:212
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:214
 msgid ""
 "→ Armies book: xref:armies:kislev.adoc#tzarina[Kislev – Special rules for "
 "Tzarina]."
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:214
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:216
 #, no-wrap
 msgid "Can you explain how to avoid splitting a combat when casting Raise Dead?"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:218
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:220
 msgid ""
 "Yes. Take this starting combat, where you want to raise a unit of Skeletons. "
 "The arrows indicate in which direction the red and orange units are fighting "
@@ -588,34 +589,34 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:223
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:225
 msgid ""
 "You are not allowed to raise the unit as shown in <<raise-dead-2>>, as the "
 "red and orange units are now fighting two separate combats."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:228
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:230
 msgid ""
 "Instead, you can Raise Dead as per <<raise-dead-3>> or <<raise-dead-4>>."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:237
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:239
 msgid ""
 "In <<raise-dead-3>>, the rightmost orange unit still supports the red unit, "
 "keeping the combat as a single combat."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:240
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:242
 msgid ""
 "In <<raise-dead-4>>, the flanking stand of Raised Dead touches both red and "
 "orange units, linking them into one combat."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:247
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:249
 msgid ""
 "By placing the Raised Dead in this manner you are avoiding splitting the "
 "combat while still blocking the retreat of the enemy units. Since each unit "
@@ -628,7 +629,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:250
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:252
 msgid ""
 "With the first unit destroyed, the second unit will then have a 2cm space to "
 "retreat into… but if they need to move further, they will likely contact "
@@ -636,7 +637,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:252
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:254
 msgid ""
 "→ Armies book: xref:armies:tomb-kings.adoc#raise-dead[Tomb Kings – Raise "
 "Dead], xref:armies:vampire-counts.adoc#raise-dead[Vampire Counts – Raise "

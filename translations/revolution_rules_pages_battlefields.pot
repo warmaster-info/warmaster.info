@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title ===
@@ -28,7 +28,7 @@ msgstr ""
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -61,9 +61,9 @@ msgstr ""
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr ""
@@ -93,56 +93,46 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:27
-#, no-wrap
 msgid ""
-"*One unit at a time.* Each side deploys one unit at a time\n"
-"onto the table starting with the player whose army has\n"
-"the most units. If both armies are the same size roll a\n"
-"dice to decide who goes first. Once one player has no\n"
-"units left, his opponent places the rest of his units on\n"
-"the battlefield. Characters are placed once all units are\n"
-"in position, either all at once or one at a time in the same\n"
-"way as units.\n"
+"*One unit at a time.* Each side deploys one unit at a time onto the table "
+"starting with the player whose army has the most units. If both armies are "
+"the same size roll a dice to decide who goes first. Once one player has no "
+"units left, his opponent places the rest of his units on the battlefield. "
+"Characters are placed once all units are in position, either all at once or "
+"one at a time in the same way as units."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:33
-#, no-wrap
 msgid ""
-"*Maps.* Each player makes a sketch map of his table edge\n"
-"and draws the positions of his units and characters. Once\n"
-"both players have completed their maps they are placed\n"
-"on the table and the armies are deployed by each player\n"
-"in accordance with the position indicated.\n"
+"*Maps.* Each player makes a sketch map of his table edge and draws the "
+"positions of his units and characters. Once both players have completed "
+"their maps they are placed on the table and the armies are deployed by each "
+"player in accordance with the position indicated."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:38
-#, no-wrap
 msgid ""
-"*Screens.* A screen is set up across the centre of the table\n"
-"and each player sets up his army out of sight of the other.\n"
-"Once both armies are deployed the screen is removed\n"
-"and the dispositions revealed.\n"
+"*Screens.* A screen is set up across the centre of the table and each player "
+"sets up his army out of sight of the other.  Once both armies are deployed "
+"the screen is removed and the dispositions revealed."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:44
-#, no-wrap
 msgid ""
-"*One side first.* Both players roll a dice and the highest\n"
-"scoring player decides whether to set up first or second.\n"
-"One side then sets up its entire army first, then the other\n"
-"side sets up. The side that sets up first decides who takes\n"
-"the first turn.\n"
+"*One side first.* Both players roll a dice and the highest scoring player "
+"decides whether to set up first or second.  One side then sets up its entire "
+"army first, then the other side sets up. The side that sets up first decides "
+"who takes the first turn."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:47
-#, no-wrap
 msgid ""
-"*Scouts.* This way of setting up the armies is described in\n"
-"detail <<scouting,below>>.\n"
+"*Scouts.* This way of setting up the armies is described in detail "
+"<<scouting,below>>."
 msgstr ""
 
 #. type: Title ==
@@ -175,35 +165,28 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:89
-#, no-wrap
 msgid ""
-"*Dice for Edges.* Both players help to construct the\n"
-"battlefield, after which they roll a dice to see which table\n"
-"edge they fight from. As neither player knows which\n"
-"edge he will start from, it is in their interest to make a\n"
-"battlefield that is reasonably balanced.\n"
+"*Dice for Edges.* Both players help to construct the battlefield, after "
+"which they roll a dice to see which table edge they fight from. As neither "
+"player knows which edge he will start from, it is in their interest to make "
+"a battlefield that is reasonably balanced."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:96
-#, no-wrap
 msgid ""
-"*One player sets up and his opponent chooses which\n"
-"edge to fight from.* One player sets up the terrain and\n"
-"the other decides which of the opposing edges he will\n"
-"fight from. This is a good method when one player is\n"
-"travelling to another’s house as it enables the host to set\n"
-"up the scenery beforehand.\n"
+"*One player sets up and his opponent chooses which edge to fight from.* One "
+"player sets up the terrain and the other decides which of the opposing edges "
+"he will fight from. This is a good method when one player is travelling to "
+"another’s house as it enables the host to set up the scenery beforehand."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:101
-#, no-wrap
 msgid ""
-"*Symmetrical set up.* The scenery is laid out perfectly\n"
-"symmetrically so that no advantage is conferred to either\n"
-"side. This is a bit mechanical and rather unrealistic but\n"
-"it’s certainly fair in principle.\n"
+"*Symmetrical set up.* The scenery is laid out perfectly symmetrically so "
+"that no advantage is conferred to either side. This is a bit mechanical and "
+"rather unrealistic but it’s certainly fair in principle."
 msgstr ""
 
 #. type: Title ==
@@ -272,13 +255,13 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:161
 msgid ""
-"Each player then rolls 2D6 and adds this to their scouting points [."
-"edit]#total#. The player with the higher [.edit]#result# chooses the table "
+"Each player then rolls 2D6 and adds this to their scouting points "
+"[.edit]#total#. The player with the higher [.edit]#result# chooses the table "
 "side and places his committed scouting units and/or characters within the "
 "deployment zone. Units which are allowed to infiltrate or ambush do not need "
 "to be placed at this stage. Scouts and Patrols that are an addition to units "
-"(such as xref:armies:empire.adoc#skirmishers[Empire Skirmishers])  [."
-"edit]#are deployed# with the rest of their unit."
+"(such as xref:armies:empire.adoc#skirmishers[Empire Skirmishers])  "
+"[.edit]#are deployed# with the rest of their unit."
 msgstr ""
 
 #.  Paragraph break added
@@ -314,29 +297,24 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:184
-#, no-wrap
 msgid ""
-"*Unlimited time.* Players may prefer to play a battle\n"
-"without any fixed end. In such cases the battle ends when\n"
-"one side concedes or withdraws because their General is\n"
-"slain, or their break point is reached.\n"
+"*Unlimited time.* Players may prefer to play a battle without any fixed end. "
+"In such cases the battle ends when one side concedes or withdraws because "
+"their General is slain, or their break point is reached."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:187
-#, no-wrap
 msgid ""
-"*Agreed on beforehand.* Players may simply agree on the\n"
-"number of turns before the game begins.\n"
+"*Agreed on beforehand.* Players may simply agree on the number of turns "
+"before the game begins."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:191
-#, no-wrap
 msgid ""
-"*Random length decided beforehand.* Roll a dice and\n"
-"consult the table below to see how long the battle will\n"
-"last.\n"
+"*Random length decided beforehand.* Roll a dice and consult the table below "
+"to see how long the battle will last."
 msgstr ""
 
 #. type: Table
@@ -352,29 +330,25 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:205
-#, no-wrap
 msgid ""
-"*Random length.* At the end of the 5th turn, roll a dice. On\n"
-"the roll of 4+ the battle ends. Otherwise repeat the roll\n"
-"on the end of the next turn. The game definitely ends at\n"
-"the end of the 8th turn.\n"
+"*Random length.* At the end of the 5th turn, roll a dice. On the roll of 4+ "
+"the battle ends. Otherwise repeat the roll on the end of the next turn. The "
+"game definitely ends at the end of the 8th turn."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:212
-#, no-wrap
 msgid ""
-"*Time limit.* Apart from the number of turns, the length\n"
-"of the game can be set by a time limit. If no side breaks\n"
-"when the time limit is reached, then the side with the\n"
-"most victory points is the winner. Alternatively the\n"
-"death clock can be used, in which case the side that runs\n"
-"out of time first is the loser.\n"
+"*Time limit.* Apart from the number of turns, the length of the game can be "
+"set by a time limit. If no side breaks when the time limit is reached, then "
+"the side with the most victory points is the winner. Alternatively the death "
+"clock can be used, in which case the side that runs out of time first is the "
+"loser."
 msgstr ""
 
 #. type: Title ==
 #: en/revolution/modules/rules/pages/battlefields.adoc:215
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1593
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1553
 #, no-wrap
 msgid "Scenarios"
 msgstr ""
@@ -479,18 +453,14 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:291
-#, no-wrap
 msgid ""
-"*100 Victory Points* for holding the objective on your side\n"
-"of the table.\n"
+"*100 Victory Points* for holding the objective on your side of the table."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:294
-#, no-wrap
 msgid ""
-"*200 Victory Points* for holding an objective on the enemy\n"
-"side of the table.\n"
+"*200 Victory Points* for holding an objective on the enemy side of the table."
 msgstr ""
 
 #. type: Plain text
@@ -559,24 +529,20 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:341
-#, no-wrap
-msgid "**100 points** for controlling the tower.\n"
+msgid "**100 points** for controlling the tower."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:344
-#, no-wrap
 msgid ""
-"**100 points extra** if there is no enemy unit within 10cm\n"
-"of the tower.\n"
+"**100 points extra** if there is no enemy unit within 10cm of the tower."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:347
-#, no-wrap
 msgid ""
-"**100 point extra** if there is no enemy unit within 20cm of\n"
-"the tower. This bonus stacks with the previous one.\n"
+"**100 point extra** if there is no enemy unit within 20cm of the tower. This "
+"bonus stacks with the previous one."
 msgstr ""
 
 #.  agreed
@@ -814,60 +780,45 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:557
 msgid ""
-"Victory Points are gained for defending and destroying the buildings, [."
-"edit]#according to each army’s role#."
+"Victory Points are gained for defending and destroying the buildings, "
+"[.edit]#according to each army’s role#."
 msgstr ""
 
 #.  every → each
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:560
 #: en/revolution/modules/rules/pages/battlefields.adoc:644
-#, no-wrap
-msgid "*2 points* for breaking the enemy.\n"
+msgid "*2 points* for breaking the enemy."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:563
-#, no-wrap
-msgid ""
-"*1 point* for the attacker for every burnt building on\n"
-"line A.\n"
+msgid "*1 point* for the attacker for every burnt building on line A."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:566
-#, no-wrap
-msgid ""
-"*2 points* for the attacker for every burnt building on\n"
-"line B.\n"
+msgid "*2 points* for the attacker for every burnt building on line B."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:568
-#, no-wrap
-msgid "*3 points* for the attacker for burning the village.\n"
+msgid "*3 points* for the attacker for burning the village."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:570
-#, no-wrap
-msgid "*1 point* for the defender for defending the village.\n"
+msgid "*1 point* for the defender for defending the village."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:573
-#, no-wrap
-msgid ""
-"*2 point* for the defender for every unburnt building on\n"
-"line B.\n"
+msgid "*2 point* for the defender for every unburnt building on line B."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:576
-#, no-wrap
-msgid ""
-"*3 points* for the defender for every unburnt building on\n"
-"line A.\n"
+msgid "*3 points* for the defender for every unburnt building on line A."
 msgstr ""
 
 #. type: Plain text
@@ -930,29 +881,22 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:647
-#, no-wrap
-msgid ""
-"*1 point* for the attacker for each wagon destroyed in\n"
-"close combat.\n"
+msgid "*1 point* for the attacker for each wagon destroyed in close combat."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:651
-#, no-wrap
 msgid ""
-"*3 points* for the attacker for each wagon destroyed and\n"
-"looted. The unit that looted a wagon must survive\n"
-"the battle to receive the points.\n"
+"*3 points* for the attacker for each wagon destroyed and looted. The unit "
+"that looted a wagon must survive the battle to receive the points."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:653
-#, no-wrap
-msgid "*1 point* for the defender for every non destroyed wagon.\n"
+msgid "*1 point* for the defender for every non destroyed wagon."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/battlefields.adoc:655
-#, no-wrap
-msgid "*3 points* for the defender for every wagon saved.\n"
+msgid "*3 points* for the defender for every wagon saved."
 msgstr ""

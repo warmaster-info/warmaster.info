@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title ==
@@ -39,7 +39,7 @@ msgstr ""
 #: en/revolution/modules/rules/pages/characters.adoc:308
 #: en/revolution/modules/rules/pages/command.adoc:576
 #: en/revolution/modules/rules/pages/movement.adoc:378
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:872
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:832
 #, no-wrap
 msgid "Character movement"
 msgstr ""
@@ -62,9 +62,9 @@ msgstr ""
 #: en/revolution/modules/rules/pages/movement.adoc:538
 #: en/revolution/modules/rules/pages/movement.adoc:706
 #: en/revolution/modules/rules/pages/movement.adoc:767
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:224
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:229
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:232
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:226
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:231
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:234
 #, no-wrap
 msgid "{empty}"
 msgstr ""
@@ -178,8 +178,8 @@ msgstr ""
 
 #. type: Title ==
 #: en/revolution/modules/rules/pages/movement.adoc:2
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:103
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:61
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:106
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:63
 #, no-wrap
 msgid "Movement"
 msgstr ""
@@ -187,14 +187,14 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/movement.adoc:24
 msgid ""
-"Units move when given an xref:command.adoc#orders[order] or by using xref:"
-"command.adoc#initative-movement[initiative] in the Command [.edit]#& "
+"Units move when given an xref:command.adoc#orders[order] or by using "
+"xref:command.adoc#initative-movement[initiative] in the Command [.edit]#& "
 "Initative# phase as explained in the xref:command.adoc[Command [.edit]#& "
-"Initiative# section].  Units can also move in the xref:shooting."
-"adoc[Shooting] or xref:combat.adoc[Combat] phases as explained in the "
-"corresponding rules sections. This section covers all the general movement "
-"rules for units including rules for various types of terrain. Rules for "
-"moving characters can be found under the xref:characters.adoc#character-"
+"Initiative# section].  Units can also move in the "
+"xref:shooting.adoc[Shooting] or xref:combat.adoc[Combat] phases as explained "
+"in the corresponding rules sections. This section covers all the general "
+"movement rules for units including rules for various types of terrain. Rules "
+"for moving characters can be found under the xref:characters.adoc#character-"
 "movement[Generals, Heroes and Wizards] section."
 msgstr ""
 
@@ -339,8 +339,8 @@ msgstr ""
 msgid ""
 "In some circumstances, units move a distance determined by rolling dice or "
 "by the results of combat (such as xref:shooting.adoc#driving-back-"
-"enemies[drive backs], xref:combat.adoc#retreats[retreat moves] and xref:"
-"combat.adoc#advance[advances]). These distances are not affected by the "
+"enemies[drive backs], xref:combat.adoc#retreats[retreat moves] and "
+"xref:combat.adoc#advance[advances]). These distances are not affected by the "
 "unit’s formation."
 msgstr ""
 
@@ -425,8 +425,8 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/movement.adoc:213
 msgid ""
-"Stands can always move through characters as described in the xref:"
-"characters.adoc[Generals, Heroes and Wizards section]."
+"Stands can always move through characters as described in the "
+"xref:characters.adoc[Generals, Heroes and Wizards section]."
 msgstr ""
 
 #. type: delimited block = 4
@@ -560,23 +560,19 @@ msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/movement.adoc:343
-#, no-wrap
 msgid ""
-"*Light Cavalry:* a Cavalry unit with 6+ Armour can\n"
-"evade in any direction, not just directly away from\n"
-"the enemy. Note that it is still obliged to move in a\n"
-"straight line when evading.\n"
+"*Light Cavalry:* a Cavalry unit with 6+ Armour can evade in any direction, "
+"not just directly away from the enemy. Note that it is still obliged to move "
+"in a straight line when evading."
 msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/movement.adoc:349
-#, no-wrap
 msgid ""
-"*Light Infantry:* when a unit is burst through\n"
-"by an infantry unit with 0 or 6+ Armour and a\n"
-"ranged attack, it is only confused on the roll of 6.\n"
-"However, the evading infantry unit cannot perform\n"
-"a supporting charge in the same turn.\n"
+"*Light Infantry:* when a unit is burst through by an infantry unit with 0 or "
+"6+ Armour and a ranged attack, it is only confused on the roll of 6.  "
+"However, the evading infantry unit cannot perform a supporting charge in the "
+"same turn."
 msgstr ""
 
 #.  Bo5A says 1cm, not 5.
@@ -682,8 +678,8 @@ msgstr ""
 msgid ""
 "The charging unit can potentially contact against the front, side or rear of "
 "an enemy — this is an important distinction because stands suffer a penalty "
-"if enemy are fighting to their side or rear as described in the xref:combat."
-"adoc#enemy-facing-own-side-or-rear[Combat] section."
+"if enemy are fighting to their side or rear as described in the "
+"xref:combat.adoc#enemy-facing-own-side-or-rear[Combat] section."
 msgstr ""
 
 #. type: Plain text
@@ -1064,9 +1060,10 @@ msgstr ""
 msgid ""
 "Sometimes units or characters are obliged to move off the table. This can "
 "happen when a unit receives a ‘xref:characters.adoc#blunders[blundered]’ "
-"order but can also happen to units that are xref:combat."
-"adoc#retreat[defeated in combat] or troops xref:shooting.adoc#driving-back-"
-"enemies[driven back] by missile fire or magic."
+"order but can also happen to units that are "
+"xref:combat.adoc#retreat[defeated in combat] or troops "
+"xref:shooting.adoc#driving-back-enemies[driven back] by missile fire or "
+"magic."
 msgstr ""
 
 #. type: Plain text
@@ -1186,10 +1183,9 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:947
-#, no-wrap
 msgid ""
-"*Standard terrain that does not impede\n"
-"movement or provide any advantage to units crossing it.*\n"
+"*Standard terrain that does not impede movement or provide any advantage to "
+"units crossing it.*"
 msgstr ""
 
 #. type: Table
@@ -1205,12 +1201,10 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:955
-#, no-wrap
 msgid ""
-"*Challenging terrain that complicates\n"
-"movement and prevents the use of charge bonuses.\n"
-"While it hinders attackers, it does not provide a defensive\n"
-"advantage.*\n"
+"*Challenging terrain that complicates movement and prevents the use of "
+"charge bonuses.  While it hinders attackers, it does not provide a defensive "
+"advantage.*"
 msgstr ""
 
 #. type: Table
@@ -1229,11 +1223,9 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:965
-#, no-wrap
 msgid ""
-"*Treacherous terrain that is unsafe for\n"
-"large creatures or mounted units but provides infantry\n"
-"with defensive benefits.*\n"
+"*Treacherous terrain that is unsafe for large creatures or mounted units but "
+"provides infantry with defensive benefits.*"
 msgstr ""
 
 #. type: Table
@@ -1251,10 +1243,9 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:972
-#, no-wrap
 msgid ""
-"*Highly obstructed terrain that prevents\n"
-"units from forming proper ranks or moving at speed.*\n"
+"*Highly obstructed terrain that prevents units from forming proper ranks or "
+"moving at speed.*"
 msgstr ""
 
 #. type: Table
@@ -1266,10 +1257,7 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:979
-#, no-wrap
-msgid ""
-"*non-open terrain hindering orientation\n"
-"and complicating commanding.*\n"
+msgid "*non-open terrain hindering orientation and complicating commanding.*"
 msgstr ""
 
 #. type: Table
@@ -1281,11 +1269,9 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:987
-#, no-wrap
 msgid ""
-"*While individuals may traverse\n"
-"this terrain, it is impossible for organised units to move\n"
-"through.*\n"
+"*While individuals may traverse this terrain, it is impossible for organised "
+"units to move through.*"
 msgstr ""
 
 #.  (Breaking description list)
@@ -1333,14 +1319,11 @@ msgstr ""
 #.  Comment/question/TODO: Is this undefended from shooting?
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:1017
-#, no-wrap
 msgid ""
-"*Passable* terrain. Blocks line of sight.\n"
-"Infantry and artillery stands positioned on a hill are\n"
-"xref:combat.adoc#defended[defended] against any units charging or shooting from\n"
-"lower positions. Artillery units on hills can shoot over\n"
-"friendly units at lower elevation.\n"
-"\n"
+"*Passable* terrain. Blocks line of sight.  Infantry and artillery stands "
+"positioned on a hill are xref:combat.adoc#defended[defended] against any "
+"units charging or shooting from lower positions. Artillery units on hills "
+"can shoot over friendly units at lower elevation."
 msgstr ""
 
 #. type: Labeled list
@@ -1352,14 +1335,10 @@ msgstr ""
 #.  Comment: Sand dunes are *very* difficult to climb or cross,
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:1025
-#, no-wrap
 msgid ""
-"*Rough*, *Dense* and *Broken*\n"
-"terrain. Units charging from within or across a stream\n"
-"do not receive a charge bonus. Units that have crossed\n"
-"a stream suffer a −1 penalty to subsequent orders in the\n"
-"same Command phase.\n"
-"\n"
+"*Rough*, *Dense* and *Broken* terrain. Units charging from within or across "
+"a stream do not receive a charge bonus. Units that have crossed a stream "
+"suffer a −1 penalty to subsequent orders in the same Command phase."
 msgstr ""
 
 #. type: Labeled list
@@ -1370,10 +1349,7 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:1030
-#, no-wrap
-msgid ""
-"*Rough* terrain.\n"
-"\n"
+msgid "*Rough* terrain."
 msgstr ""
 
 #. type: Labeled list
@@ -1384,10 +1360,7 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:1033
-#, no-wrap
-msgid ""
-"*Rough* and *Dense* terrain.\n"
-"\n"
+msgid "*Rough* and *Dense* terrain."
 msgstr ""
 
 #. type: Labeled list
@@ -1398,11 +1371,9 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:1037
-#, no-wrap
 msgid ""
-"*Difficult* and *Dense* terrain. There is\n"
-"only 2cm visibility in this type of terrain.\n"
-"\n"
+"*Difficult* and *Dense* terrain. There is only 2cm visibility in this type "
+"of terrain."
 msgstr ""
 
 #. type: Labeled list
@@ -1413,13 +1384,11 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:1043
-#, no-wrap
 msgid ""
-"*Passable*,\n"
-"*Dense* and *Broken* terrain. Infantry and artillery units\n"
-"count as xref:combat.adoc#defended[*defended*] when within. All unit types\n"
-"can be pursued when starting their retreat in this terrain\n"
-"type. Villages and towns have visibility of 2cm.\n"
+"*Passable*, *Dense* and *Broken* terrain. Infantry and artillery units count "
+"as xref:combat.adoc#defended[*defended*] when within. All unit types can be "
+"pursued when starting their retreat in this terrain type. Villages and towns "
+"have visibility of 2cm."
 msgstr ""
 
 #. type: Table
@@ -1461,14 +1430,11 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:1065
-#, no-wrap
 msgid ""
-"*Passable* terrain. A non-flying unit\n"
-"that moves its maximum movement distance in a column\n"
-"formation along the road can make an extra half-pace\n"
-"move and gains a +1 Command bones for a following\n"
-"order in this Command phase. However, this movement\n"
-"must not result in contact with the enemy.\n"
+"*Passable* terrain. A non-flying unit that moves its maximum movement "
+"distance in a column formation along the road can make an extra half-pace "
+"move and gains a +1 Command bones for a following order in this Command "
+"phase. However, this movement must not result in contact with the enemy."
 msgstr ""
 
 #. type: Table
@@ -1486,12 +1452,9 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:1075
-#, no-wrap
 msgid ""
-"*Passable* terrain. Bridges and fords\n"
-"don't block line of sight. Bridges and fords that connect\n"
-"to a road or track are part of it and all bonuses apply.\n"
-"\n"
+"*Passable* terrain. Bridges and fords don't block line of sight. Bridges and "
+"fords that connect to a road or track are part of it and all bonuses apply."
 msgstr ""
 
 #. type: Labeled list
@@ -1502,15 +1465,12 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:1083
-#, no-wrap
 msgid ""
-"*Impassable* for Chariots,\n"
-"Artillery and Machines. These are features such as ditches,\n"
-"hedges, fences, and low walls. Infantry and artillery\n"
-"stands placed behind a low linear obstacle count as\n"
-"xref:combat.adoc#defended[*defended*]. Low linear obstacles don’t\n"
-"block line of sight.\n"
-"\n"
+"*Impassable* for Chariots, Artillery and Machines. These are features such "
+"as ditches, hedges, fences, and low walls. Infantry and artillery stands "
+"placed behind a low linear obstacle count as "
+"xref:combat.adoc#defended[*defended*]. Low linear obstacles don’t block line "
+"of sight."
 msgstr ""
 
 #. type: Labeled list
@@ -1522,8 +1482,8 @@ msgstr ""
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:1087
 msgid ""
-"These are described in detail in the chapter xref:siege-and-fortresses."
-"adoc[]."
+"These are described in detail in the chapter xref:siege-and-"
+"fortresses.adoc[]."
 msgstr ""
 
 #. type: Block title
@@ -1534,8 +1494,7 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/movement.adoc:1091
-#, no-wrap
-msgid "****\n"
+msgid "****"
 msgstr ""
 
 #. type: Table
@@ -1554,10 +1513,11 @@ msgstr ""
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/movement.adoc:1107
 msgid ""
-"The rules occasionally oblige units to move into terrain they cannot [."
-"bo5a]#enter. Stands are not permitted to move so that their bases intersect "
-"with terrain that is impassable to them – either wholly or partially. Stands "
-"will automatically# halt at the edge [.bo5a]#of terrain they cannot enter#."
+"The rules occasionally oblige units to move into terrain they cannot "
+"[.bo5a]#enter. Stands are not permitted to move so that their bases "
+"intersect with terrain that is impassable to them – either wholly or "
+"partially. Stands will automatically# halt at the edge [.bo5a]#of terrain "
+"they cannot enter#."
 msgstr ""
 
 #.  TODO: link, and be more definite.

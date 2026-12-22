@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title =
@@ -339,8 +339,8 @@ msgstr ""
 #: en/revolution/modules/rules/pages/characters.adoc:257
 msgid ""
 "If there are visible enemy units within a full pace move of the blundering "
-"unit or brigade then the unit or each unit in a brigade must move [."
-"edit]#by# the shortest route to get [.edit]#beyond# a full pace move from "
+"unit or brigade then the unit or each unit in a brigade must move "
+"[.edit]#by# the shortest route to get [.edit]#beyond# a full pace move from "
 "all enemy units."
 msgstr ""
 
@@ -401,7 +401,7 @@ msgstr ""
 #: en/revolution/modules/rules/pages/characters.adoc:308
 #: en/revolution/modules/rules/pages/command.adoc:576
 #: en/revolution/modules/rules/pages/movement.adoc:378
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:872
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:832
 #, no-wrap
 msgid "Character movement"
 msgstr ""
@@ -452,8 +452,8 @@ msgid ""
 "is mounted.# Only terrain which is impossible for infantry to cross is "
 "impossible for characters (i.e., a character cannot move across the open "
 "ocean, into a volcanic lake and so forth). If riding monsters or chariots, "
-"characters are restricted by terrain in the same way as these troops. See [."
-"edit]#<<character-mounts>>#."
+"characters are restricted by terrain in the same way as these troops. See "
+"[.edit]#<<character-mounts>>#."
 msgstr ""
 
 #. type: Title ==

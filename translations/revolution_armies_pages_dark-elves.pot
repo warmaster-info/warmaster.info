@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Attribute :general:
@@ -32,7 +32,6 @@ msgstr ""
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:27
 #: en/revolution/modules/armies/pages/wood-elves.adoc:34
 #: en/revolution/modules/armies/partials/table-attributes.adoc:44
-#, no-wrap
 msgid "General"
 msgstr ""
 
@@ -53,7 +52,6 @@ msgstr ""
 #: en/revolution/modules/armies/pages/skaven.adoc:30
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:28
 #: en/revolution/modules/armies/partials/table-attributes.adoc:45
-#, no-wrap
 msgid "Hero"
 msgstr ""
 
@@ -66,7 +64,6 @@ msgstr ""
 #: en/revolution/modules/armies/pages/high-elves.adoc:32
 #: en/revolution/modules/armies/pages/orcs.adoc:38
 #: en/revolution/modules/armies/partials/table-attributes.adoc:40
-#, no-wrap
 msgid "Chariot"
 msgstr ""
 
@@ -82,7 +79,7 @@ msgstr ""
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -115,47 +112,47 @@ msgstr ""
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:197
-#: en/revolution/modules/armies/pages/albion.adoc:210
+#: en/revolution/modules/armies/pages/albion.adoc:194
+#: en/revolution/modules/armies/pages/albion.adoc:207
 #: en/revolution/modules/armies/pages/araby.adoc:277
-#: en/revolution/modules/armies/pages/beastmen.adoc:218
-#: en/revolution/modules/armies/pages/beastmen.adoc:235
+#: en/revolution/modules/armies/pages/beastmen.adoc:221
+#: en/revolution/modules/armies/pages/beastmen.adoc:238
 #: en/revolution/modules/armies/pages/bretonnia.adoc:264
 #: en/revolution/modules/armies/pages/bretonnia.adoc:283
 #: en/revolution/modules/armies/pages/cathay.adoc:248
-#: en/revolution/modules/armies/pages/chaos.adoc:200
-#: en/revolution/modules/armies/pages/chaos.adoc:235
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:277
-#: en/revolution/modules/armies/pages/daemons.adoc:222
-#: en/revolution/modules/armies/pages/daemons.adoc:238
-#: en/revolution/modules/armies/pages/dark-elves.adoc:223
-#: en/revolution/modules/armies/pages/goblins.adoc:203
-#: en/revolution/modules/armies/pages/goblins.adoc:236
+#: en/revolution/modules/armies/pages/chaos.adoc:207
+#: en/revolution/modules/armies/pages/chaos.adoc:242
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:281
+#: en/revolution/modules/armies/pages/daemons.adoc:226
+#: en/revolution/modules/armies/pages/daemons.adoc:242
+#: en/revolution/modules/armies/pages/dark-elves.adoc:226
+#: en/revolution/modules/armies/pages/goblins.adoc:209
+#: en/revolution/modules/armies/pages/goblins.adoc:242
 #: en/revolution/modules/armies/pages/high-elves.adoc:196
 #: en/revolution/modules/armies/pages/high-elves.adoc:231
-#: en/revolution/modules/armies/pages/kislev.adoc:249
+#: en/revolution/modules/armies/pages/kislev.adoc:252
 #: en/revolution/modules/armies/pages/lizardmen.adoc:238
 #: en/revolution/modules/armies/pages/lizardmen.adoc:294
-#: en/revolution/modules/armies/pages/norse.adoc:201
-#: en/revolution/modules/armies/pages/norse.adoc:255
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:210
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:249
+#: en/revolution/modules/armies/pages/norse.adoc:204
+#: en/revolution/modules/armies/pages/norse.adoc:258
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:206
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:245
 #: en/revolution/modules/armies/pages/orcs.adoc:193
-#: en/revolution/modules/armies/pages/skaven.adoc:259
-#: en/revolution/modules/armies/pages/skaven.adoc:276
+#: en/revolution/modules/armies/pages/skaven.adoc:265
+#: en/revolution/modules/armies/pages/skaven.adoc:282
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:185
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:255
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:196
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:247
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:196
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:199
 #: en/revolution/modules/armies/pages/wood-elves.adoc:227
 #: en/revolution/modules/armies/pages/wood-elves.adoc:256
 #: en/revolution/modules/armies/partials/empire-spells.adoc:5
@@ -167,29 +164,43 @@ msgstr ""
 #: en/revolution/modules/armies/pages/araby.adoc:19
 #: en/revolution/modules/armies/pages/dark-elves.adoc:19
 #: en/revolution/modules/armies/pages/high-elves.adoc:19
-#, no-wrap
 msgid "Spearmen"
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/armies/pages/araby.adoc:248
-#: en/revolution/modules/armies/pages/daemons.adoc:202
-#: en/revolution/modules/armies/pages/dark-elves.adoc:260
+#: en/revolution/modules/armies/pages/daemons.adoc:206
+#: en/revolution/modules/armies/pages/dark-elves.adoc:263
 #: en/revolution/modules/armies/pages/lizardmen.adoc:256
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:235
 msgid "[.cost]#4+ to cast# [.points]#Range 60cm#"
 msgstr ""
 
+#. type: Plain text
+#: en/revolution/modules/armies/pages/beastmen.adoc:145
+#: en/revolution/modules/armies/pages/chaos.adoc:150
+#: en/revolution/modules/armies/pages/daemons.adoc:153
+#: en/revolution/modules/armies/pages/dark-elves.adoc:138
+#: en/revolution/modules/armies/pages/dwarfs.adoc:177
+#: en/revolution/modules/armies/pages/empire.adoc:126
+#: en/revolution/modules/armies/pages/goblins.adoc:173
+#: en/revolution/modules/armies/pages/norse.adoc:103
+#: en/revolution/modules/armies/pages/skaven.adoc:154
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:136
+msgid ""
+"The Q&A has xref:rules:unit-questions-and-answers.adoc#flagellants-"
+"confusion[further information on fanatic-style unit drive-backs]."
+msgstr ""
+
 #. type: Attribute :harpies:
 #: en/revolution/modules/armies/pages/chaos.adoc:29
 #: en/revolution/modules/armies/pages/dark-elves.adoc:24
-#, no-wrap
 msgid "Harpies"
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/armies/pages/chaos.adoc:128
-#: en/revolution/modules/armies/pages/dark-elves.adoc:151
+#: en/revolution/modules/armies/pages/dark-elves.adoc:154
 msgid ""
 "Harpies are based facing the long edge of the base in the same way as "
 "infantry, rather than the short edge like other monsters. Harpies can fly. A "
@@ -208,56 +219,47 @@ msgstr ""
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:24
 #: en/revolution/modules/armies/pages/empire.adoc:22
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:20
-#, no-wrap
 msgid "Crossbowmen"
 msgstr ""
 
 #. type: Attribute :witch-elves:
 #: en/revolution/modules/armies/pages/dark-elves.adoc:21
-#, no-wrap
 msgid "Witch Elves"
 msgstr ""
 
 #. type: Attribute :dark-riders:
 #: en/revolution/modules/armies/pages/dark-elves.adoc:22
-#, no-wrap
 msgid "Dark Riders"
 msgstr ""
 
 #. type: Attribute :cold-one-knights:
 #: en/revolution/modules/armies/pages/dark-elves.adoc:23
-#, no-wrap
 msgid "Cold One Knights"
 msgstr ""
 
 #. type: Attribute :war-hydra:
 #: en/revolution/modules/armies/pages/dark-elves.adoc:25
-#, no-wrap
 msgid "War Hydra"
 msgstr ""
 
 #. type: Attribute :elven-bolt-thrower:
 #: en/revolution/modules/armies/pages/dark-elves.adoc:26
 #: en/revolution/modules/armies/pages/high-elves.adoc:26
-#, no-wrap
 msgid "Elven Bolt Thrower"
 msgstr ""
 
 #. type: Attribute :sorceress:
 #: en/revolution/modules/armies/pages/dark-elves.adoc:29
-#, no-wrap
 msgid "Sorceress"
 msgstr ""
 
 #. type: Attribute :manticore:
 #: en/revolution/modules/armies/pages/dark-elves.adoc:30
-#, no-wrap
 msgid "Manticore"
 msgstr ""
 
 #. type: Attribute :cauldron-of-blood:
 #: en/revolution/modules/armies/pages/dark-elves.adoc:32
-#, no-wrap
 msgid "Cauldron of Blood"
 msgstr ""
 
@@ -390,13 +392,13 @@ msgid ""
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dark-elves.adoc:136
+#: en/revolution/modules/armies/pages/dark-elves.adoc:139
 #, no-wrap
 msgid "[[cold-one-knights,†3]]3. Cold One Knights"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:142
+#: en/revolution/modules/armies/pages/dark-elves.adoc:145
 msgid ""
 "Such is their unthinking instinct to take a bite out of anything that "
 "passes, Cold One Knights have an Attack value bonus of +1 in the first round "
@@ -406,45 +408,45 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:146
+#: en/revolution/modules/armies/pages/dark-elves.adoc:149
 msgid ""
 "For the same reason Cold One Knights cannot form brigades except with other "
 "units of Cold One Knights."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dark-elves.adoc:147
+#: en/revolution/modules/armies/pages/dark-elves.adoc:150
 #, no-wrap
 msgid "[[harpies,†4]]4. Harpies"
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dark-elves.adoc:152
+#: en/revolution/modules/armies/pages/dark-elves.adoc:155
 #, no-wrap
 msgid "[[war-hydra,†5]]5. War Hydra"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:154
+#: en/revolution/modules/armies/pages/dark-elves.adoc:157
 msgid ""
 "War Hydras are so aggressive that they cannot be included as part of a "
 "brigade not even with other War Hydras."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:156
+#: en/revolution/modules/armies/pages/dark-elves.adoc:159
 msgid "They cause terror in their enemies."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:160
+#: en/revolution/modules/armies/pages/dark-elves.adoc:163
 msgid ""
 "The War Hydra can breath fire with a range of 20cm and 2 Attacks that are "
 "worked out in the normal way."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:166
+#: en/revolution/modules/armies/pages/dark-elves.adoc:169
 msgid ""
 "Once all hits have been struck for that round, and assuming it has not been "
 "slain, the War Hydra automatically regenerates 1 hit that it suffered that "
@@ -453,13 +455,13 @@ msgid ""
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dark-elves.adoc:167
+#: en/revolution/modules/armies/pages/dark-elves.adoc:170
 #, no-wrap
 msgid "[[elven-bolt-thrower,†6]]6. Elven Bolt Thrower"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:169
+#: en/revolution/modules/armies/pages/dark-elves.adoc:172
 #: en/revolution/modules/armies/pages/high-elves.adoc:156
 msgid ""
 "Rules for the Elven Bolt Thrower are described in the xref:rules:artillery-"
@@ -468,13 +470,13 @@ msgid ""
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dark-elves.adoc:170
+#: en/revolution/modules/armies/pages/dark-elves.adoc:173
 #, no-wrap
 msgid "[[general,†7]]7. General"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:183
+#: en/revolution/modules/armies/pages/dark-elves.adoc:186
 msgid ""
 "Dark Elf commanders are masters of manipulation and cruelty – this makes "
 "them uncompromising in their dealings with subordinates! If a Dark Elf Hero "
@@ -490,53 +492,53 @@ msgid ""
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dark-elves.adoc:184
+#: en/revolution/modules/armies/pages/dark-elves.adoc:187
 #, no-wrap
 msgid "[[manticore,†8]]8. Manticore"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:186
+#: en/revolution/modules/armies/pages/dark-elves.adoc:189
 msgid "Generals, Heroes and the Sorceress can ride a Manticore."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:189
+#: en/revolution/modules/armies/pages/dark-elves.adoc:192
 msgid "The Manticore can fly increasing the rider’s movement to 100cm."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:192
+#: en/revolution/modules/armies/pages/dark-elves.adoc:195
 msgid "An extra +2 Attacks are added to those of the rider."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:194
+#: en/revolution/modules/armies/pages/dark-elves.adoc:197
 msgid "A unit joined by the character causes Terror."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dark-elves.adoc:195
+#: en/revolution/modules/armies/pages/dark-elves.adoc:198
 #: en/revolution/modules/armies/pages/orcs.adoc:163
 #, no-wrap
 msgid "[[chariot-mount,†9]]9. Chariot Mount"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:197
+#: en/revolution/modules/armies/pages/dark-elves.adoc:200
 msgid ""
 "Generals, Heroes and Sorceresses can ride Chariots. An extra +1 Attack is "
 "added to those of its rider."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dark-elves.adoc:198
+#: en/revolution/modules/armies/pages/dark-elves.adoc:201
 #, no-wrap
 msgid "[[cauldron-of-blood,†10]]10. Cauldron of Blood"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:202
+#: en/revolution/modules/armies/pages/dark-elves.adoc:205
 msgid ""
 "A Sorceress can have a Cauldron of Blood. The army can only ever include one "
 "Cauldron of Blood and it can only be included if there is at least 1 unit of "
@@ -544,13 +546,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:205
+#: en/revolution/modules/armies/pages/dark-elves.adoc:208
 msgid ""
 "A Sorceress with a Cauldron of Blood suffers a movement reduction to 30cm."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:212
+#: en/revolution/modules/armies/pages/dark-elves.adoc:215
 msgid ""
 "The Cauldron of Blood adds +2 Attacks to the Sorceress and can be used to "
 "add +1 to the Sorceress’s dice roll to cast a spell once per battle. The "
@@ -559,26 +561,26 @@ msgid ""
 msgstr ""
 
 #. type: Title ==
-#: en/revolution/modules/armies/pages/dark-elves.adoc:217
+#: en/revolution/modules/armies/pages/dark-elves.adoc:220
 #, no-wrap
 msgid "Dark Elf spells"
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/dark-elves.adoc:220
+#: en/revolution/modules/armies/pages/dark-elves.adoc:223
 #, no-wrap
 msgid "Doom Bolt"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:226
+#: en/revolution/modules/armies/pages/dark-elves.adoc:229
 msgid ""
 "_A bolt of pure malicious darkness arcs from the Sorceress’s fingertip and "
 "stabs towards the foes of the Dark Elves._"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:232
+#: en/revolution/modules/armies/pages/dark-elves.adoc:235
 msgid ""
 "Draw an imaginary line 30cm long from the Sorceress’s stand in any direction "
 "you wish. The line will pass through any intervening units but not beyond "
@@ -587,7 +589,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:241
+#: en/revolution/modules/armies/pages/dark-elves.adoc:244
 msgid ""
 "Each unit under the line takes three shooting attacks worked out in the "
 "usual way. Note that this spell can easily effect several units and will "
@@ -599,26 +601,26 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/dark-elves.adoc:243
+#: en/revolution/modules/armies/pages/dark-elves.adoc:246
 #, no-wrap
 msgid "Black Horror"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:246
+#: en/revolution/modules/armies/pages/dark-elves.adoc:249
 #: en/revolution/modules/armies/pages/orcs.adoc:176
 msgid "[.cost]#6+ to cast# [.points]#Range 50cm#"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:249
+#: en/revolution/modules/armies/pages/dark-elves.adoc:252
 msgid ""
 "_A whirling vortex of dark enemy surrounds and drags its victims into the "
 "infernal realms of Khaine the Lord of Murder._"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:255
+#: en/revolution/modules/armies/pages/dark-elves.adoc:258
 msgid ""
 "This spell can be cast upon an enemy unit the Sorceress can see and which is "
 "not engaged in combat. The units suffers 4 Attacks with no saves for Armour. "
@@ -628,33 +630,33 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/dark-elves.adoc:257
+#: en/revolution/modules/armies/pages/dark-elves.adoc:260
 #, no-wrap
 msgid "Dominion"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:263
+#: en/revolution/modules/armies/pages/dark-elves.adoc:266
 msgid ""
 "_Upon invoking the curse of the foul god Khaine an unnatural and unbearable "
 "agony suffuses the body of his foes._"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:266
+#: en/revolution/modules/armies/pages/dark-elves.adoc:269
 msgid ""
 "This spell can be cast on any enemy unit within range regardless of whether "
 "the Sorceress can see it or not."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:269
+#: en/revolution/modules/armies/pages/dark-elves.adoc:272
 msgid ""
 "The spell takes affect until the end of the opposing player’s next turn."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:274
+#: en/revolution/modules/armies/pages/dark-elves.adoc:277
 msgid ""
 "Whilst the spell lasts the unit cannot charge and if engaged in combat will "
 "not pursue or advance. Even units that are otherwise obliged to charge, "
@@ -662,29 +664,29 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/dark-elves.adoc:276
+#: en/revolution/modules/armies/pages/dark-elves.adoc:279
 #, no-wrap
 msgid "Soul Stealer"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:279
-#: en/revolution/modules/armies/pages/kislev.adoc:232
+#: en/revolution/modules/armies/pages/dark-elves.adoc:282
+#: en/revolution/modules/armies/pages/kislev.adoc:235
 #: en/revolution/modules/armies/pages/lizardmen.adoc:275
-#: en/revolution/modules/armies/pages/norse.adoc:226
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:181
+#: en/revolution/modules/armies/pages/norse.adoc:229
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:184
 msgid "[.cost]#5+ to cast# [.points]#Range N/A#"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:282
+#: en/revolution/modules/armies/pages/dark-elves.adoc:285
 msgid ""
 "_Invoking the daemons of the abyss the Sorceress tears the very souls from "
 "her enemies._"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:286
+#: en/revolution/modules/armies/pages/dark-elves.adoc:289
 msgid ""
 "The Sorceress can cast this spell if she has joined a unit in combat. The "
 "spell can be cast on any single enemy unit that is touching the unit the "
@@ -692,7 +694,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:293
+#: en/revolution/modules/armies/pages/dark-elves.adoc:296
 msgid ""
 "The target unit takes three attacks worked out in the usual way. Targets get "
 "no armour saving throws when they suffer hits from the Soul Stealer – all "

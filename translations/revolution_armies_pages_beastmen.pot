@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title ===
@@ -28,7 +28,7 @@ msgstr ""
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -61,68 +61,68 @@ msgstr ""
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:179
+#: en/revolution/modules/armies/pages/albion.adoc:176
 #: en/revolution/modules/armies/pages/araby.adoc:230
-#: en/revolution/modules/armies/pages/beastmen.adoc:203
+#: en/revolution/modules/armies/pages/beastmen.adoc:206
 #: en/revolution/modules/armies/pages/bretonnia.adoc:248
 #: en/revolution/modules/armies/pages/cathay.adoc:212
 #: en/revolution/modules/armies/pages/cathay.adoc:231
-#: en/revolution/modules/armies/pages/chaos.adoc:180
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:264
-#: en/revolution/modules/armies/pages/goblins.adoc:251
+#: en/revolution/modules/armies/pages/chaos.adoc:187
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:268
+#: en/revolution/modules/armies/pages/goblins.adoc:257
 #: en/revolution/modules/armies/pages/high-elves.adoc:212
-#: en/revolution/modules/armies/pages/kislev.adoc:264
-#: en/revolution/modules/armies/pages/norse.adoc:189
+#: en/revolution/modules/armies/pages/kislev.adoc:267
+#: en/revolution/modules/armies/pages/norse.adoc:192
 #: en/revolution/modules/armies/pages/orcs.adoc:235
-#: en/revolution/modules/armies/pages/skaven.adoc:244
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:225
+#: en/revolution/modules/armies/pages/skaven.adoc:250
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:228
 #: en/revolution/modules/armies/pages/wood-elves.adoc:241
 #: en/revolution/modules/armies/partials/empire-spells.adoc:47
 msgid "[.cost]#4+ to cast# [.points]#Range 30cm#"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:197
-#: en/revolution/modules/armies/pages/albion.adoc:210
+#: en/revolution/modules/armies/pages/albion.adoc:194
+#: en/revolution/modules/armies/pages/albion.adoc:207
 #: en/revolution/modules/armies/pages/araby.adoc:277
-#: en/revolution/modules/armies/pages/beastmen.adoc:218
-#: en/revolution/modules/armies/pages/beastmen.adoc:235
+#: en/revolution/modules/armies/pages/beastmen.adoc:221
+#: en/revolution/modules/armies/pages/beastmen.adoc:238
 #: en/revolution/modules/armies/pages/bretonnia.adoc:264
 #: en/revolution/modules/armies/pages/bretonnia.adoc:283
 #: en/revolution/modules/armies/pages/cathay.adoc:248
-#: en/revolution/modules/armies/pages/chaos.adoc:200
-#: en/revolution/modules/armies/pages/chaos.adoc:235
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:277
-#: en/revolution/modules/armies/pages/daemons.adoc:222
-#: en/revolution/modules/armies/pages/daemons.adoc:238
-#: en/revolution/modules/armies/pages/dark-elves.adoc:223
-#: en/revolution/modules/armies/pages/goblins.adoc:203
-#: en/revolution/modules/armies/pages/goblins.adoc:236
+#: en/revolution/modules/armies/pages/chaos.adoc:207
+#: en/revolution/modules/armies/pages/chaos.adoc:242
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:281
+#: en/revolution/modules/armies/pages/daemons.adoc:226
+#: en/revolution/modules/armies/pages/daemons.adoc:242
+#: en/revolution/modules/armies/pages/dark-elves.adoc:226
+#: en/revolution/modules/armies/pages/goblins.adoc:209
+#: en/revolution/modules/armies/pages/goblins.adoc:242
 #: en/revolution/modules/armies/pages/high-elves.adoc:196
 #: en/revolution/modules/armies/pages/high-elves.adoc:231
-#: en/revolution/modules/armies/pages/kislev.adoc:249
+#: en/revolution/modules/armies/pages/kislev.adoc:252
 #: en/revolution/modules/armies/pages/lizardmen.adoc:238
 #: en/revolution/modules/armies/pages/lizardmen.adoc:294
-#: en/revolution/modules/armies/pages/norse.adoc:201
-#: en/revolution/modules/armies/pages/norse.adoc:255
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:210
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:249
+#: en/revolution/modules/armies/pages/norse.adoc:204
+#: en/revolution/modules/armies/pages/norse.adoc:258
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:206
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:245
 #: en/revolution/modules/armies/pages/orcs.adoc:193
-#: en/revolution/modules/armies/pages/skaven.adoc:259
-#: en/revolution/modules/armies/pages/skaven.adoc:276
+#: en/revolution/modules/armies/pages/skaven.adoc:265
+#: en/revolution/modules/armies/pages/skaven.adoc:282
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:185
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:255
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:196
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:247
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:196
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:199
 #: en/revolution/modules/armies/pages/wood-elves.adoc:227
 #: en/revolution/modules/armies/pages/wood-elves.adoc:256
 #: en/revolution/modules/armies/partials/empire-spells.adoc:5
@@ -131,13 +131,13 @@ msgid "[.cost]#5+ to cast# [.points]#Range 30cm#"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:225
+#: en/revolution/modules/armies/pages/albion.adoc:222
 #: en/revolution/modules/armies/pages/araby.adoc:301
-#: en/revolution/modules/armies/pages/beastmen.adoc:251
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:249
-#: en/revolution/modules/armies/pages/daemons.adoc:256
+#: en/revolution/modules/armies/pages/beastmen.adoc:254
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:253
+#: en/revolution/modules/armies/pages/daemons.adoc:260
 #: en/revolution/modules/armies/pages/high-elves.adoc:179
-#: en/revolution/modules/armies/pages/skaven.adoc:309
+#: en/revolution/modules/armies/pages/skaven.adoc:315
 msgid "[.cost]#6+ to cast# [.points]#Range 30cm#"
 msgstr ""
 
@@ -150,94 +150,79 @@ msgstr ""
 
 #. type: Attribute :gor:
 #: en/revolution/modules/armies/pages/beastmen.adoc:20
-#, no-wrap
 msgid "Gor"
 msgstr ""
 
 #. type: Attribute :ungor:
 #: en/revolution/modules/armies/pages/beastmen.adoc:21
-#, no-wrap
 msgid "Ungor"
 msgstr ""
 
 #. type: Attribute :bestigors:
 #: en/revolution/modules/armies/pages/beastmen.adoc:22
-#, no-wrap
 msgid "Bestigors"
 msgstr ""
 
 #. type: Attribute :minotaurs:
 #: en/revolution/modules/armies/pages/beastmen.adoc:23
-#, no-wrap
 msgid "Minotaurs"
 msgstr ""
 
 #. type: Attribute :centigors:
 #: en/revolution/modules/armies/pages/beastmen.adoc:24
-#, no-wrap
 msgid "Centigors"
 msgstr ""
 
 #. type: Attribute :chaos-hounds:
 #: en/revolution/modules/armies/pages/beastmen.adoc:25
 #: en/revolution/modules/armies/pages/chaos.adoc:27
-#, no-wrap
 msgid "Chaos Hounds"
 msgstr ""
 
 #. type: Attribute :tuskgor-chariots:
 #: en/revolution/modules/armies/pages/beastmen.adoc:26
-#, no-wrap
 msgid "Tuskgor Chariots"
 msgstr ""
 
 #. type: Attribute :dragon-ogres:
 #: en/revolution/modules/armies/pages/beastmen.adoc:27
 #: en/revolution/modules/armies/pages/chaos.adoc:30
-#, no-wrap
 msgid "Dragon Ogres"
 msgstr ""
 
 #. type: Attribute :chaos-spawn:
 #: en/revolution/modules/armies/pages/beastmen.adoc:28
 #: en/revolution/modules/armies/pages/chaos.adoc:31
-#, no-wrap
 msgid "Chaos Spawn"
 msgstr ""
 
 #. type: Attribute :dragon-ogre-shaggoth:
 #: en/revolution/modules/armies/pages/beastmen.adoc:29
-#, no-wrap
 msgid "Dragon Ogre Shaggoth"
 msgstr ""
 
 #. type: Attribute :beastlord:
 #: en/revolution/modules/armies/pages/beastmen.adoc:30
-#, no-wrap
 msgid "Beastlord"
 msgstr ""
 
 #. type: Attribute :doombull:
 #: en/revolution/modules/armies/pages/beastmen.adoc:31
-#, no-wrap
 msgid "Doombull"
 msgstr ""
 
 #. type: Attribute :wargor:
 #: en/revolution/modules/armies/pages/beastmen.adoc:32
-#, no-wrap
 msgid "Wargor"
 msgstr ""
 
 #. type: Attribute :bray-shaman:
 #: en/revolution/modules/armies/pages/beastmen.adoc:33
-#, no-wrap
 msgid "Bray Shaman"
 msgstr ""
 
 #. type: Attribute :tuskgor-chariot:
 #: en/revolution/modules/armies/pages/beastmen.adoc:34
-#, no-wrap
 msgid "Tuskgor Chariot"
 msgstr ""
 
@@ -408,33 +393,49 @@ msgid ""
 "rolls for drive backs."
 msgstr ""
 
+#. type: Plain text
+#: en/revolution/modules/armies/pages/beastmen.adoc:145
+#: en/revolution/modules/armies/pages/chaos.adoc:150
+#: en/revolution/modules/armies/pages/daemons.adoc:153
+#: en/revolution/modules/armies/pages/dark-elves.adoc:138
+#: en/revolution/modules/armies/pages/dwarfs.adoc:177
+#: en/revolution/modules/armies/pages/empire.adoc:126
+#: en/revolution/modules/armies/pages/goblins.adoc:173
+#: en/revolution/modules/armies/pages/norse.adoc:103
+#: en/revolution/modules/armies/pages/skaven.adoc:154
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:136
+msgid ""
+"The Q&A has xref:rules:unit-questions-and-answers.adoc#flagellants-"
+"confusion[further information on fanatic-style unit drive-backs]."
+msgstr ""
+
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/beastmen.adoc:143
+#: en/revolution/modules/armies/pages/beastmen.adoc:146
 #, no-wrap
 msgid "[[centigors,†3]]3. Centigors"
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/beastmen.adoc:146
+#: en/revolution/modules/armies/pages/beastmen.adoc:149
 #: en/revolution/modules/armies/pages/chaos.adoc:129
 #, no-wrap
 msgid "[[dragon-ogres,†4]]4. Dragon Ogres"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:147
+#: en/revolution/modules/armies/pages/beastmen.adoc:150
 #: en/revolution/modules/armies/pages/chaos.adoc:130
 msgid "Dragon Ogres are immune to terror."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/beastmen.adoc:148
+#: en/revolution/modules/armies/pages/beastmen.adoc:151
 #, no-wrap
 msgid "[[chaos-spawn,†5]]5. Chaos Spawn"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:153
+#: en/revolution/modules/armies/pages/beastmen.adoc:156
 msgid ""
 "Spawn units have −1 Command penalty unless part of a brigade that includes "
 "more non-Spawn units than Spawn units. Up to two Spawn units can be included "
@@ -442,7 +443,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:159
+#: en/revolution/modules/armies/pages/beastmen.adoc:162
 #: en/revolution/modules/armies/pages/chaos.adoc:141
 msgid ""
 "Spawn units cause terror in combat – enemies suffer the −1 Combat modifier "
@@ -452,7 +453,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:165
+#: en/revolution/modules/armies/pages/beastmen.adoc:168
 msgid ""
 "Spawn units have a shooting range of 15cm and 360° vision – the unit can "
 "draw line of sight from all edges of its stand for the purpose of evading "
@@ -461,20 +462,20 @@ msgid ""
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/beastmen.adoc:166
+#: en/revolution/modules/armies/pages/beastmen.adoc:169
 #, no-wrap
 msgid "[[dragon-ogre-shaggoth,†6]]6. Dragon Ogre Shaggoth"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:169
+#: en/revolution/modules/armies/pages/beastmen.adoc:172
 msgid ""
 "Dragon Ogre Shaggoth must always be given a separate order. It cannot be "
 "brigaded with other troops even with other Shaggoths."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:181
+#: en/revolution/modules/armies/pages/beastmen.adoc:184
 msgid ""
 "Shaggoth has a great many hits, 8 in fact, which are almost impossible to "
 "inflict during even a fairly lengthy combat engagement. Because Shaggoths "
@@ -488,18 +489,18 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:184
+#: en/revolution/modules/armies/pages/beastmen.adoc:187
 msgid "A Dragon Ogre Shaggoth causes terror in its enemies."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/beastmen.adoc:185
+#: en/revolution/modules/armies/pages/beastmen.adoc:188
 #, no-wrap
 msgid "[[doombull,†7]]7. Doombull"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:189
+#: en/revolution/modules/armies/pages/beastmen.adoc:192
 msgid ""
 "A unit joined by a Doombull cause terror. Also, Gors, Ungors and Bestigors "
 "joined by a Doombull will become subject to Bloodlust in the same way as "
@@ -507,39 +508,39 @@ msgid ""
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/beastmen.adoc:190
+#: en/revolution/modules/armies/pages/beastmen.adoc:193
 #, no-wrap
 msgid "[[tuskgor-chariot,†8]]8. Tuskgor Chariot"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:192
+#: en/revolution/modules/armies/pages/beastmen.adoc:195
 msgid ""
 "Beastlord or Wargors can ride a Tuskgor Chariot. A character riding a "
 "chariot adds +1 to his Attacks."
 msgstr ""
 
 #. type: Title ==
-#: en/revolution/modules/armies/pages/beastmen.adoc:197
+#: en/revolution/modules/armies/pages/beastmen.adoc:200
 #, no-wrap
 msgid "Beastmen spells"
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/beastmen.adoc:200
+#: en/revolution/modules/armies/pages/beastmen.adoc:203
 #, no-wrap
 msgid "Traitor Kin"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:206
+#: en/revolution/modules/armies/pages/beastmen.adoc:209
 msgid ""
 "_The Shaman dominates the beasts used by the enemy, turning them on their "
 "masters._"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:213
+#: en/revolution/modules/armies/pages/beastmen.adoc:216
 msgid ""
 "This spell can be cast on any enemy unit of Cavalry, Chariots or Monsters "
 "within range regardless of whether the Shaman can see it or not. The spell "
@@ -549,13 +550,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/beastmen.adoc:215
+#: en/revolution/modules/armies/pages/beastmen.adoc:218
 #, no-wrap
 msgid "Hunting for Gore"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:223
+#: en/revolution/modules/armies/pages/beastmen.adoc:226
 msgid ""
 "_The Shaman’s magic power arouses in the herd an uncontrollable desire to "
 "tear asunder any enemy and feast on their bloody remains. Rows of wild "
@@ -563,7 +564,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:230
+#: en/revolution/modules/armies/pages/beastmen.adoc:233
 msgid ""
 "The spell can be cast on an unengaged friendly unit within range regardless "
 "of whether the Shaman can see it or not. The spell affects only a single "
@@ -573,13 +574,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/beastmen.adoc:232
+#: en/revolution/modules/armies/pages/beastmen.adoc:235
 #, no-wrap
 msgid "Chaos Bolt"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:239
+#: en/revolution/modules/armies/pages/beastmen.adoc:242
 msgid ""
 "_The dark power of Chaos pulses through the Shaman. A foul incantation flows "
 "from his mouth which calls down a mighty lightning bolt from the heavens "
@@ -587,7 +588,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:246
+#: en/revolution/modules/armies/pages/beastmen.adoc:249
 msgid ""
 "This spell can be cast on an enemy unit. The Shaman must be able to see his "
 "target to use this spell. The spell cannot be directed at a unit engaged in "
@@ -597,20 +598,20 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/beastmen.adoc:248
+#: en/revolution/modules/armies/pages/beastmen.adoc:251
 #, no-wrap
 msgid "Power of Herd"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:255
+#: en/revolution/modules/armies/pages/beastmen.adoc:258
 msgid ""
 "_The Beastman Herd rise on the Shaman’s command.  Emboldened by his fervour "
 "they charge at the enemy with unbridled fury._"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/beastmen.adoc:262
+#: en/revolution/modules/armies/pages/beastmen.adoc:265
 msgid ""
 "This spell can be cast on all Gor, Ungor and Centigor units engaged in close "
 "combat and within range regardless of whether the Shaman can see them or "

@@ -7,18 +7,18 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title ==
 #: en/revolution/modules/rules/pages/magic.adoc:2
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:888
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:848
 #, no-wrap
 msgid "Magic"
 msgstr ""
@@ -43,8 +43,8 @@ msgid ""
 "Only Wizards can cast spells. The term ‘Wizard’ includes various types of "
 "sorcerer such as Orc Shamans, Elven Mages, Undead Liche Priests as well as "
 "human Wizards.  Every army’s magic is different and some are better than "
-"others as we shall see. Individual spells are listed in the xref:revolution:"
-"armies:index.adoc[Army Lists]."
+"others as we shall see. Individual spells are listed in the "
+"xref:revolution:armies:index.adoc[Army Lists]."
 msgstr ""
 
 #. type: Title ==
@@ -118,9 +118,10 @@ msgid ""
 "has been affected if a spell has worked by rolling the appropriate dice "
 "score, has not been dispelled or antimagicked, and its effect has been "
 "resolved on the unit as per the spell description.  Note that a spell might "
-"take full effect but still cause no damage – a xref:revolution:armies:empire."
-"adoc#ball-of-flame[Ball of Flame] inflicts 3 shooting attacks for example "
-"but all 3 might fail to score hits or hits might be nullified by armour."
+"take full effect but still cause no damage – a "
+"xref:revolution:armies:empire.adoc#ball-of-flame[Ball of Flame] inflicts 3 "
+"shooting attacks for example but all 3 might fail to score hits or hits "
+"might be nullified by armour."
 msgstr ""
 
 #. type: Plain text
@@ -223,8 +224,8 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/magic.adoc:158
 msgid ""
-"[.cost]#Cost – superior (units with 5 or more Attacks when charging)# [."
-"points]#30 pts#"
+"[.cost]#Cost – superior (units with 5 or more Attacks when charging)# "
+"[.points]#30 pts#"
 msgstr ""
 
 #. type: Plain text
@@ -330,8 +331,8 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/magic.adoc:208
 msgid ""
-"[.cost]#Cost – superior (units with 5 or more Attacks when charging)# [."
-"points]#15 pts#"
+"[.cost]#Cost – superior (units with 5 or more Attacks when charging)# "
+"[.points]#15 pts#"
 msgstr ""
 
 #. type: Plain text

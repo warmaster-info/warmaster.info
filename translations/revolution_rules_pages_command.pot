@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Block title
@@ -28,7 +28,7 @@ msgstr ""
 #: en/revolution/modules/rules/pages/characters.adoc:308
 #: en/revolution/modules/rules/pages/command.adoc:576
 #: en/revolution/modules/rules/pages/movement.adoc:378
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:872
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:832
 #, no-wrap
 msgid "Character movement"
 msgstr ""
@@ -69,16 +69,15 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:15
 msgid ""
-"The Command [.edit]#& Initiative# phase proceeds in the following sequence [."
-"bo5a]#of sub-phases. Of these, the Home Back sub-phase only applies to "
-"flying units and so is not considered further in this section, see xref:"
-"flying-units.adoc[]#."
+"The Command [.edit]#& Initiative# phase proceeds in the following sequence "
+"[.bo5a]#of sub-phases. Of these, the Home Back sub-phase only applies to "
+"flying units and so is not considered further in this section, see "
+"xref:flying-units.adoc[]#."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:17
-#, no-wrap
-msgid "*<<initiative-movement>>*\n"
+msgid "*<<initiative-movement>>*"
 msgstr ""
 
 #. type: Plain text
@@ -88,8 +87,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:20
-#, no-wrap
-msgid "*[.bo5a]#xref:flying-units.adoc#home-back[Home Back]#*\n"
+msgid "*[.bo5a]#xref:flying-units.adoc#home-back[Home Back]#*"
 msgstr ""
 
 #. type: Plain text
@@ -99,8 +97,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:23
-#, no-wrap
-msgid "*<<orders>>*\n"
+msgid "*<<orders>>*"
 msgstr ""
 
 #. type: Plain text
@@ -110,8 +107,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:26
-#, no-wrap
-msgid "*[.bo5a]#<<character-movement>>#*\n"
+msgid "*[.bo5a]#<<character-movement>>#*"
 msgstr ""
 
 #. type: Plain text
@@ -138,8 +134,8 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:52
 msgid ""
-"The distances moved by each type of unit vary, and are given in the xref:"
-"movement.adoc#movement-distances[Movement section]."
+"The distances moved by each type of unit vary, and are given in the "
+"xref:movement.adoc#movement-distances[Movement section]."
 msgstr ""
 
 #. type: Title ==
@@ -188,9 +184,9 @@ msgstr ""
 #: en/revolution/modules/rules/pages/command.adoc:106
 msgid ""
 "[.ancients]#During the Initiative sub-phase,# a unit can use its own "
-"initiative to either xref:movement.adoc#moving-chargers[charge] or xref:"
-"movement.adoc#the-path-of-evaders[evade] from the *closest visible enemy "
-"unit* within 20cm (see xref:game-values.adoc#visibility-on-the-"
+"initiative to either xref:movement.adoc#moving-chargers[charge] or "
+"xref:movement.adoc#the-path-of-evaders[evade] from the *closest visible "
+"enemy unit* within 20cm (see xref:game-values.adoc#visibility-on-the-"
 "battlefield[Visibility on the battlefield]).  [.edit]#A unit does not have "
 "to use its initiative, it# can instead wait until the [.edit]#Orders sub-"
 "phase# and attempt to move by means of an order.  The choice is the player’s "
@@ -209,9 +205,9 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:129
 msgid ""
-"A unit moving by initiative can move in one of two ways. It can either *xref:"
-"movement.adoc#moving-chargers[charge]* the enemy unit it is reacting to, "
-"assuming it is able to do so, or it can *xref:movement.adoc#the-path-of-"
+"A unit moving by initiative can move in one of two ways. It can either "
+"*xref:movement.adoc#moving-chargers[charge]* the enemy unit it is reacting "
+"to, assuming it is able to do so, or it can *xref:movement.adoc#the-path-of-"
 "evaders[evade]* from the enemy unit it is reacting to. Charging will bring "
 "the opposing units into close combat whilst evading is a deliberate move to "
 "avoid the enemy."
@@ -348,8 +344,8 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:270
 msgid ""
-"Issuing orders is one of the most important features of Warmaster.  [."
-"bo5a]#Only characters can issue orders – this is their primary function in "
+"Issuing orders is one of the most important features of Warmaster.  "
+"[.bo5a]#Only characters can issue orders – this is their primary function in "
 "the game.# This represents the process of relaying instructions by "
 "messenger, or a local commander’s interpretation of orders either given by "
 "signal or arranged before the battle."
@@ -373,8 +369,8 @@ msgstr ""
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:301
 msgid ""
-"The player [.bo5a]#first nominates a unit that# he wishes to move [."
-"bo5a]#and indicates the character that will give the necessary order#.  He "
+"The player [.bo5a]#first nominates a unit that# he wishes to move "
+"[.bo5a]#and indicates the character that will give the necessary order#.  He "
 "must then take a dice test to determine if the order is received and acted "
 "upon. This works in the following way:"
 msgstr ""
@@ -386,12 +382,12 @@ msgstr ""
 msgid ""
 "Roll 2D6 (i.e., roll two dice and add the results to get a score of between "
 "2 and 12). If the score is equal to or less than the character’s Command "
-"value then the unit has received its order and can move full pace (see xref::"
-"movement.adoc#movement-distances[Movement [.edit]#distances#]). If the score "
-"is more than the character’s Command value then the unit has not received "
-"its order.  [.edit]#If this is the unit’s first order then# it can move only "
-"half pace. This represents unit’s commanders being able to act on their own "
-"to some limited extent."
+"value then the unit has received its order and can move full pace (see "
+"xref::movement.adoc#movement-distances[Movement [.edit]#distances#]). If the "
+"score is more than the character’s Command value then the unit has not "
+"received its order.  [.edit]#If this is the unit’s first order then# it can "
+"move only half pace. This represents unit’s commanders being able to act on "
+"their own to some limited extent."
 msgstr ""
 
 #. type: Title ===
@@ -593,8 +589,8 @@ msgid ""
 "If the unit you want to move is in dense terrain then there is a Command "
 "penalty of −1. The penalty applies if at least one stand is even partially "
 "within dense terrain.  Typical dense terrain features are woods, in and "
-"around buildings, ruins and similar. See the xref::movement."
-"adoc#terrain[Movement section for more about dense terrain]."
+"around buildings, ruins and similar. See the "
+"xref::movement.adoc#terrain[Movement section for more about dense terrain]."
 msgstr ""
 
 #. type: Table
@@ -648,22 +644,18 @@ msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/command.adoc:546
-#, no-wrap
 msgid ""
-"*Battle Plans:* All Characters have +1 bonus to their\n"
-"Command value for their first command of the first\n"
-"turn. This represents a better state of organisation\n"
-"and communication before the battle commences.\n"
-"Note that the Command value can never exceed 10.\n"
+"*Battle Plans:* All Characters have +1 bonus to their Command value for "
+"their first command of the first turn. This represents a better state of "
+"organisation and communication before the battle commences.  Note that the "
+"Command value can never exceed 10."
 msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/command.adoc:550
-#, no-wrap
 msgid ""
-"*Heavy Cavalry:* a Cavalry unit with 4+ Armour\n"
-"has an additional −1 penalty for the second and any\n"
-"subsequent order.\n"
+"*Heavy Cavalry:* a Cavalry unit with 4+ Armour has an additional −1 penalty "
+"for the second and any subsequent order."
 msgstr ""
 
 #. type: Title ==
@@ -803,8 +795,8 @@ msgid ""
 "terrain, if the brigade has moved before or if any units have lost "
 "casualties. Don’t apply any penalties more than once (if two units are in "
 "dense terrain for example) and in the case of casualties apply the penalty "
-"for the unit which has lost the most stands. If your test is successful, [."
-"ancients]#then *all* the units have received an order, if the test is "
+"for the unit which has lost the most stands. If your test is successful, "
+"[.ancients]#then *all* the units have received an order, if the test is "
 "failed, *all* the units have failed to receive an order# and the whole "
 "brigade moves at half pace or doesn’t move [.edit]#further# depending on "
 "whether it is a first or subsequent order (see xref::command.adoc#giving-an-"
@@ -879,8 +871,8 @@ msgstr ""
 msgid ""
 "During a battle, units may be moved into touch to form a new brigade. "
 "However, a brigade cannot be formed and subsequently moved in the same "
-"Command phase. Units must be in a brigade at the start of the [."
-"ancients]#Orders sub-phase# to move as a brigade.  [.ancients]#This means it "
-"is necessary to arrange units so that they touch in one turn if they are to "
-"be given a brigade order in the next.#"
+"Command phase. Units must be in a brigade at the start of the "
+"[.ancients]#Orders sub-phase# to move as a brigade.  [.ancients]#This means "
+"it is necessary to arrange units so that they touch in one turn if they are "
+"to be given a brigade order in the next.#"
 msgstr ""

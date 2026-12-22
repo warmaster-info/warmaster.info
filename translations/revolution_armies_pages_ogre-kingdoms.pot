@@ -7,13 +7,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Title ===
@@ -28,7 +28,7 @@ msgstr ""
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -61,47 +61,47 @@ msgstr ""
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:197
-#: en/revolution/modules/armies/pages/albion.adoc:210
+#: en/revolution/modules/armies/pages/albion.adoc:194
+#: en/revolution/modules/armies/pages/albion.adoc:207
 #: en/revolution/modules/armies/pages/araby.adoc:277
-#: en/revolution/modules/armies/pages/beastmen.adoc:218
-#: en/revolution/modules/armies/pages/beastmen.adoc:235
+#: en/revolution/modules/armies/pages/beastmen.adoc:221
+#: en/revolution/modules/armies/pages/beastmen.adoc:238
 #: en/revolution/modules/armies/pages/bretonnia.adoc:264
 #: en/revolution/modules/armies/pages/bretonnia.adoc:283
 #: en/revolution/modules/armies/pages/cathay.adoc:248
-#: en/revolution/modules/armies/pages/chaos.adoc:200
-#: en/revolution/modules/armies/pages/chaos.adoc:235
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:277
-#: en/revolution/modules/armies/pages/daemons.adoc:222
-#: en/revolution/modules/armies/pages/daemons.adoc:238
-#: en/revolution/modules/armies/pages/dark-elves.adoc:223
-#: en/revolution/modules/armies/pages/goblins.adoc:203
-#: en/revolution/modules/armies/pages/goblins.adoc:236
+#: en/revolution/modules/armies/pages/chaos.adoc:207
+#: en/revolution/modules/armies/pages/chaos.adoc:242
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:281
+#: en/revolution/modules/armies/pages/daemons.adoc:226
+#: en/revolution/modules/armies/pages/daemons.adoc:242
+#: en/revolution/modules/armies/pages/dark-elves.adoc:226
+#: en/revolution/modules/armies/pages/goblins.adoc:209
+#: en/revolution/modules/armies/pages/goblins.adoc:242
 #: en/revolution/modules/armies/pages/high-elves.adoc:196
 #: en/revolution/modules/armies/pages/high-elves.adoc:231
-#: en/revolution/modules/armies/pages/kislev.adoc:249
+#: en/revolution/modules/armies/pages/kislev.adoc:252
 #: en/revolution/modules/armies/pages/lizardmen.adoc:238
 #: en/revolution/modules/armies/pages/lizardmen.adoc:294
-#: en/revolution/modules/armies/pages/norse.adoc:201
-#: en/revolution/modules/armies/pages/norse.adoc:255
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:210
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:249
+#: en/revolution/modules/armies/pages/norse.adoc:204
+#: en/revolution/modules/armies/pages/norse.adoc:258
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:206
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:245
 #: en/revolution/modules/armies/pages/orcs.adoc:193
-#: en/revolution/modules/armies/pages/skaven.adoc:259
-#: en/revolution/modules/armies/pages/skaven.adoc:276
+#: en/revolution/modules/armies/pages/skaven.adoc:265
+#: en/revolution/modules/armies/pages/skaven.adoc:282
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:185
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:255
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:196
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:247
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:196
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:199
 #: en/revolution/modules/armies/pages/wood-elves.adoc:227
 #: en/revolution/modules/armies/pages/wood-elves.adoc:256
 #: en/revolution/modules/armies/partials/empire-spells.adoc:5
@@ -111,11 +111,11 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/armies/pages/bretonnia.adoc:227
-#: en/revolution/modules/armies/pages/chaos.adoc:162
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:234
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:229
+#: en/revolution/modules/armies/pages/chaos.adoc:169
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:238
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:225
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:218
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:213
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:216
 msgid "[.cost]#4+ to cast# [.points]#Range N/A#"
 msgstr ""
 
@@ -128,85 +128,71 @@ msgstr ""
 
 #. type: Attribute :bull-ogres:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:19
-#, no-wrap
 msgid "Bull Ogres"
 msgstr ""
 
 #. type: Attribute :leadbelchers:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:20
-#, no-wrap
 msgid "Leadbelchers"
 msgstr ""
 
 #. type: Attribute :ironguts:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:21
-#, no-wrap
 msgid "Ironguts"
 msgstr ""
 
 #. type: Attribute :yhetees:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:22
-#, no-wrap
 msgid "Yhetees"
 msgstr ""
 
 #. type: Attribute :gnoblars:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:23
-#, no-wrap
 msgid "Gnoblars"
 msgstr ""
 
 #. type: Attribute :gorgers:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:24
-#, no-wrap
 msgid "Gorgers"
 msgstr ""
 
 #. type: Attribute :rhinox-riders:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:25
-#, no-wrap
 msgid "Rhinox Riders"
 msgstr ""
 
 #. type: Attribute :sabretusks:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:26
-#, no-wrap
 msgid "Sabretusks"
 msgstr ""
 
 #. type: Attribute :slave-giant:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:27
-#, no-wrap
 msgid "Slave Giant"
 msgstr ""
 
 #. type: Attribute :scrap-launcher:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:28
-#, no-wrap
 msgid "Scrap Launcher"
 msgstr ""
 
 #. type: Attribute :tyrant:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:29
-#, no-wrap
 msgid "Tyrant"
 msgstr ""
 
 #. type: Attribute :bruiser:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:30
-#, no-wrap
 msgid "Bruiser"
 msgstr ""
 
 #. type: Attribute :butcher:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:31
-#, no-wrap
 msgid "Butcher"
 msgstr ""
 
 #. type: Attribute :bull-rhinox:
 #: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:32
-#, no-wrap
 msgid "Bull Rhinox"
 msgstr ""
 
@@ -305,44 +291,34 @@ msgstr ""
 msgid "[[bull-ogres,†1]]1. Bull Ogres"
 msgstr ""
 
-#. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:118
-msgid ""
-"If an Ogre unit can use its initiative to charge an enemy unit of humans at "
-"the start of the Command phase then it must do so. This happens "
-"automatically and their commander can do nothing about it. ‘Humans’ "
-"encompasses all men including Chaos Warriors and Marauders, but not Dwarfs, "
-"Elves etc."
-msgstr ""
-
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:119
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:115
 #, no-wrap
 msgid "[[leadbelchers,†2]]2. Leadbelchers"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:122
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:118
 msgid ""
 "Leadbelchers’ cannons have a range of 15cm.  Leadbelchers’ shooting attacks "
 "impose a −1 penalty to armour rolls."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:123
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:119
 #, no-wrap
 msgid "[[yhetees,†3]]3. Yhetees"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:126
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:122
 msgid ""
 "If a unit of Yhetees charges against an enemy in the open it receives an "
 "additional +1 Attack modifier in the same way as chariots and monsters."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:131
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:127
 msgid ""
 "A Yhetee unit can only give support and be supported by other Yhetee units, "
 "must pursue retreating enemies where possible and must advance into a combat "
@@ -350,20 +326,20 @@ msgid ""
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:132
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:128
 #, no-wrap
 msgid "[[gnoblars,†4]]4. Gnoblars"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:134
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:130
 msgid ""
 "This unit is allowed to shoot as if it had bows but its range is reduced to "
 "15cm."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:139
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:135
 msgid ""
 "A Gnoblar stand cannot be supported by other kinds of infantry – only by "
 "other Gnoblar stands. Note, however, that Gnoblars can support other kinds "
@@ -371,23 +347,23 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:141
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:137
 msgid "Gnoblars cannot be given magic items."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:144
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:140
 msgid "Characters cannot join Gnoblar units."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:145
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:141
 #, no-wrap
 msgid "[[gorgers,†5]]5. Gorgers"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:150
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:146
 msgid ""
 "When trying to issue an order to a unit of Gorgers or to a brigade that "
 "contains a unit of Gorgers, there is always a −1 Command penalty due their "
@@ -396,7 +372,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:161
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:157
 msgid ""
 "Treat the order as issued to the nominated point, and apply the Gorgers’ "
 "standard −1 command penalty and any modifiers for proximity of enemy.  Once "
@@ -405,84 +381,84 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:163
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:159
 msgid "Gorgers don’t suffer the usual −1 Command penalty for Dense Terrain."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:164
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:160
 #, no-wrap
 msgid "[[rhinox-riders,†6]]6. Rhinox Riders"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:166
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:162
 msgid "Units of Rhinox Riders are unaffected by terror."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:169
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:165
 msgid ""
 "Rhinox Riders receive +1 Attack when charging against an enemy in open in "
 "the same way as chariots and monsters."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:170
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:166
 #, no-wrap
 msgid "[[slave-giant,†7]]7. Slave Giant"
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:173
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:169
 #, no-wrap
 msgid "[[scrap-launcher,†8]]8. Scrap Launcher"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:175
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:171
 msgid ""
 "Scrap Launcher is a xref:rules:artillery-and-machines.adoc#stone-"
 "thrower[Stone Thrower] as described in the Warmaster Rulebook."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:176
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:172
 #, no-wrap
 msgid "[[bull-rhinox,†9]]9. Bull Rhinox"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:178
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:174
 msgid "Tyrants, Bruisers and Butchers may ride the Bull Rhinox."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:181
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:177
 msgid ""
 "A unit that is joined with a character mounted on this huge beast causes "
 "terror in enemies."
 msgstr ""
 
 #. type: Title ==
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:186
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:182
 #, no-wrap
 msgid "Ogre Kingdoms spells"
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:189
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:185
 #, no-wrap
 msgid "Tooth Cracker"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:192
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:188
 msgid "[.cost]#3+ to cast# [.points]#Range 30cm#"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:197
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:193
 msgid ""
 "_The Butcher grinds his way through a lump of earth encrusted bedrock taken "
 "from the peak of a mountain, imbuing himself and his fellows with "
@@ -491,14 +467,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:200
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:196
 msgid ""
 "This spell can only be cast on an unengaged friendly unit within range "
 "regardless of whether the Butcher can see it or not."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:205
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:201
 msgid ""
 "The target friendly unit can’t be driven back by enemy shooting attacks "
 "until your next turn. In addition the unit cannot become confused for any "
@@ -506,13 +482,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:207
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:203
 #, no-wrap
 msgid "Bone Cruncher"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:215
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:211
 msgid ""
 "_Shovelling dry bones into his mouth, the Butcher painfully crunches his way "
 "through femurs, ribs and skulls. As he points at his foes and spits his "
@@ -520,7 +496,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:219
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:215
 msgid ""
 "This spell can be cast on an enemy unit. The Butcher must be able to see his "
 "target to use this spell. The spell cannot be directed at a unit engaged in "
@@ -528,7 +504,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:224
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:220
 msgid ""
 "Bone Cruncher is treated like three ordinary shooting attacks except that "
 "armour has no effect (all targets count as having no armour). A unit can be "
@@ -536,13 +512,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:226
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:222
 #, no-wrap
 msgid "Bull Gorger"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:234
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:230
 msgid ""
 "_The Butcher greedily devours the heart of a Bull Rhinox, no doubt enjoying "
 "the feast of healthy blood and muscle whilst he imbues himself and his "
@@ -550,7 +526,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:238
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:234
 msgid ""
 "This spell can be cast if the Butcher has joined a unit in combat.  The "
 "spell affects the unit he has joined. The effect lasts for the duration of "
@@ -558,7 +534,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:244
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:240
 msgid ""
 "Every stand in the unit, including characters that have joined the unit, "
 "adds +1 to its Attacks value. As the Butcher must join the unit to cast the "
@@ -568,13 +544,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:246
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:242
 #, no-wrap
 msgid "Troll Guts"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:254
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:250
 msgid ""
 "_The Ogre Butcher forces down the toxic guts of a Stone Troll, great "
 "quantities of acid and bile ravaging his much-abused gut as he transfers the "
@@ -582,14 +558,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:257
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:253
 msgid ""
 "This spell can be cast on one friendly unit within range that is engaged in "
 "combat."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:262
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:258
 msgid ""
 "The affected unit increases its Hits value by +1 until the end of the "
 "following Combat phase. At the end of the following Combat phase, the unit’s "
