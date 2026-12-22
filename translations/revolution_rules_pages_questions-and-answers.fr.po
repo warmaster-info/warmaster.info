@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-02-15 15:01+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_rules_pages_questions-and-answers/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -659,10 +659,11 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:337
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:31
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:143
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:176
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:184
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:24
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:33
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:145
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:178
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:186
 msgid "Yes."
 msgstr ""
 
@@ -701,7 +702,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:352
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:116
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:118
 msgid "No."
 msgstr ""
 
@@ -1050,23 +1051,25 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:505
-#, no-wrap
 msgid ""
-"*Basic pursuit* – If a stand can pursue straight forwards so that its front edge contacts a retreating enemy stand,\n"
-"it must do this. Once all stands from the unit that can pursue straight forwards have done so, any remaining\n"
-"stands in the pursuing unit can be placed into formation as the owning player wishes, including into support, or\n"
-"into the flanks or rear of the retreating enemy, provided they do not exceed a full pace move.\n"
+"*Basic pursuit* – If a stand can pursue straight forwards so that its front "
+"edge contacts a retreating enemy stand, it must do this. Once all stands "
+"from the unit that can pursue straight forwards have done so, any remaining "
+"stands in the pursuing unit can be placed into formation as the owning "
+"player wishes, including into support, or into the flanks or rear of the "
+"retreating enemy, provided they do not exceed a full pace move."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/questions-and-answers.adoc:511
-#, no-wrap
 msgid ""
-"*Indirect pursuit* – If there are no enemy stands directly in front of a pursuing unit's stands, and it can draw line\n"
-"of sight to the retreating unit, then take any one stand from the pursuing unit that has a clear path to the\n"
-"retreating enemy and move it into base contact with the nearest visible retreating enemy stand, exactly as you\n"
-"would for a charge. Any remaining pursuing stands can then be placed as you wish in the same way as for basic\n"
-"pursuits.\n"
+"*Indirect pursuit* – If there are no enemy stands directly in front of a "
+"pursuing unit's stands, and it can draw line of sight to the retreating "
+"unit, then take any one stand from the pursuing unit that has a clear path "
+"to the retreating enemy and move it into base contact with the nearest "
+"visible retreating enemy stand, exactly as you would for a charge. Any "
+"remaining pursuing stands can then be placed as you wish in the same way as "
+"for basic pursuits."
 msgstr ""
 
 #. type: Plain text

@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-02-15 15:01+0000\n"
 "Last-Translator: Calcipox <calcipox@proton.me>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_rules_pages_confusion/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -36,9 +36,9 @@ msgstr ""
 #: en/revolution/modules/rules/pages/movement.adoc:538
 #: en/revolution/modules/rules/pages/movement.adoc:706
 #: en/revolution/modules/rules/pages/movement.adoc:767
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:224
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:229
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:232
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:226
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:231
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:234
 #, no-wrap
 msgid "{empty}"
 msgstr "{empty}"
@@ -77,8 +77,7 @@ msgstr ""
 #.  First one is not in Bo5A.
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:16
-#, no-wrap
-msgid "*Burst through by evaders.*\n"
+msgid "*Burst through by evaders.*"
 msgstr ""
 
 #. type: Plain text
@@ -93,8 +92,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:25
-#, no-wrap
-msgid "*Driven back [.bo5a]#on a 6# by shooting*\n"
+msgid "*Driven back [.bo5a]#on a 6# by shooting*"
 msgstr ""
 
 #. type: Plain text
@@ -107,8 +105,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:31
-#, no-wrap
-msgid "*Driven back/falling back into impassable terrain*\n"
+msgid "*Driven back/falling back into impassable terrain*"
 msgstr ""
 
 #. type: Plain text
@@ -123,8 +120,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:39
-#, no-wrap
-msgid "*Driven back/falling back into enemy [.edit]#contact# or combat*\n"
+msgid "*Driven back/falling back into enemy [.edit]#contact# or combat*"
 msgstr ""
 
 #. type: Plain text
@@ -140,8 +136,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:51
-#, no-wrap
-msgid "*Unable to Fall back to 1cm from enemy or combat*\n"
+msgid "*Unable to Fall back to 1cm from enemy or combat*"
 msgstr ""
 
 #. type: Plain text
@@ -154,8 +149,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:58
-#, no-wrap
-msgid "*[.bo5a]#Friends making way on a 6#*\n"
+msgid "*[.bo5a]#Friends making way on a 6#*"
 msgstr ""
 
 #. type: Plain text
@@ -170,8 +164,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:68
-#, no-wrap
-msgid "*Driven back through friends who do not make way*\n"
+msgid "*Driven back through friends who do not make way*"
 msgstr ""
 
 #. type: Plain text
@@ -186,8 +179,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/confusion.adoc:77
-#, no-wrap
-msgid "*Making way [.bo5a]#on a 6#*\n"
+msgid "*Making way [.bo5a]#on a 6#*"
 msgstr ""
 
 #. type: Plain text

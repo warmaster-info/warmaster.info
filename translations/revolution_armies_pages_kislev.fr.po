@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_armies_pages_kislev/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -34,7 +34,6 @@ msgstr ""
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:27
 #: en/revolution/modules/armies/pages/wood-elves.adoc:34
 #: en/revolution/modules/armies/partials/table-attributes.adoc:44
-#, no-wrap
 msgid "General"
 msgstr "Général"
 
@@ -55,7 +54,6 @@ msgstr "Général"
 #: en/revolution/modules/armies/pages/skaven.adoc:30
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:28
 #: en/revolution/modules/armies/partials/table-attributes.adoc:45
-#, no-wrap
 msgid "Hero"
 msgstr "Héros"
 
@@ -71,7 +69,7 @@ msgstr "Héros"
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -104,68 +102,68 @@ msgstr "Héros"
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr "Règles Spéciales"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:179
+#: en/revolution/modules/armies/pages/albion.adoc:176
 #: en/revolution/modules/armies/pages/araby.adoc:230
-#: en/revolution/modules/armies/pages/beastmen.adoc:203
+#: en/revolution/modules/armies/pages/beastmen.adoc:206
 #: en/revolution/modules/armies/pages/bretonnia.adoc:248
 #: en/revolution/modules/armies/pages/cathay.adoc:212
 #: en/revolution/modules/armies/pages/cathay.adoc:231
-#: en/revolution/modules/armies/pages/chaos.adoc:180
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:264
-#: en/revolution/modules/armies/pages/goblins.adoc:251
+#: en/revolution/modules/armies/pages/chaos.adoc:187
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:268
+#: en/revolution/modules/armies/pages/goblins.adoc:257
 #: en/revolution/modules/armies/pages/high-elves.adoc:212
-#: en/revolution/modules/armies/pages/kislev.adoc:264
-#: en/revolution/modules/armies/pages/norse.adoc:189
+#: en/revolution/modules/armies/pages/kislev.adoc:267
+#: en/revolution/modules/armies/pages/norse.adoc:192
 #: en/revolution/modules/armies/pages/orcs.adoc:235
-#: en/revolution/modules/armies/pages/skaven.adoc:244
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:225
+#: en/revolution/modules/armies/pages/skaven.adoc:250
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:228
 #: en/revolution/modules/armies/pages/wood-elves.adoc:241
 #: en/revolution/modules/armies/partials/empire-spells.adoc:47
 msgid "[.cost]#4+ to cast# [.points]#Range 30cm#"
 msgstr "[.cost]#4+ pour lancer# [.points]#Portée 30cm#"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:197
-#: en/revolution/modules/armies/pages/albion.adoc:210
+#: en/revolution/modules/armies/pages/albion.adoc:194
+#: en/revolution/modules/armies/pages/albion.adoc:207
 #: en/revolution/modules/armies/pages/araby.adoc:277
-#: en/revolution/modules/armies/pages/beastmen.adoc:218
-#: en/revolution/modules/armies/pages/beastmen.adoc:235
+#: en/revolution/modules/armies/pages/beastmen.adoc:221
+#: en/revolution/modules/armies/pages/beastmen.adoc:238
 #: en/revolution/modules/armies/pages/bretonnia.adoc:264
 #: en/revolution/modules/armies/pages/bretonnia.adoc:283
 #: en/revolution/modules/armies/pages/cathay.adoc:248
-#: en/revolution/modules/armies/pages/chaos.adoc:200
-#: en/revolution/modules/armies/pages/chaos.adoc:235
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:277
-#: en/revolution/modules/armies/pages/daemons.adoc:222
-#: en/revolution/modules/armies/pages/daemons.adoc:238
-#: en/revolution/modules/armies/pages/dark-elves.adoc:223
-#: en/revolution/modules/armies/pages/goblins.adoc:203
-#: en/revolution/modules/armies/pages/goblins.adoc:236
+#: en/revolution/modules/armies/pages/chaos.adoc:207
+#: en/revolution/modules/armies/pages/chaos.adoc:242
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:281
+#: en/revolution/modules/armies/pages/daemons.adoc:226
+#: en/revolution/modules/armies/pages/daemons.adoc:242
+#: en/revolution/modules/armies/pages/dark-elves.adoc:226
+#: en/revolution/modules/armies/pages/goblins.adoc:209
+#: en/revolution/modules/armies/pages/goblins.adoc:242
 #: en/revolution/modules/armies/pages/high-elves.adoc:196
 #: en/revolution/modules/armies/pages/high-elves.adoc:231
-#: en/revolution/modules/armies/pages/kislev.adoc:249
+#: en/revolution/modules/armies/pages/kislev.adoc:252
 #: en/revolution/modules/armies/pages/lizardmen.adoc:238
 #: en/revolution/modules/armies/pages/lizardmen.adoc:294
-#: en/revolution/modules/armies/pages/norse.adoc:201
-#: en/revolution/modules/armies/pages/norse.adoc:255
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:210
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:249
+#: en/revolution/modules/armies/pages/norse.adoc:204
+#: en/revolution/modules/armies/pages/norse.adoc:258
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:206
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:245
 #: en/revolution/modules/armies/pages/orcs.adoc:193
-#: en/revolution/modules/armies/pages/skaven.adoc:259
-#: en/revolution/modules/armies/pages/skaven.adoc:276
+#: en/revolution/modules/armies/pages/skaven.adoc:265
+#: en/revolution/modules/armies/pages/skaven.adoc:282
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:185
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:255
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:196
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:247
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:196
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:199
 #: en/revolution/modules/armies/pages/wood-elves.adoc:227
 #: en/revolution/modules/armies/pages/wood-elves.adoc:256
 #: en/revolution/modules/armies/partials/empire-spells.adoc:5
@@ -177,16 +175,15 @@ msgstr "[.cost]#5+ pour lancer# [.points]#Portée 30cm#"
 #: en/revolution/modules/armies/pages/araby.adoc:20
 #: en/revolution/modules/armies/pages/bretonnia.adoc:20
 #: en/revolution/modules/armies/pages/kislev.adoc:23
-#, no-wrap
 msgid "Bowmen"
 msgstr "Archers"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:279
-#: en/revolution/modules/armies/pages/kislev.adoc:232
+#: en/revolution/modules/armies/pages/dark-elves.adoc:282
+#: en/revolution/modules/armies/pages/kislev.adoc:235
 #: en/revolution/modules/armies/pages/lizardmen.adoc:275
-#: en/revolution/modules/armies/pages/norse.adoc:226
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:181
+#: en/revolution/modules/armies/pages/norse.adoc:229
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:184
 msgid "[.cost]#5+ to cast# [.points]#Range N/A#"
 msgstr "[.cost]#5+ pour lancer# [.points]#Portée N/A#"
 
@@ -199,74 +196,62 @@ msgstr "Kislev"
 
 #. type: Attribute :winged-lancers:
 #: en/revolution/modules/armies/pages/kislev.adoc:20
-#, no-wrap
 msgid "Winged Lancers"
 msgstr "Lanciers Ailés"
 
 #. type: Attribute :horse-archers:
 #: en/revolution/modules/armies/pages/kislev.adoc:21
-#, no-wrap
 msgid "Horse Archers"
 msgstr "Archers à Cheval"
 
 #. type: Attribute :cossacks:
 #: en/revolution/modules/armies/pages/kislev.adoc:22
-#, no-wrap
 msgid "Cossacks"
 msgstr "Kossars"
 
 #. type: Attribute :red-guard:
 #: en/revolution/modules/armies/pages/kislev.adoc:24
-#, no-wrap
 msgid "Red Guard"
 msgstr "Gardes Rouges"
 
 #. type: Attribute :axemen:
 #: en/revolution/modules/armies/pages/kislev.adoc:25
-#, no-wrap
 msgid "Axemen"
 msgstr "Bûcherons"
 
 #. type: Attribute :bears:
 #: en/revolution/modules/armies/pages/kislev.adoc:26
-#, no-wrap
 msgid "Bears"
 msgstr "Ours"
 
 #. type: Attribute :war-wagon:
 #: en/revolution/modules/armies/pages/kislev.adoc:27
-#, no-wrap
 msgid "War Wagon"
 msgstr "Chariots de Guerre"
 
 #. type: Attribute :shaman:
 #: en/revolution/modules/armies/pages/kislev.adoc:30
 #: en/revolution/modules/armies/pages/norse.adoc:30
-#, no-wrap
 msgid "Shaman"
 msgstr "Chaman"
 
 #. type: Attribute :bear:
 #: en/revolution/modules/armies/pages/kislev.adoc:31
-#, no-wrap
 msgid "Bear"
 msgstr "Ours"
 
 #. type: Attribute :yozhin:
 #: en/revolution/modules/armies/pages/kislev.adoc:32
-#, no-wrap
 msgid "Yozhin"
 msgstr "Yozhin"
 
 #. type: Attribute :tzarina:
 #: en/revolution/modules/armies/pages/kislev.adoc:33
-#, no-wrap
 msgid "Tzarina"
 msgstr "Tzarine"
 
 #. type: Attribute :shoot-360-15cm:
 #: en/revolution/modules/armies/pages/kislev.adoc:34
-#, no-wrap
 msgid "Kislevite Horsemen"
 msgstr ""
 
@@ -441,9 +426,9 @@ msgid ""
 "whilst an armour value of 6+ can’t save against a handgun."
 msgstr ""
 "En plus de la traditionnelle grande hache kislévite, les Gardes Rouges sont "
-"équipés d'arquebuses. Lorsque vous tirez avec une arquebuse, retirez 1 à l’"
-"Armure de la cible : une Armure de 3+ passe à 4+, une armure de 4+ à 5+, une "
-"de 5+ à 6+. Une Armure de 6+ n’arrête pas les tirs d’arquebuse."
+"équipés d'arquebuses. Lorsque vous tirez avec une arquebuse, retirez 1 à "
+"l’Armure de la cible : une Armure de 3+ passe à 4+, une armure de 4+ à 5+, "
+"une de 5+ à 6+. Une Armure de 6+ n’arrête pas les tirs d’arquebuse."
 
 #. type: Labeled list
 #: en/revolution/modules/armies/pages/kislev.adoc:122
@@ -616,14 +601,21 @@ msgstr ""
 "défensive, compte comme étant défendu pour les tirs et le combat. Cet "
 "avantage ne s’applique qu’au premier tour de combat."
 
+#. type: Plain text
+#: en/revolution/modules/armies/pages/kislev.adoc:193
+msgid ""
+"The Q&A has xref:rules:unit-questions-and-answers.adoc#flagellants-"
+"confusion[further information on laagering and unlaagering]."
+msgstr ""
+
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/kislev.adoc:191
+#: en/revolution/modules/armies/pages/kislev.adoc:194
 #, no-wrap
 msgid "[[bear-mount,†7]]7. Bear Mount"
 msgstr "[[bear-mount,†7]]7. Ours Monté"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:193
+#: en/revolution/modules/armies/pages/kislev.adoc:196
 msgid ""
 "Generals, Heroes and Shamans can ride a Bear mount. The Bear adds +1 Attack "
 "to that of its rider."
@@ -632,13 +624,13 @@ msgstr ""
 "ajoute +1 Attaque à leur profil."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/kislev.adoc:194
+#: en/revolution/modules/armies/pages/kislev.adoc:197
 #, no-wrap
 msgid "[[yozhin,†8]]8. Yozhin"
 msgstr "[[yozhin,†8]]8. Yozhin"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:200
+#: en/revolution/modules/armies/pages/kislev.adoc:203
 msgid ""
 "This creature has lived in swamps near Praag since the great incursion of "
 "Chaos. Yozhin strongly hates any kind of Chaos, being (possibly) a Chaos-"
@@ -652,14 +644,14 @@ msgstr ""
 "peut être accompagné de Yozhin."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:202
+#: en/revolution/modules/armies/pages/kislev.adoc:205
 msgid "[.edit]#Yozhin may enter water, bogs or swamps without restriction.#"
 msgstr ""
 "[.edit]#Yozhin peut se déplacer dans l’eau, les tourbières et les marais "
 "sans restriction.#"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:205
+#: en/revolution/modules/armies/pages/kislev.adoc:208
 msgid ""
 "A unit that has been joined by [.edit]#a Shaman riding Yozhin# causes terror "
 "in its enemies."
@@ -668,18 +660,18 @@ msgstr ""
 "terreur."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:208
+#: en/revolution/modules/armies/pages/kislev.adoc:211
 msgid "Yozhin adds +1 Attack to Shaman’s attacks value."
 msgstr "Yozhin ajoute +1 à la valeur d’Attaque du Chaman."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/kislev.adoc:209
+#: en/revolution/modules/armies/pages/kislev.adoc:212
 #, no-wrap
 msgid "[[tzarina,†9]]9. Tzarina"
 msgstr "[[tzarina,†9]]9. Tzarine"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:212
+#: en/revolution/modules/armies/pages/kislev.adoc:215
 msgid ""
 "The General may be a Tzarina of the royal blood – perhaps Tzarina Katrina "
 "herself. The Tzarina rides a horse-drawn sled – note this is not a chariot!"
@@ -689,7 +681,7 @@ msgstr ""
 "qu’il n’est pas considéré comme un char !"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:216
+#: en/revolution/modules/armies/pages/kislev.adoc:219
 msgid ""
 "The Tzarina can cast spells like a Wizard and can carry a magic item "
 "restricted to a Wizard if desired."
@@ -698,7 +690,7 @@ msgstr ""
 "objets magiques limités aux Sorciers."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:221
+#: en/revolution/modules/armies/pages/kislev.adoc:224
 msgid ""
 "Once during the battle the Tzarina can add +1 to the dice when attempting to "
 "cast a spell. The player must announce that the Tzarina’s special spell "
@@ -709,19 +701,19 @@ msgstr ""
 "capacité avant de jeter le dé."
 
 #. type: Title ==
-#: en/revolution/modules/armies/pages/kislev.adoc:226
+#: en/revolution/modules/armies/pages/kislev.adoc:229
 #, no-wrap
 msgid "Kislev spells"
 msgstr "Sorts Kislévites"
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/kislev.adoc:229
+#: en/revolution/modules/armies/pages/kislev.adoc:232
 #, no-wrap
 msgid "Monster Bear!"
 msgstr "Forme d’Ours"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:235
+#: en/revolution/modules/armies/pages/kislev.adoc:238
 msgid ""
 "_The Wizard transforms himself into a gigantic ferocious supernatural bear "
 "and hurls himself into the enemy’s ranks._"
@@ -730,7 +722,7 @@ msgstr ""
 "toutes griffes et crocs dehors._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:239
+#: en/revolution/modules/armies/pages/kislev.adoc:242
 msgid ""
 "The Wizard can cast this spell on himself if he has joined a unit that is "
 "engaged in combat. The spell lasts for the duration of the following Combat "
@@ -741,7 +733,7 @@ msgstr ""
 "prochaine phase de combat."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:244
+#: en/revolution/modules/armies/pages/kislev.adoc:247
 msgid ""
 "The unit causes terror and the Wizard gains a further +2 Attack bonus that "
 "he adds to the unit in the regular way. Note that if the Tzarina uses this "
@@ -754,13 +746,13 @@ msgstr ""
 "Forme d’Ours)."
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/kislev.adoc:246
+#: en/revolution/modules/armies/pages/kislev.adoc:249
 #, no-wrap
 msgid "Icy Blast"
 msgstr "Salve Glaciale"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:252
+#: en/revolution/modules/armies/pages/kislev.adoc:255
 msgid ""
 "_An icy blast shoots from the Wizard’s outstretched arm and strikes his "
 "foes._"
@@ -769,7 +761,7 @@ msgstr ""
 "frapper ses ennemis._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:259
+#: en/revolution/modules/armies/pages/kislev.adoc:262
 msgid ""
 "This spell can be cast on an enemy unit. The Wizard must be able to see his "
 "target to use this spell. The spell cannot be directed at a unit engaged in "
@@ -785,13 +777,13 @@ msgstr ""
 "que par des tirs ordinaires."
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/kislev.adoc:261
+#: en/revolution/modules/armies/pages/kislev.adoc:264
 #, no-wrap
 msgid "Chill"
 msgstr "Gel"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:267
+#: en/revolution/modules/armies/pages/kislev.adoc:270
 msgid ""
 "_A fierce chill envelops the unit, freezing its warriors and hindering its "
 "ability to fight._"
@@ -800,8 +792,8 @@ msgstr ""
 "empêchant de combattre._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:274
-#: en/revolution/modules/armies/pages/skaven.adoc:254
+#: en/revolution/modules/armies/pages/kislev.adoc:277
+#: en/revolution/modules/armies/pages/skaven.adoc:260
 msgid ""
 "This spell can be cast upon an enemy unit that is engaged in combat and "
 "which is within range. The Wizard does not have to be able to see the target "
@@ -815,19 +807,19 @@ msgstr ""
 "l’ont rejointe, voit son nombre d’Attaques réduit de -1."
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/kislev.adoc:276
+#: en/revolution/modules/armies/pages/kislev.adoc:279
 #, no-wrap
 msgid "Freeze"
 msgstr "Vent Glacial"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:279
+#: en/revolution/modules/armies/pages/kislev.adoc:282
 #: en/revolution/modules/armies/pages/wood-elves.adoc:280
 msgid "[.cost]#6+ to cast# [.points]#Range 60cm#"
 msgstr "[.cost]#6+ pour lancer# [.points]#Portée 60cm#"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:282
+#: en/revolution/modules/armies/pages/kislev.adoc:285
 msgid ""
 "_An ill wind turns the enemy so brittle that wood, flesh and even iron "
 "shatters and falls to the ground in splinters._"
@@ -836,7 +828,7 @@ msgstr ""
 "bois, chair et acier éclatent en mille morceaux._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:286
+#: en/revolution/modules/armies/pages/kislev.adoc:289
 msgid ""
 "This spell can be cast at an enemy unit within range regardless of whether "
 "the Wizard can see it or not. The spell cannot be directed at a unit engaged "
@@ -847,7 +839,7 @@ msgstr ""
 "combat."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:291
+#: en/revolution/modules/armies/pages/kislev.adoc:294
 msgid ""
 "Roll a D6. If the score exceeds the number of hits that the target troop "
 "type has then one stand is destroyed. If not then the target is unscathed. "

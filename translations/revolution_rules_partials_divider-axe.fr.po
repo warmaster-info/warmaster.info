@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-07-01 00:06+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-02-15 15:01+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_rules_partials_divider-axe/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -17,9 +17,3 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.12.2\n"
-
-#. type: Target for macro image
-#: en/revolution/modules/rules/partials/divider-axe.adoc:1
-#, no-wrap
-msgid "divider-axe.webp"
-msgstr ""

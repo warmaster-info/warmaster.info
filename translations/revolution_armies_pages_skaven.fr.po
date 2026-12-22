@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_armies_pages_skaven/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -35,7 +35,6 @@ msgstr ""
 #: en/revolution/modules/armies/pages/skaven.adoc:30
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:28
 #: en/revolution/modules/armies/partials/table-attributes.adoc:45
-#, no-wrap
 msgid "Hero"
 msgstr "Héros"
 
@@ -51,7 +50,7 @@ msgstr "Héros"
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -84,68 +83,68 @@ msgstr "Héros"
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr "Règles Spéciales"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:179
+#: en/revolution/modules/armies/pages/albion.adoc:176
 #: en/revolution/modules/armies/pages/araby.adoc:230
-#: en/revolution/modules/armies/pages/beastmen.adoc:203
+#: en/revolution/modules/armies/pages/beastmen.adoc:206
 #: en/revolution/modules/armies/pages/bretonnia.adoc:248
 #: en/revolution/modules/armies/pages/cathay.adoc:212
 #: en/revolution/modules/armies/pages/cathay.adoc:231
-#: en/revolution/modules/armies/pages/chaos.adoc:180
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:264
-#: en/revolution/modules/armies/pages/goblins.adoc:251
+#: en/revolution/modules/armies/pages/chaos.adoc:187
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:268
+#: en/revolution/modules/armies/pages/goblins.adoc:257
 #: en/revolution/modules/armies/pages/high-elves.adoc:212
-#: en/revolution/modules/armies/pages/kislev.adoc:264
-#: en/revolution/modules/armies/pages/norse.adoc:189
+#: en/revolution/modules/armies/pages/kislev.adoc:267
+#: en/revolution/modules/armies/pages/norse.adoc:192
 #: en/revolution/modules/armies/pages/orcs.adoc:235
-#: en/revolution/modules/armies/pages/skaven.adoc:244
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:225
+#: en/revolution/modules/armies/pages/skaven.adoc:250
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:228
 #: en/revolution/modules/armies/pages/wood-elves.adoc:241
 #: en/revolution/modules/armies/partials/empire-spells.adoc:47
 msgid "[.cost]#4+ to cast# [.points]#Range 30cm#"
 msgstr "[.cost]#4+ pour lancer# [.points]#Portée 30cm#"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:197
-#: en/revolution/modules/armies/pages/albion.adoc:210
+#: en/revolution/modules/armies/pages/albion.adoc:194
+#: en/revolution/modules/armies/pages/albion.adoc:207
 #: en/revolution/modules/armies/pages/araby.adoc:277
-#: en/revolution/modules/armies/pages/beastmen.adoc:218
-#: en/revolution/modules/armies/pages/beastmen.adoc:235
+#: en/revolution/modules/armies/pages/beastmen.adoc:221
+#: en/revolution/modules/armies/pages/beastmen.adoc:238
 #: en/revolution/modules/armies/pages/bretonnia.adoc:264
 #: en/revolution/modules/armies/pages/bretonnia.adoc:283
 #: en/revolution/modules/armies/pages/cathay.adoc:248
-#: en/revolution/modules/armies/pages/chaos.adoc:200
-#: en/revolution/modules/armies/pages/chaos.adoc:235
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:277
-#: en/revolution/modules/armies/pages/daemons.adoc:222
-#: en/revolution/modules/armies/pages/daemons.adoc:238
-#: en/revolution/modules/armies/pages/dark-elves.adoc:223
-#: en/revolution/modules/armies/pages/goblins.adoc:203
-#: en/revolution/modules/armies/pages/goblins.adoc:236
+#: en/revolution/modules/armies/pages/chaos.adoc:207
+#: en/revolution/modules/armies/pages/chaos.adoc:242
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:281
+#: en/revolution/modules/armies/pages/daemons.adoc:226
+#: en/revolution/modules/armies/pages/daemons.adoc:242
+#: en/revolution/modules/armies/pages/dark-elves.adoc:226
+#: en/revolution/modules/armies/pages/goblins.adoc:209
+#: en/revolution/modules/armies/pages/goblins.adoc:242
 #: en/revolution/modules/armies/pages/high-elves.adoc:196
 #: en/revolution/modules/armies/pages/high-elves.adoc:231
-#: en/revolution/modules/armies/pages/kislev.adoc:249
+#: en/revolution/modules/armies/pages/kislev.adoc:252
 #: en/revolution/modules/armies/pages/lizardmen.adoc:238
 #: en/revolution/modules/armies/pages/lizardmen.adoc:294
-#: en/revolution/modules/armies/pages/norse.adoc:201
-#: en/revolution/modules/armies/pages/norse.adoc:255
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:210
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:249
+#: en/revolution/modules/armies/pages/norse.adoc:204
+#: en/revolution/modules/armies/pages/norse.adoc:258
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:206
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:245
 #: en/revolution/modules/armies/pages/orcs.adoc:193
-#: en/revolution/modules/armies/pages/skaven.adoc:259
-#: en/revolution/modules/armies/pages/skaven.adoc:276
+#: en/revolution/modules/armies/pages/skaven.adoc:265
+#: en/revolution/modules/armies/pages/skaven.adoc:282
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:185
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:255
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:196
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:247
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:196
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:199
 #: en/revolution/modules/armies/pages/wood-elves.adoc:227
 #: en/revolution/modules/armies/pages/wood-elves.adoc:256
 #: en/revolution/modules/armies/partials/empire-spells.adoc:5
@@ -154,13 +153,13 @@ msgid "[.cost]#5+ to cast# [.points]#Range 30cm#"
 msgstr "[.cost]#5+ pour lancer# [.points]#Portée 30cm#"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:225
+#: en/revolution/modules/armies/pages/albion.adoc:222
 #: en/revolution/modules/armies/pages/araby.adoc:301
-#: en/revolution/modules/armies/pages/beastmen.adoc:251
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:249
-#: en/revolution/modules/armies/pages/daemons.adoc:256
+#: en/revolution/modules/armies/pages/beastmen.adoc:254
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:253
+#: en/revolution/modules/armies/pages/daemons.adoc:260
 #: en/revolution/modules/armies/pages/high-elves.adoc:179
-#: en/revolution/modules/armies/pages/skaven.adoc:309
+#: en/revolution/modules/armies/pages/skaven.adoc:315
 msgid "[.cost]#6+ to cast# [.points]#Range 30cm#"
 msgstr "[.cost]#6+ pour lancer# [.points]#Portée 30cm#"
 
@@ -182,8 +181,24 @@ msgid "Army rules"
 msgstr "Règles de l'Armée"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/chaos.adoc:213
-#: en/revolution/modules/armies/pages/skaven.adoc:288
+#: en/revolution/modules/armies/pages/beastmen.adoc:145
+#: en/revolution/modules/armies/pages/chaos.adoc:150
+#: en/revolution/modules/armies/pages/daemons.adoc:153
+#: en/revolution/modules/armies/pages/dark-elves.adoc:138
+#: en/revolution/modules/armies/pages/dwarfs.adoc:177
+#: en/revolution/modules/armies/pages/empire.adoc:126
+#: en/revolution/modules/armies/pages/goblins.adoc:173
+#: en/revolution/modules/armies/pages/norse.adoc:103
+#: en/revolution/modules/armies/pages/skaven.adoc:154
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:136
+msgid ""
+"The Q&A has xref:rules:unit-questions-and-answers.adoc#flagellants-"
+"confusion[further information on fanatic-style unit drive-backs]."
+msgstr ""
+
+#. type: Plain text
+#: en/revolution/modules/armies/pages/chaos.adoc:220
+#: en/revolution/modules/armies/pages/skaven.adoc:294
 msgid ""
 "The effect lasts for the duration of the following combat phase and the "
 "indicated bonus attacks are added to the unit’s total attacks each round."
@@ -193,8 +208,8 @@ msgstr ""
 "à chaque round."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:246
-#: en/revolution/modules/armies/pages/skaven.adoc:266
+#: en/revolution/modules/armies/pages/daemons.adoc:250
+#: en/revolution/modules/armies/pages/skaven.adoc:272
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:262
 msgid ""
 "This spell can be cast on an enemy unit. The Wizard must be able to see his "
@@ -205,8 +220,8 @@ msgstr ""
 "être lancé sur une unité engagée en combat."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/kislev.adoc:274
-#: en/revolution/modules/armies/pages/skaven.adoc:254
+#: en/revolution/modules/armies/pages/kislev.adoc:277
+#: en/revolution/modules/armies/pages/skaven.adoc:260
 msgid ""
 "This spell can be cast upon an enemy unit that is engaged in combat and "
 "which is within range. The Wizard does not have to be able to see the target "
@@ -228,79 +243,66 @@ msgstr "Skavens"
 
 #. type: Attribute :clanrats:
 #: en/revolution/modules/armies/pages/skaven.adoc:19
-#, no-wrap
 msgid "Clanrats"
 msgstr "Guerriers des Clans"
 
 #. type: Attribute :stormvermin:
 #: en/revolution/modules/armies/pages/skaven.adoc:20
-#, no-wrap
 msgid "Stormvermin"
 msgstr "Vermines de Choc"
 
 #. type: Attribute :jezzails:
 #: en/revolution/modules/armies/pages/skaven.adoc:21
-#, no-wrap
 msgid "Jezzails"
 msgstr "Jezzails"
 
 #. type: Attribute :plague-monks:
 #: en/revolution/modules/armies/pages/skaven.adoc:22
-#, no-wrap
 msgid "Plague Monks"
 msgstr "Moines de la Peste"
 
 #. type: Attribute :rat-swarms:
 #: en/revolution/modules/armies/pages/skaven.adoc:23
-#, no-wrap
 msgid "Rat Swarms"
 msgstr "Nuées de Rats"
 
 #. type: Attribute :gutter-runners:
 #: en/revolution/modules/armies/pages/skaven.adoc:24
-#, no-wrap
 msgid "Gutter Runners"
 msgstr "Coureurs d’Égouts"
 
 #. type: Attribute :rat-ogres:
 #: en/revolution/modules/armies/pages/skaven.adoc:25
-#, no-wrap
 msgid "Rat Ogres"
 msgstr "Rat Ogres"
 
 #. type: Attribute :warp-lightning-cannon:
 #: en/revolution/modules/armies/pages/skaven.adoc:26
-#, no-wrap
 msgid "Warp Lightning-Cannon"
 msgstr "Canons à Malefoudre"
 
 #. type: Attribute :doom-wheel:
 #: en/revolution/modules/armies/pages/skaven.adoc:27
-#, no-wrap
 msgid "Doom Wheel"
 msgstr "Roues Infernales"
 
 #. type: Attribute :screaming-bell:
 #: en/revolution/modules/armies/pages/skaven.adoc:28
-#, no-wrap
 msgid "Screaming Bell"
 msgstr "Cloche Hurlante"
 
 #. type: Attribute :grey-seer:
 #: en/revolution/modules/armies/pages/skaven.adoc:29
-#, no-wrap
 msgid "Grey Seer"
 msgstr "Prophète Gris"
 
 #. type: Attribute :warlock:
 #: en/revolution/modules/armies/pages/skaven.adoc:31
-#, no-wrap
 msgid "Warlock"
 msgstr "Technomage"
 
 #. type: Attribute :rat-ogre-bodyguard:
 #: en/revolution/modules/armies/pages/skaven.adoc:32
-#, no-wrap
 msgid "Rat Ogre-Bodyguard"
 msgstr "Garde du corps Rat Ogre"
 
@@ -538,13 +540,13 @@ msgstr ""
 "terreur et ne subissent pas le malus habituel de -1 Attaque."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/skaven.adoc:152
+#: en/revolution/modules/armies/pages/skaven.adoc:155
 #, no-wrap
 msgid "[[rat-swarms,†3]]3. Rat Swarms"
 msgstr "[[rat-swarms,†3]]3. Nuées de Rats"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:154
+#: en/revolution/modules/armies/pages/skaven.adoc:157
 msgid ""
 "Rat Swarms cannot be driven back by shooting and do not roll for drive backs."
 msgstr ""
@@ -552,7 +554,7 @@ msgstr ""
 "de jets de repoussement."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:159
+#: en/revolution/modules/armies/pages/skaven.adoc:162
 msgid ""
 "A Rat Swarm stand cannot be supported by other kinds of infantry – only by "
 "other Rat Swarm stands. Note, however, that Rat Swarms can support other "
@@ -564,18 +566,18 @@ msgstr ""
 "les autres types d’infanterie."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:162
+#: en/revolution/modules/armies/pages/skaven.adoc:165
 msgid "A Rat Swarm cannot be given magic items."
 msgstr "Une Nuée de Rats ne peut pas recevoir d'objets magiques."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/skaven.adoc:163
+#: en/revolution/modules/armies/pages/skaven.adoc:166
 #, no-wrap
 msgid "[[gutter-runners,†4]]4. Gutter Runners"
 msgstr "[[gutter-runners,†4]]4. Coureurs d'Égouts"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:167
+#: en/revolution/modules/armies/pages/skaven.adoc:170
 msgid ""
 "Skaven characters may ignore the Under the Lash rule when issuing orders to "
 "Gutter Runners. Treat the character as having the normal command range for "
@@ -583,7 +585,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:177
+#: en/revolution/modules/armies/pages/skaven.adoc:180
 msgid ""
 "Once deployed, orders can be given to the unit by the same character that "
 "gave the infiltration order, [.edit]#ignoring the Under the Lash rule as "
@@ -591,20 +593,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:180
+#: en/revolution/modules/armies/pages/skaven.adoc:183
 msgid "Gutter Runners don’t suffer the −1 Command penalty for Dense Terrain."
 msgstr ""
 "Les Coureurs d'Égouts ne subissent pas de pénalité de -1 au Commandement à "
 "cause du Terrain Difficile."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/skaven.adoc:181
+#: en/revolution/modules/armies/pages/skaven.adoc:184
 #, no-wrap
 msgid "[[warp-lightning-cannon,†5]]5. Warp Lightning Cannon"
 msgstr "[[warp-lightning-cannon,†5]]5. Canon à Malefoudre"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:184
+#: en/revolution/modules/armies/pages/skaven.adoc:187
 msgid ""
 "The Warp Lightning Cannon follows the rules for xref:rules:artillery-and-"
 "machines.adoc#elven-bolt-thrower[Elven Bolt Throwers] in the Rulebook, but "
@@ -612,7 +614,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:189
+#: en/revolution/modules/armies/pages/skaven.adoc:192
 msgid ""
 "When making a shooting attack, any roll of double 1s to hit will cause the "
 "Warp Lightning Cannon unit to become confused. This includes stand and shoot "
@@ -622,13 +624,13 @@ msgstr ""
 "Ceci inclut les tirs de contre-charge."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/skaven.adoc:190
+#: en/revolution/modules/armies/pages/skaven.adoc:193
 #, no-wrap
 msgid "[[doom-wheel,†6]]6. Doom Wheel"
 msgstr "[[doom-wheel,†6]]6. Roue Infernale"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:195
+#: en/revolution/modules/armies/pages/skaven.adoc:198
 msgid ""
 "When the Doom Wheel charges against targets in the open it receives D6 bonus "
 "Attacks in addition to the normal +1 Attack for charging. Note that this "
@@ -641,18 +643,25 @@ msgstr ""
 "poursuite, avance, ou si la Roue est chargée."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:197
+#: en/revolution/modules/armies/pages/skaven.adoc:200
 msgid "The Doom Wheel has a move of 20cm and causes terror."
 msgstr "La Roue Infernale dispose d’un mouvement de 20cm et cause la terreur."
 
+#. type: Plain text
+#: en/revolution/modules/armies/pages/skaven.adoc:203
+msgid ""
+"The Q&A has xref:rules:unit-questions-and-answers.adoc#doomwheel[further "
+"information on the Doom Wheel]."
+msgstr ""
+
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/skaven.adoc:198
+#: en/revolution/modules/armies/pages/skaven.adoc:204
 #, no-wrap
 msgid "[[screaming-bell,†7]]7. Screaming Bell"
 msgstr "[[screaming-bell,†7]]7. Cloche Hurlante"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:206
+#: en/revolution/modules/armies/pages/skaven.adoc:212
 msgid ""
 "A Screaming Bell is a gargantuan device and therefore it uses a 40 × 60mm "
 "base, with the short edge being the front. It cannot move of its own accord "
@@ -671,7 +680,7 @@ msgstr ""
 "être repoussée par des tirs. Elle n’effectue pas de jets de repoussement."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:213
+#: en/revolution/modules/armies/pages/skaven.adoc:219
 msgid ""
 "In combat it is automatically destroyed if forced to retreat but will "
 "pursue, advance and fall back so long as it is touching a Skaven infantry "
@@ -685,7 +694,7 @@ msgstr ""
 "car elle ne peut pas se déplacer toute seule."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:218
+#: en/revolution/modules/armies/pages/skaven.adoc:224
 msgid ""
 "All Skaven units touching the Screaming Bell are unaffected by the usual "
 "penalty for Terror whilst they remain so. In addition, any Skaven Hero or "
@@ -697,7 +706,7 @@ msgstr ""
 "autour de la Cloche Hurlante ajoute +1 à sa valeur de Commandement."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:222
+#: en/revolution/modules/armies/pages/skaven.adoc:228
 msgid ""
 "Any enemy character within 30cm of the Screaming Bell deducts −1 from their "
 "Command value."
@@ -706,7 +715,7 @@ msgstr ""
 "subit une pénalité de -1 à sa valeur de Commandement."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:225
+#: en/revolution/modules/armies/pages/skaven.adoc:231
 msgid ""
 "A Skaven army can only ever include a maximum of 1 Screaming Bell no matter "
 "how large."
@@ -715,13 +724,13 @@ msgstr ""
 "maximum, quelle que soit sa taille."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/skaven.adoc:226
+#: en/revolution/modules/armies/pages/skaven.adoc:232
 #, no-wrap
 msgid "[[grey-seer,†8]]8. Grey Seer"
 msgstr "[[grey-seer,†8]]8. Prophète Gris"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:229
+#: en/revolution/modules/armies/pages/skaven.adoc:235
 msgid ""
 "The Grey Seer is the army’s General and can use Skaven magic in the same "
 "manner as a Warlock and can be given a magic item restricted to either a "
@@ -732,13 +741,13 @@ msgstr ""
 "limités aux Généraux ou aux Sorciers."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/skaven.adoc:230
+#: en/revolution/modules/armies/pages/skaven.adoc:236
 #, no-wrap
 msgid "[[rat-ogre-bodyguard,†9]]9. Rat Ogre Bodyguard"
 msgstr "[[rat-ogre-bodyguard,†9]]9. Garde du Corps Rat Ogre"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:233
+#: en/revolution/modules/armies/pages/skaven.adoc:239
 msgid ""
 "The Grey Seer, Heroes and Warlocks can have a Rat Ogre Bodyguard. A "
 "character with a bodyguard adds +1 to his Attacks."
@@ -747,19 +756,19 @@ msgstr ""
 "Rat Ogre. Ce personnage ajoute +1 à sa valeur d'Attaques."
 
 #. type: Title ==
-#: en/revolution/modules/armies/pages/skaven.adoc:238
+#: en/revolution/modules/armies/pages/skaven.adoc:244
 #, no-wrap
 msgid "Skaven spells"
 msgstr "Sorts Skavens"
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/skaven.adoc:241
+#: en/revolution/modules/armies/pages/skaven.adoc:247
 #, no-wrap
 msgid "Wither"
 msgstr "Flétrissement"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:247
+#: en/revolution/modules/armies/pages/skaven.adoc:253
 msgid ""
 "_Chanting a vile curse, the caster inflicts a wasting, shrinking sickness on "
 "the enemy._"
@@ -768,13 +777,13 @@ msgstr ""
 "débilitante à l'ennemi._"
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/skaven.adoc:256
+#: en/revolution/modules/armies/pages/skaven.adoc:262
 #, no-wrap
 msgid "Warp Lightning"
 msgstr "Malefoudre"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:262
+#: en/revolution/modules/armies/pages/skaven.adoc:268
 msgid ""
 "_An arc of pure warp energy strikes the foe wreaking strange changes, "
 "melting flesh and twisting bone into monstrous forms._"
@@ -784,7 +793,7 @@ msgstr ""
 "de monstrueuses formes ._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:271
+#: en/revolution/modules/armies/pages/skaven.adoc:277
 msgid ""
 "Warp Lightning is treated like three ordinary shooting attacks except that "
 "armour has no effect (all targets count as having no armour). A unit can be "
@@ -796,13 +805,13 @@ msgstr ""
 "repoussée comme par des tirs ordinaires."
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/skaven.adoc:273
+#: en/revolution/modules/armies/pages/skaven.adoc:279
 #, no-wrap
 msgid "Death Frenzy"
 msgstr "Frénésie Mortelle"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:280
+#: en/revolution/modules/armies/pages/skaven.adoc:286
 msgid ""
 "_The Skaven screams a blasphemous litany to the Horned Rat driving the "
 "Skaven masses into a frenzy of warpdust fuelled destruction._"
@@ -811,7 +820,7 @@ msgstr ""
 "masses Skavens de fureur sanguinaire et d'appétit de destruction._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:284
+#: en/revolution/modules/armies/pages/skaven.adoc:290
 msgid ""
 "This spell can be cast upon a friendly unit that is engaged in combat and "
 "which is within range. The Wizard does not have to be able to see the target "
@@ -821,7 +830,7 @@ msgstr ""
 "Sorcier n’est pas obligé de voir sa cible pour lancer le sort."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:300
+#: en/revolution/modules/armies/pages/skaven.adoc:306
 msgid ""
 "The unit gains bonus Death Frenzy attacks for the following combat phase. To "
 "determine the number of bonus attacks roll one D6 at a time and add the "
@@ -846,7 +855,7 @@ msgstr ""
 "sont résolues que lors du premier round de combat, pas lors des suivants."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:304
+#: en/revolution/modules/armies/pages/skaven.adoc:310
 msgid ""
 "Example, 1 + 4 + 6 = 11 extra attacks for the Skaven unit each round. "
 "1 + 4 + 1 = 6 Attacks upon the Skaven unit in the first round."
@@ -856,13 +865,13 @@ msgstr ""
 "premier round de combat."
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/skaven.adoc:306
+#: en/revolution/modules/armies/pages/skaven.adoc:312
 #, no-wrap
 msgid "Plague"
 msgstr "Peste"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:314
+#: en/revolution/modules/armies/pages/skaven.adoc:320
 msgid ""
 "_A swirling could of virulence envelopes the enemy troops causing their "
 "bodies to erupt in pustules, their skins to split apart with running sores, "
@@ -874,7 +883,7 @@ msgstr ""
 "gonflent tandis que leurs cheveux s’emplissent de vermine._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:318
+#: en/revolution/modules/armies/pages/skaven.adoc:324
 msgid ""
 "This spell can be cast on any unengaged enemy unit within range regardless "
 "of whether the Wizard can see it or not. The spell cannot be cast on a unit "
@@ -885,7 +894,7 @@ msgstr ""
 "combat."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/skaven.adoc:322
+#: en/revolution/modules/armies/pages/skaven.adoc:328
 msgid ""
 "The unit suffers six attacks worked out in the usual way. A unit cannot be "
 "driven back by Plague (the vile Plague erupts from within!)."

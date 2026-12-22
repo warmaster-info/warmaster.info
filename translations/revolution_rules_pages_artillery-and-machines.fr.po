@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-02-15 15:01+0000\n"
 "Last-Translator: Calcipox <calcipox@proton.me>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_rules_pages_artillery-and-machines/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -35,21 +35,17 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/artillery-and-machines.adoc:15
-#, no-wrap
 msgid ""
-"*Artillery* describes crewed weapons such as cannons,\n"
-"Stone Throwers, Flame Cannons, etc. In most cases,\n"
-"these are arranged into units called *batteries*; a typical\n"
-"battery consisting of two individual weapons.\n"
+"*Artillery* describes crewed weapons such as cannons, Stone Throwers, Flame "
+"Cannons, etc. In most cases, these are arranged into units called "
+"*batteries*; a typical battery consisting of two individual weapons."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/artillery-and-machines.adoc:19
-#, no-wrap
 msgid ""
-"*Machines* describes unusual devices such as Steam Tanks\n"
-"and Gyrocopters. Each model is invariably a single unit\n"
-"in its own right.\n"
+"*Machines* describes unusual devices such as Steam Tanks and Gyrocopters. "
+"Each model is invariably a single unit in its own right."
 msgstr ""
 
 #. type: Content of: <svg><g><text><tspan>
@@ -203,27 +199,20 @@ msgid ""
 msgstr ""
 
 #. type: Table
-#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:126
-#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:219
-#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:261
-#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:296
+#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:134
 #, no-wrap
 msgid ""
 "|Range\n"
 "2+|Attack\n"
 "\n"
-msgstr ""
-
-#. type: Block title
-#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:126
-#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:261
-#, no-wrap
-msgid "3+.^|60cm"
-msgstr ""
-
-#. type: Table
-#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:134
-msgid "2+| 1/2 + bounce ^|↙ ^|↘ <|Close Combat >|Shooting"
+".3+.^|60cm\n"
+"2+| 1/2 + bounce\n"
+"\n"
+"^|↙\n"
+"^|↘\n"
+"\n"
+"<|Close Combat\n"
+">|Shooting\n"
 msgstr ""
 
 #. type: Plain text
@@ -315,17 +304,21 @@ msgid ""
 "enemy ships or the ranks of enemy regiments."
 msgstr ""
 
-#. type: Block title
-#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:219
-#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:296
-#, no-wrap
-msgid "3+.^|40cm"
-msgstr ""
-
 #. type: Table
 #: en/revolution/modules/rules/pages/artillery-and-machines.adoc:227
-#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:269
-msgid "2+| 1/3 ^|↙ ^|↘ <|Close Combat >|Shooting"
+#, no-wrap
+msgid ""
+"|Range\n"
+"2+|Attack\n"
+"\n"
+".3+.^|40cm\n"
+"2+| 1/3\n"
+"\n"
+"^|↙\n"
+"^|↘\n"
+"\n"
+"<|Close Combat\n"
+">|Shooting\n"
 msgstr ""
 
 #. type: Plain text
@@ -356,6 +349,23 @@ msgid ""
 "instantly pulped if a boulder the size of a horse were to land on him. To "
 "represent this, targets always ignore their armour when shot at by a Stone "
 "Thrower. No Armour roll is made."
+msgstr ""
+
+#. type: Table
+#: en/revolution/modules/rules/pages/artillery-and-machines.adoc:269
+#, no-wrap
+msgid ""
+"|Range\n"
+"2+|Attack\n"
+"\n"
+".3+.^|60cm\n"
+"2+| 1/3\n"
+"\n"
+"^|↙\n"
+"^|↘\n"
+"\n"
+"<|Close Combat\n"
+">|Shooting\n"
 msgstr ""
 
 #. type: Plain text
@@ -392,7 +402,19 @@ msgstr ""
 
 #. type: Table
 #: en/revolution/modules/rules/pages/artillery-and-machines.adoc:304
-msgid "2+| 1/2 + skewer ^|↙ ^|↘ <|Close Combat >|Shooting"
+#, no-wrap
+msgid ""
+"|Range\n"
+"2+|Attack\n"
+"\n"
+".3+.^|40cm\n"
+"2+| 1/2 + skewer\n"
+"\n"
+"^|↙\n"
+"^|↘\n"
+"\n"
+"<|Close Combat\n"
+">|Shooting\n"
 msgstr ""
 
 #. type: Plain text

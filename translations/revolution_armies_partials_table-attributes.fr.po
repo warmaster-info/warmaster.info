@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-02-15 15:01+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_armies_partials_table-attributes/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -34,7 +34,6 @@ msgstr ""
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:27
 #: en/revolution/modules/armies/pages/wood-elves.adoc:34
 #: en/revolution/modules/armies/partials/table-attributes.adoc:44
-#, no-wrap
 msgid "General"
 msgstr "Général"
 
@@ -55,7 +54,6 @@ msgstr "Général"
 #: en/revolution/modules/armies/pages/skaven.adoc:30
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:28
 #: en/revolution/modules/armies/partials/table-attributes.adoc:45
-#, no-wrap
 msgid "Hero"
 msgstr "Héros"
 
@@ -68,7 +66,6 @@ msgstr "Héros"
 #: en/revolution/modules/armies/pages/high-elves.adoc:32
 #: en/revolution/modules/armies/pages/orcs.adoc:38
 #: en/revolution/modules/armies/partials/table-attributes.adoc:40
-#, no-wrap
 msgid "Chariot"
 msgstr "Char"
 
@@ -77,7 +74,6 @@ msgstr "Char"
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:38
 #: en/revolution/modules/armies/pages/empire.adoc:32
 #: en/revolution/modules/armies/partials/table-attributes.adoc:46
-#, no-wrap
 msgid "Wizard"
 msgstr "Sorcier"
 
@@ -141,7 +137,6 @@ msgstr "Min/max"
 #.  Stat table header line
 #. type: Attribute :troop:
 #: en/revolution/modules/armies/partials/table-attributes.adoc:12
-#, no-wrap
 msgid "Troop"
 msgstr "Troupe"
 
@@ -163,54 +158,45 @@ msgstr "Spécial"
 #.  Unit types
 #. type: Attribute :infantry:
 #: en/revolution/modules/armies/partials/table-attributes.adoc:38
-#, no-wrap
 msgid "Infantry"
 msgstr "Infanterie"
 
 #. type: Attribute :cavalry:
 #: en/revolution/modules/armies/partials/table-attributes.adoc:39
-#, no-wrap
 msgid "Cavalry"
 msgstr "Cavalerie"
 
 #. type: Attribute :monster:
 #: en/revolution/modules/armies/partials/table-attributes.adoc:41
-#, no-wrap
 msgid "Monster"
 msgstr "Monstre"
 
 #. type: Attribute :artillery:
 #: en/revolution/modules/armies/partials/table-attributes.adoc:42
-#, no-wrap
 msgid "Artillery"
 msgstr "Artillerie"
 
 #. type: Attribute :machine:
 #: en/revolution/modules/armies/partials/table-attributes.adoc:43
-#, no-wrap
 msgid "Machine"
 msgstr "Machine"
 
 #. type: Attribute :chariot-mount:
 #: en/revolution/modules/armies/partials/table-attributes.adoc:47
-#, no-wrap
 msgid "Chariot mount"
 msgstr "Char monté"
 
 #. type: Attribute :monstrous-mount:
 #: en/revolution/modules/armies/partials/table-attributes.adoc:48
-#, no-wrap
 msgid "Monstrous mount"
 msgstr "Monstre monté"
 
 #. type: Attribute :special-mount:
 #: en/revolution/modules/armies/partials/table-attributes.adoc:49
-#, no-wrap
 msgid "Special mount"
 msgstr "Monture spéciale"
 
 #. type: Attribute :special-bonus:
 #: en/revolution/modules/armies/partials/table-attributes.adoc:50
-#, no-wrap
 msgid "Special bonus"
 msgstr "Bonus spécial"

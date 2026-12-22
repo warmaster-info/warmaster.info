@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_rules_pages_campaigns-of-conquest/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -223,72 +223,60 @@ msgstr ""
 #.  Spelling receive (4)
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:152
-#, no-wrap
 msgid ""
-"*Fool’s Gold* – Pick a Player. That player cannot\n"
-"collect any revenue during this round.\n"
+"*Fool’s Gold* – Pick a Player. That player cannot collect any revenue during "
+"this round."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:156
-#, no-wrap
 msgid ""
-"*Building Boom* – You may place a castle, mine or\n"
-"port on any tile that you control, or replace a castle\n"
-"you control with a city.\n"
+"*Building Boom* – You may place a castle, mine or port on any tile that you "
+"control, or replace a castle you control with a city."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:160
-#, no-wrap
 msgid ""
-"*Disaster* – Pick one player. They must roll a D6 for\n"
-"each castle, city, port or mine. On a roll of 1 it\n"
-"is destroyed.\n"
+"*Disaster* – Pick one player. They must roll a D6 for each castle, city, "
+"port or mine. On a roll of 1 it is destroyed."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:165
-#, no-wrap
 msgid ""
-"*All or Nothing* – You receive an extra 2 empire\n"
-"points this round as long as you win a battle this round.\n"
-"If you lose or draw a battle then you receive no\n"
-"empire points for that battle.\n"
+"*All or Nothing* – You receive an extra 2 empire points this round as long "
+"as you win a battle this round.  If you lose or draw a battle then you "
+"receive no empire points for that battle."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:170
-#, no-wrap
 msgid ""
-"*Scouts* – In any battles you fight in this round, your\n"
-"opponent must deploy their whole army before you\n"
-"deploy your army, and you decide who gets the first\n"
-"turn.\n"
+"*Scouts* – In any battles you fight in this round, your opponent must deploy "
+"their whole army before you deploy your army, and you decide who gets the "
+"first turn."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:173
-#, no-wrap
 msgid ""
-"*Diplomacy* – Pick one player. They may not issue a\n"
-"challenge against you this round.\n"
+"*Diplomacy* – Pick one player. They may not issue a challenge against you "
+"this round."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:176
-#, no-wrap
 msgid ""
-"*Land Grab* – The first tile you claim this turn only\n"
-"costs 1 empire point rather than the normal 2.\n"
+"*Land Grab* – The first tile you claim this turn only costs 1 empire point "
+"rather than the normal 2."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:179
-#, no-wrap
 msgid ""
-"*Elite Army* – In any battles you fight this round, you\n"
-"may take one unit over the Min/Max limit.\n"
+"*Elite Army* – In any battles you fight this round, you may take one unit "
+"over the Min/Max limit."
 msgstr ""
 
 #. type: Title ===
@@ -621,54 +609,40 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:409
-#, no-wrap
 msgid ""
-"*Lose – 1 Empire Point.* The army is forced to\n"
-"withdraw while earning less victory points\n"
-"than the the opponent _or_ the army earns less victory\n"
-"points when no side withdraws. A player also\n"
-"loses when he surrenders.\n"
+"*Lose – 1 Empire Point.* The army is forced to withdraw while earning less "
+"victory points than the the opponent _or_ the army earns less victory points "
+"when no side withdraws. A player also loses when he surrenders."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:416
-#, no-wrap
 msgid ""
-"*Draw – 2 Empire Points.* In case one army\n"
-"is forced to withdraw but gains more victory\n"
-"points than their opponent the battle is a draw\n"
-"and both armies get 2 points. A player also gets\n"
-"2 points when no side withdraws but they have\n"
-"more victory points than the opponent.\n"
+"*Draw – 2 Empire Points.* In case one army is forced to withdraw but gains "
+"more victory points than their opponent the battle is a draw and both armies "
+"get 2 points. A player also gets 2 points when no side withdraws but they "
+"have more victory points than the opponent."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:421
-#, no-wrap
 msgid ""
-"*Minor victory – 3 Empire Points.* The army\n"
-"is victorious when it forces the enemy to\n"
-"withdraw and earns more victory points at the\n"
-"same time.\n"
+"*Minor victory – 3 Empire Points.* The army is victorious when it forces the "
+"enemy to withdraw and earns more victory points at the same time."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:425
-#, no-wrap
 msgid ""
-"*Major Victory – 4 Empire Points.* The army\n"
-"breaks the enemy while not losing more\n"
-"than half of the earned victory points.\n"
+"*Major Victory – 4 Empire Points.* The army breaks the enemy while not "
+"losing more than half of the earned victory points."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:430
-#, no-wrap
 msgid ""
-"*Massacre – 5 Empire Points.* The army massacres\n"
-"an enemy by forcing him to withdraw\n"
-"while not losing more than a third of earned\n"
-"victory points.\n"
+"*Massacre – 5 Empire Points.* The army massacres an enemy by forcing him to "
+"withdraw while not losing more than a third of earned victory points."
 msgstr ""
 
 #.  2,5 changed to 2½ to avoid decimal symbol
@@ -698,39 +672,31 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:451
-#, no-wrap
 msgid ""
-"*Claim tile (2 EP)* – place a banner on a tile\n"
-"without a banner that is adjacent to one of\n"
-"your own tiles.\n"
+"*Claim tile (2 EP)* – place a banner on a tile without a banner that is "
+"adjacent to one of your own tiles."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:458
-#, no-wrap
 msgid ""
-"*Conquer tile (3 EP)* – Replace another\n"
-"player’s banner from a tile that is adjacent to\n"
-"one of your own tiles with your\n"
-"own. You must have fought and won a battle\n"
-"against that player in the preceding battle\n"
-"phase.\n"
+"*Conquer tile (3 EP)* – Replace another player’s banner from a tile that is "
+"adjacent to one of your own tiles with your own. You must have fought and "
+"won a battle against that player in the preceding battle phase."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:461
-#, no-wrap
 msgid ""
-"*Build (1 EP)* – Add a castle, city, mine or port\n"
-"to a tile you already control (see <<buildings>>).\n"
+"*Build (1 EP)* – Add a castle, city, mine or port to a tile you already "
+"control (see <<buildings>>)."
 msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:464
-#, no-wrap
 msgid ""
-"*Raid (1 EP)* – The player raids an unclaimed tile\n"
-"to gain 3D6 × 10 gold pieces.\n"
+"*Raid (1 EP)* – The player raids an unclaimed tile to gain 3D6 × 10 gold "
+"pieces."
 msgstr ""
 
 #. type: Plain text
@@ -745,15 +711,12 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:480
-#, no-wrap
 msgid ""
-"*Plunder (2 EP)* – A player who wins a battle against\n"
-"another player you can plunder one of the loser’s tiles.\n"
-"Choose one of the opponent’s tile, it need not border your own.\n"
-"If there is a mine\n"
-"or port, remove it. If there is no building\n"
-"on the tile, remove the opponent’s flag. Tiles with\n"
-"castles or cities cannot be plundered.\n"
+"*Plunder (2 EP)* – A player who wins a battle against another player you can "
+"plunder one of the loser’s tiles.  Choose one of the opponent’s tile, it "
+"need not border your own.  If there is a mine or port, remove it. If there "
+"is no building on the tile, remove the opponent’s flag. Tiles with castles "
+"or cities cannot be plundered."
 msgstr ""
 
 #.  Break list.
@@ -1107,16 +1070,16 @@ msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:691
-#, no-wrap
-msgid "*Reliable Courier:* One Hero or Wizard within 30cm of the General can re-roll a failed order.\n"
+msgid ""
+"*Reliable Courier:* One Hero or Wizard within 30cm of the General can re-"
+"roll a failed order."
 msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/campaigns-of-conquest.adoc:694
-#, no-wrap
 msgid ""
-"*Inspection of Arms:* One friendly unit within 30cm of the General can re-roll all dice for either one to-hit roll or armour\n"
-"roll.\n"
+"*Inspection of Arms:* One friendly unit within 30cm of the General can re-"
+"roll all dice for either one to-hit roll or armour roll."
 msgstr ""
 
 #. type: Block title

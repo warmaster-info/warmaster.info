@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_rules_pages_command/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -30,7 +30,7 @@ msgstr "Règles optionnelles"
 #: en/revolution/modules/rules/pages/characters.adoc:308
 #: en/revolution/modules/rules/pages/command.adoc:576
 #: en/revolution/modules/rules/pages/movement.adoc:378
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:872
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:832
 #, no-wrap
 msgid "Character movement"
 msgstr "Mouvement des personnages"
@@ -90,8 +90,9 @@ msgstr ""
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:17
-#, no-wrap
-msgid "*<<initiative-movement>>*\n"
+#, fuzzy
+#| msgid "*<<initiative-movement>>*\n"
+msgid "*<<initiative-movement>>*"
 msgstr "*<<initiative-movement>>*\n"
 
 #. type: Plain text
@@ -101,8 +102,9 @@ msgstr "Les unités font leur mouvement par initiative."
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:20
-#, no-wrap
-msgid "*[.bo5a]#xref:flying-units.adoc#home-back[Home Back]#*\n"
+#, fuzzy
+#| msgid "*[.bo5a]#xref:flying-units.adoc#home-back[Home Back]#*\n"
+msgid "*[.bo5a]#xref:flying-units.adoc#home-back[Home Back]#*"
 msgstr "*[.bo5a]#xref:flying-units.adoc#reviennent[Revenir]#*\n"
 
 #. type: Plain text
@@ -112,8 +114,9 @@ msgstr "[.bo5a]#Les unités volantes reviennent.#"
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:23
-#, no-wrap
-msgid "*<<orders>>*\n"
+#, fuzzy
+#| msgid "*<<orders>>*\n"
+msgid "*<<orders>>*"
 msgstr "*<<orders>>*\n"
 
 #. type: Plain text
@@ -123,8 +126,9 @@ msgstr "Les ordres sont donnés aux unités à déplacer."
 
 #. type: Plain text
 #: en/revolution/modules/rules/pages/command.adoc:26
-#, no-wrap
-msgid "*[.bo5a]#<<character-movement>>#*\n"
+#, fuzzy
+#| msgid "*[.bo5a]#<<character-movement>>#*\n"
+msgid "*[.bo5a]#<<character-movement>>#*"
 msgstr "*[.bo5a]#<<character-movement>>#*\n"
 
 #. type: Plain text
@@ -789,22 +793,18 @@ msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/command.adoc:546
-#, no-wrap
 msgid ""
-"*Battle Plans:* All Characters have +1 bonus to their\n"
-"Command value for their first command of the first\n"
-"turn. This represents a better state of organisation\n"
-"and communication before the battle commences.\n"
-"Note that the Command value can never exceed 10.\n"
+"*Battle Plans:* All Characters have +1 bonus to their Command value for "
+"their first command of the first turn. This represents a better state of "
+"organisation and communication before the battle commences.  Note that the "
+"Command value can never exceed 10."
 msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/command.adoc:550
-#, no-wrap
 msgid ""
-"*Heavy Cavalry:* a Cavalry unit with 4+ Armour\n"
-"has an additional −1 penalty for the second and any\n"
-"subsequent order.\n"
+"*Heavy Cavalry:* a Cavalry unit with 4+ Armour has an additional −1 penalty "
+"for the second and any subsequent order."
 msgstr ""
 
 #. type: Title ==

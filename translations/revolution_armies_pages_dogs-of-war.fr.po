@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_armies_pages_dogs-of-war/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -23,7 +23,6 @@ msgstr ""
 #: en/revolution/modules/armies/pages/chaos.adoc:23
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:27
 #: en/revolution/modules/armies/pages/orcs.adoc:26
-#, no-wrap
 msgid "Ogres"
 msgstr "Ogres"
 
@@ -32,7 +31,6 @@ msgstr "Ogres"
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:33
 #: en/revolution/modules/armies/pages/goblins.adoc:25
 #: en/revolution/modules/armies/pages/orcs.adoc:30
-#, no-wrap
 msgid "Giant"
 msgstr "Géants"
 
@@ -52,7 +50,6 @@ msgstr "Géants"
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:27
 #: en/revolution/modules/armies/pages/wood-elves.adoc:34
 #: en/revolution/modules/armies/partials/table-attributes.adoc:44
-#, no-wrap
 msgid "General"
 msgstr "Général"
 
@@ -73,7 +70,6 @@ msgstr "Général"
 #: en/revolution/modules/armies/pages/skaven.adoc:30
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:28
 #: en/revolution/modules/armies/partials/table-attributes.adoc:45
-#, no-wrap
 msgid "Hero"
 msgstr "Héros"
 
@@ -89,7 +85,7 @@ msgstr "Héros"
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -122,9 +118,9 @@ msgstr "Héros"
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr "Règles Spéciales"
@@ -135,7 +131,6 @@ msgstr "Règles Spéciales"
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:31
 #: en/revolution/modules/armies/pages/empire.adoc:25
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:24
-#, no-wrap
 msgid "Knights"
 msgstr "Chevaliers"
 
@@ -144,7 +139,6 @@ msgstr "Chevaliers"
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:38
 #: en/revolution/modules/armies/pages/empire.adoc:32
 #: en/revolution/modules/armies/partials/table-attributes.adoc:46
-#, no-wrap
 msgid "Wizard"
 msgstr "Sorcier"
 
@@ -153,7 +147,6 @@ msgstr "Sorcier"
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:24
 #: en/revolution/modules/armies/pages/empire.adoc:22
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:20
-#, no-wrap
 msgid "Crossbowmen"
 msgstr "Arbalétriers"
 
@@ -166,7 +159,6 @@ msgstr "Mercenaires"
 
 #. type: Attribute :pikemen:
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:23
-#, no-wrap
 msgid "Pikemen"
 msgstr ""
 
@@ -175,13 +167,11 @@ msgstr ""
 #: en/revolution/modules/armies/pages/dwarfs.adoc:19
 #: en/revolution/modules/armies/pages/empire.adoc:21
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:21
-#, no-wrap
 msgid "Handgunners"
 msgstr "Arquebusiers"
 
 #. type: Attribute :swordsmen:
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:26
-#, no-wrap
 msgid "Swordsmen"
 msgstr ""
 
@@ -195,44 +185,37 @@ msgstr "Nains"
 
 #. type: Attribute :marauders:
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:29
-#, no-wrap
 msgid "Marauders"
 msgstr ""
 
 #. type: Attribute :light-cavalry:
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:30
-#, no-wrap
 msgid "Light Cavalry"
 msgstr ""
 
 #. type: Attribute :galloper-guns:
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:32
-#, no-wrap
 msgid "Galloper Guns"
 msgstr ""
 
 #. type: Attribute :birdmen:
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:34
-#, no-wrap
 msgid "Birdmen"
 msgstr ""
 
 #. type: Attribute :paymaster:
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:37
-#, no-wrap
 msgid "Paymaster"
 msgstr ""
 
 #. type: Attribute :griffon:
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:39
 #: en/revolution/modules/armies/pages/empire.adoc:33
-#, no-wrap
 msgid "Griffon"
 msgstr "Griffon"
 
 #. type: Attribute :pay-wagon:
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:40
-#, no-wrap
 msgid "Pay Wagon"
 msgstr ""
 
@@ -371,15 +354,22 @@ msgid ""
 "pursuit etc.)."
 msgstr ""
 
+#. type: Plain text
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:155
+msgid ""
+"The Q&A has xref:rules:unit-questions-and-answers.adoc#pikemen-"
+"support[further information on Pikemen]."
+msgstr ""
+
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:153
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:156
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:120
 #, no-wrap
 msgid "[[handgunners,†2]]2. Handgunners"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:160
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:163
 msgid ""
 "A handgun shot can pierce armour far more easily than an arrow or a crossbow "
 "bolt. Therefore, count enemy Armour values as one worse (−1) than normal. "
@@ -397,31 +387,29 @@ msgstr ""
 "quand même pour la valeur minimum et maximum des Arquebusiers."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:161
-#: en/revolution/modules/armies/pages/orcs.adoc:137
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:164
+#: en/revolution/modules/armies/pages/orcs.adoc:140
 #, no-wrap
 msgid "[[ogres,†3]]3. Ogres"
 msgstr "[[ogres,†3]]3. Ogres"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:169
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:168
 msgid ""
 "Ogres flock to Dogs of War armies for the chance of a good fight and as much "
 "as they can eat. These creatures are notoriously fond of fresh human meat, "
 "although they will eat practically anything that was once alive (or still "
-"is). To represent this an Ogre unit must use its initiative to charge an "
-"enemy unit of humans (humans: men, not dwarfs, elves etc.) if it is within "
-"20cm at the start of the Command phase and the Ogres can reach it."
+"is)."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:170
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:171
 #, no-wrap
 msgid "[[light-cavalry,†4]]4. Light Cavalry"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:176
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:177
 msgid ""
 "Dogs of War armies make great use of expert light cavalry from all around "
 "the world. Empire Pistoliers, Arabian Desert Riders, Hobgoblin Wolf Riders "
@@ -435,13 +423,13 @@ msgstr ""
 "l'ennemi et d'harasser ses flancs."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:177
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:178
 #, no-wrap
 msgid "[[galloper-guns,†5]]5. Galloper Guns"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:186
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:187
 msgid ""
 "These are lighter artillery than Dwarf or Empire cannons; due to this they "
 "are shorter ranged, but can make up for their lighter shot by producing a "
@@ -454,19 +442,19 @@ msgid ""
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:189
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:190
 #, no-wrap
 msgid "[[giant,†6]]6. Giant"
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:192
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:193
 #, no-wrap
 msgid "[[birdmen,†7]]7. Birdmen"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:198
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:199
 msgid ""
 "Only half-mad nutters like Tileans would try to fly! The Birdmen wear insane "
 "contraptions of light wood covered in canvas that are shaped like wings and "
@@ -476,20 +464,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:201
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:202
 msgid ""
 "Birdmen are based facing the long edge of the base in the same way as other "
 "infantry."
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:202
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:203
 #, no-wrap
 msgid "[[paymaster-pay-wagon,†8]]8. Paymaster, Pay Wagon"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:207
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:208
 msgid ""
 "There may only ever be one Paymaster in the army. Only the Paymaster may use "
 "the Wagon. If the Pay Wagon is used the Paymaster may bribe the units around "
@@ -498,13 +486,13 @@ msgid ""
 msgstr ""
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:208
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:209
 #, no-wrap
 msgid "[[griffon,†9]]9. Griffon"
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:212
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:213
 msgid ""
 "Generals, Wizards and Heroes may ride Griffons.  The Griffon combines the "
 "appearance of a lion and an eagle.  These creatures are hatched from stolen "
@@ -512,19 +500,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:216
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:217
 msgid ""
 "The Griffon can fly, increasing the rider’s movement to 100cm and adding +2 "
 "Attacks to those of the rider."
 msgstr ""
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:219
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:220
 msgid "A unit which includes a Griffon causes terror in its enemies."
 msgstr ""
 
 #. type: Title ==
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:224
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:225
 #, no-wrap
 msgid "Dogs of War spells"
 msgstr ""

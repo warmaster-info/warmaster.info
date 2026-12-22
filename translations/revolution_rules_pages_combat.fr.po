@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_rules_pages_combat/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -47,7 +47,7 @@ msgstr ""
 #: en/revolution/modules/rules/pages/characters-at-a-glance.adoc:23
 #: en/revolution/modules/rules/pages/combat.adoc:2
 #: en/revolution/modules/rules/pages/game-sequence.adoc:78
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:89
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:91
 #, no-wrap
 msgid "Combat"
 msgstr "Combat"
@@ -102,52 +102,34 @@ msgid ""
 msgstr ""
 
 #. type: Table
-#: en/revolution/modules/rules/pages/combat.adoc:62
+#: en/revolution/modules/rules/pages/combat.adoc:83
 #, no-wrap
 msgid ""
 "|1\n"
 "|*Attacks*\n"
 "2+|Work out the attacks for both sides. Note any hits taken by each unit\n"
 "\n"
-msgstr ""
-
-#. type: Block title
-#: en/revolution/modules/rules/pages/combat.adoc:62
-#, no-wrap
-msgid "3+|2"
-msgstr ""
-
-#. type: Table
-#: en/revolution/modules/rules/pages/combat.adoc:72
-msgid ""
-"|*Results* 2+|If one side scores more hits than the other, or destroys it "
-"completely, it wins. If both sides score the same number of hits the "
-"engagement is a draw.  >|Draw 2+<|Both sides fall back and the combat "
-"engagement ends.  >|Win 2+<|The loser retreats. The winner can fall back, "
-"stand or pursue. If all enemies are destroyed, the winner can stand, fall "
-"back or advance."
-msgstr ""
-
-#. type: Block title
-#: en/revolution/modules/rules/pages/combat.adoc:72
-#, no-wrap
-msgid "3+|3"
-msgstr ""
-
-#. type: Block title
-#: en/revolution/modules/rules/pages/combat.adoc:73
-#, no-wrap
-msgid "3+|*Aftermath*"
-msgstr ""
-
-#. type: Table
-#: en/revolution/modules/rules/pages/combat.adoc:83
-#, no-wrap
-msgid ""
-">|Pursuit |*First round.* If winner pursues at end of first round, fight second round of combat. Both sides attack and work out results as before.\n"
-"*Second round.* If winner pursues at end of second round, move combatants into position ready to continue fighting in following turn. This is called an *unresolved combat.* \n"
-">|Stand/Fall back <|If winner stands or falls back, then the combat engagement ends. \n"
-">|Advance <|The winner advances, initiating a new engagement or joining an existing one."
+".3+|2\n"
+"|*Results*\n"
+"2+|If one side scores more hits than the other, or destroys it completely, it wins. If both sides score the same number of hits the engagement is a draw.\n"
+"\n"
+">|Draw\n"
+"2+<|Both sides fall back and the combat engagement ends.\n"
+"\n"
+">|Win\n"
+"2+<|The loser retreats. The winner can fall back, stand or pursue. If all enemies are destroyed, the winner can stand, fall back or advance.\n"
+"\n"
+".3+|3\n"
+".3+|*Aftermath*\n"
+">|Pursuit\n"
+"|*First round.* If winner pursues at end of first round, fight second round of combat. Both sides attack and work out results as before. +\n"
+"*Second round.* If winner pursues at end of second round, move combatants into position ready to continue fighting in following turn. This is called an *unresolved combat.*\n"
+"\n"
+">|Stand/Fall back\n"
+"<|If winner stands or falls back, then the combat engagement ends.\n"
+"\n"
+">|Advance\n"
+"<|The winner advances, initiating a new engagement or joining an existing one.\n"
 msgstr ""
 
 #. type: Title ==
@@ -195,9 +177,9 @@ msgstr ""
 #: en/revolution/modules/rules/pages/movement.adoc:538
 #: en/revolution/modules/rules/pages/movement.adoc:706
 #: en/revolution/modules/rules/pages/movement.adoc:767
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:224
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:229
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:232
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:226
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:231
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:234
 #, no-wrap
 msgid "{empty}"
 msgstr "{empty}"
@@ -825,37 +807,40 @@ msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/combat.adoc:523
-#, no-wrap
-msgid "*Fall Back.* The victorious unit falls back up to 3D6cm (see <<fall-backs>>). The combat is over.\n"
+msgid ""
+"*Fall Back.* The victorious unit falls back up to 3D6cm (see <<fall-"
+"backs>>). The combat is over."
 msgstr ""
 
 #.  TODO link maybe
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/combat.adoc:526
-#, no-wrap
-msgid "*Stand its Ground.* The victorious unit remains where it is. The combat is over.\n"
+msgid ""
+"*Stand its Ground.* The victorious unit remains where it is. The combat is "
+"over."
 msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/combat.adoc:534
-#, no-wrap
 msgid ""
-"*Pursue.* The victorious unit is moved back into contact and a further round of pursuit combat is fought\n"
-"in the same way as before. See <<pursuit>>. Any hits already scored are carried over into the next\n"
-"pursuit round. Hits carried over don’t count towards working out who wins the next round but they\n"
-"might result in the loss of stands due to cumulative damage. No charge bonus is awarded during a\n"
-"pursuit but there is a +1 bonus for pursuit itself and further bonuses for pursuing enemy that have\n"
-"retreated 3cm or more. If a defeated enemy infantry unit has been forced to retreat from a defended\n"
-"or fortified position then it is no longer defended or fortified.\n"
+"*Pursue.* The victorious unit is moved back into contact and a further round "
+"of pursuit combat is fought in the same way as before. See <<pursuit>>. Any "
+"hits already scored are carried over into the next pursuit round. Hits "
+"carried over don’t count towards working out who wins the next round but "
+"they might result in the loss of stands due to cumulative damage. No charge "
+"bonus is awarded during a pursuit but there is a +1 bonus for pursuit itself "
+"and further bonuses for pursuing enemy that have retreated 3cm or more. If a "
+"defeated enemy infantry unit has been forced to retreat from a defended or "
+"fortified position then it is no longer defended or fortified."
 msgstr ""
 
 #.  "See Enemy Destroyed" is actually "Pursuit and destroyed enemy"
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/combat.adoc:538
-#, no-wrap
 msgid ""
-"*Advance.* The victorious unit can advance up to 20cm either initiating a new engagement or joining an\n"
-"existing one. See [.edit]#<<pursuit-and-destroyed-enemy>>#.\n"
+"*Advance.* The victorious unit can advance up to 20cm either initiating a "
+"new engagement or joining an existing one. See [.edit]#<<pursuit-and-"
+"destroyed-enemy>>#."
 msgstr ""
 
 #. type: Title ===
@@ -1237,13 +1222,10 @@ msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/combat.adoc:829
-#, no-wrap
 msgid ""
-"*Infantry units cannot pursue cavalry or chariots\n"
-"retreating from the same engagement.* This\n"
-"enables mounted troops to avoid pursuit from\n"
-"slower foot troops, and also to cover the retreat\n"
-"of friends in some situations.\n"
+"*Infantry units cannot pursue cavalry or chariots retreating from the same "
+"engagement.* This enables mounted troops to avoid pursuit from slower foot "
+"troops, and also to cover the retreat of friends in some situations."
 msgstr ""
 
 #. type: delimited block * 4
@@ -1258,40 +1240,34 @@ msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/combat.adoc:839
-#, no-wrap
 msgid ""
-"*Artillery never pursue* retreating enemies of any\n"
-"kind and must stand or fall back instead.\n"
+"*Artillery never pursue* retreating enemies of any kind and must stand or "
+"fall back instead."
 msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/combat.adoc:841
-#, no-wrap
 msgid ""
-"*Fortified units never pursue.* If they win a combat\n"
-"they must fall back or stand their ground.\n"
+"*Fortified units never pursue.* If they win a combat they must fall back or "
+"stand their ground."
 msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/combat.adoc:846
-#, no-wrap
 msgid ""
-"*Troops never pursue enemy who have retreated\n"
-"into or through terrain they cannot enter.* For\n"
-"example, cavalry cannot pursue infantry who\n"
-"retreat into a wood. There must be at least 1cm of\n"
-"edge outside the wood.\n"
+"*Troops never pursue enemy who have retreated into or through terrain they "
+"cannot enter.* For example, cavalry cannot pursue infantry who retreat into "
+"a wood. There must be at least 1cm of edge outside the wood."
 msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/combat.adoc:851
-#, no-wrap
 msgid ""
-"[.bo5a]#*Non-flying units never pursue retreating flying units.*\n"
-"Only flying units can pursue retreating flying units. If a non-flying\n"
-"unit wins a combat against a flying unit then it must either\n"
-"stand or fallback. If standing would leave the non-flying unit\n"
-"touching enemy flyers then it must fall back.#\n"
+"[.bo5a]#*Non-flying units never pursue retreating flying units.* Only flying "
+"units can pursue retreating flying units. If a non-flying unit wins a combat "
+"against a flying unit then it must either stand or fallback. If standing "
+"would leave the non-flying unit touching enemy flyers then it must fall "
+"back.#"
 msgstr ""
 
 #. type: delimited block * 4
@@ -1724,11 +1700,9 @@ msgstr ""
 
 #. type: delimited block * 4
 #: en/revolution/modules/rules/pages/combat.adoc:1196
-#, no-wrap
 msgid ""
-"*Forceful Advance:* If the enemy is destroyed in the\n"
-"first round of combat, the advancing unit gets a\n"
-"charge bonus as per normal charge.\n"
+"*Forceful Advance:* If the enemy is destroyed in the first round of combat, "
+"the advancing unit gets a charge bonus as per normal charge."
 msgstr ""
 
 #. type: Title ==

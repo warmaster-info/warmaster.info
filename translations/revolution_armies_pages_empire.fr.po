@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_armies_pages_empire/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -34,7 +34,6 @@ msgstr ""
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:27
 #: en/revolution/modules/armies/pages/wood-elves.adoc:34
 #: en/revolution/modules/armies/partials/table-attributes.adoc:44
-#, no-wrap
 msgid "General"
 msgstr "Général"
 
@@ -55,7 +54,6 @@ msgstr "Général"
 #: en/revolution/modules/armies/pages/skaven.adoc:30
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:28
 #: en/revolution/modules/armies/partials/table-attributes.adoc:45
-#, no-wrap
 msgid "Hero"
 msgstr "Héros"
 
@@ -71,7 +69,7 @@ msgstr "Héros"
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -104,9 +102,9 @@ msgstr "Héros"
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr "Règles Spéciales"
@@ -117,7 +115,6 @@ msgstr "Règles Spéciales"
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:31
 #: en/revolution/modules/armies/pages/empire.adoc:25
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:24
-#, no-wrap
 msgid "Knights"
 msgstr "Chevaliers"
 
@@ -126,16 +123,30 @@ msgstr "Chevaliers"
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:38
 #: en/revolution/modules/armies/pages/empire.adoc:32
 #: en/revolution/modules/armies/partials/table-attributes.adoc:46
-#, no-wrap
 msgid "Wizard"
 msgstr "Sorcier"
+
+#. type: Plain text
+#: en/revolution/modules/armies/pages/beastmen.adoc:145
+#: en/revolution/modules/armies/pages/chaos.adoc:150
+#: en/revolution/modules/armies/pages/daemons.adoc:153
+#: en/revolution/modules/armies/pages/dark-elves.adoc:138
+#: en/revolution/modules/armies/pages/dwarfs.adoc:177
+#: en/revolution/modules/armies/pages/empire.adoc:126
+#: en/revolution/modules/armies/pages/goblins.adoc:173
+#: en/revolution/modules/armies/pages/norse.adoc:103
+#: en/revolution/modules/armies/pages/skaven.adoc:154
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:136
+msgid ""
+"The Q&A has xref:rules:unit-questions-and-answers.adoc#flagellants-"
+"confusion[further information on fanatic-style unit drive-backs]."
+msgstr ""
 
 #. type: Attribute :crossbowmen:
 #: en/revolution/modules/armies/pages/dark-elves.adoc:20
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:24
 #: en/revolution/modules/armies/pages/empire.adoc:22
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:20
-#, no-wrap
 msgid "Crossbowmen"
 msgstr "Arbalétriers"
 
@@ -144,14 +155,12 @@ msgstr "Arbalétriers"
 #: en/revolution/modules/armies/pages/dwarfs.adoc:19
 #: en/revolution/modules/armies/pages/empire.adoc:21
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:21
-#, no-wrap
 msgid "Handgunners"
 msgstr "Arquebusiers"
 
 #. type: Attribute :griffon:
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:39
 #: en/revolution/modules/armies/pages/empire.adoc:33
-#, no-wrap
 msgid "Griffon"
 msgstr "Griffon"
 
@@ -159,7 +168,6 @@ msgstr "Griffon"
 #: en/revolution/modules/armies/pages/dwarfs.adoc:22
 #: en/revolution/modules/armies/pages/empire.adoc:28
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:26
-#, no-wrap
 msgid "Cannon"
 msgstr "Canons"
 
@@ -180,46 +188,39 @@ msgstr "Empire"
 #. type: Attribute :halberdiers:
 #: en/revolution/modules/armies/pages/empire.adoc:20
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:19
-#, no-wrap
 msgid "Halberdiers"
 msgstr "Hallebardiers"
 
 #. type: Attribute :flagellants:
 #: en/revolution/modules/armies/pages/empire.adoc:23
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:22
-#, no-wrap
 msgid "Flagellants"
 msgstr "Flagellants"
 
 #. type: Attribute :skirmishers:
 #: en/revolution/modules/armies/pages/empire.adoc:24
-#, no-wrap
 msgid "Skirmishers"
 msgstr "Tirailleurs"
 
 #. type: Attribute :pistoliers:
 #: en/revolution/modules/armies/pages/empire.adoc:26
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:25
-#, no-wrap
 msgid "Pistoliers"
 msgstr "Pistoliers"
 
 #. type: Attribute :helblaster:
 #: en/revolution/modules/armies/pages/empire.adoc:27
-#, no-wrap
 msgid "Helblaster"
 msgstr "Canons Feu d’Enfer"
 
 #. type: Attribute :steam-tank:
 #: en/revolution/modules/armies/pages/empire.adoc:29
-#, no-wrap
 msgid "Steam Tank"
 msgstr "Tanks à Vapeur"
 
 #. type: Attribute :war-altar:
 #: en/revolution/modules/armies/pages/empire.adoc:34
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:30
-#, no-wrap
 msgid "War Altar"
 msgstr "Autel de Guerre"
 
@@ -308,8 +309,8 @@ msgid ""
 "mountain passes every spring."
 msgstr ""
 "Les armées de l’Empire sont vouées à défendre les frontières du pays et "
-"combattent rarement à l’étranger, encore que l’ancienne alliance entre l’"
-"Empereur et les Tzars de Kislev les amène parfois dans le grand nord pour "
+"combattent rarement à l’étranger, encore que l’ancienne alliance entre "
+"l’Empereur et les Tzars de Kislev les amène parfois dans le grand nord pour "
 "repousser les incursions du Chaos ; ces armées-là ne reviennent pas "
 "toujours. De fait, les pires ennemis de l’Empire sont tapis en son sein, car "
 "la population du pays est éparse, et les villes sont séparées par des lieues "
@@ -376,13 +377,13 @@ msgstr ""
 "subissent pas le malus de -1 Attaque."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/empire.adoc:124
+#: en/revolution/modules/armies/pages/empire.adoc:127
 #, no-wrap
 msgid "[[skirmishers,†3]]3. Skirmishers"
 msgstr "[[skirmishers,†3]]3. Tirailleurs"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/empire.adoc:129
+#: en/revolution/modules/armies/pages/empire.adoc:132
 msgid ""
 "Skirmisher stands are not deployed as independent units. Instead, any "
 "infantry unit apart from Flagellants may add one stand of Skirmishers. This "
@@ -395,7 +396,7 @@ msgstr ""
 "3 à 4 socles, trois socles ordinaires et un de Tirailleurs."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/empire.adoc:133
+#: en/revolution/modules/armies/pages/empire.adoc:136
 msgid ""
 "Skirmishers always have the same Armour value as the rest of their unit. "
 "They fight as part of their unit and can be removed as a unit casualty if "
@@ -406,7 +407,7 @@ msgstr ""
 "joueur le décide."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/empire.adoc:137
+#: en/revolution/modules/armies/pages/empire.adoc:140
 msgid ""
 "Skirmisher casualties never count for Command penalties.  Skirmisher stands "
 "never cause the parent unit to be in Irregular Formation no matter how they "
@@ -416,20 +417,27 @@ msgstr ""
 "Les Tirailleurs ne provoque jamais de Formation Irrégulière pour l'unité "
 "parente, quelque soit leur placement."
 
+#. type: Plain text
+#: en/revolution/modules/armies/pages/empire.adoc:144
+msgid ""
+"Skirmishers do not add to the army break point, see the xref:rules:unit-"
+"questions-and-answers.adoc#skirmishers-spawn-break-point[Q&A on Skirmishers]."
+msgstr ""
+
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/empire.adoc:138
+#: en/revolution/modules/armies/pages/empire.adoc:145
 #, no-wrap
 msgid "[[pistoliers,†4]]4. Pistoliers"
 msgstr "[[pistoliers,†4]]4. Pistoliers"
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/empire.adoc:141
+#: en/revolution/modules/armies/pages/empire.adoc:148
 #, no-wrap
 msgid "[[helblaster,†5]]5. Helblaster"
 msgstr "[[helblaster,†5]]5. Canon Feu d’Enfer"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/empire.adoc:145
+#: en/revolution/modules/armies/pages/empire.adoc:152
 msgid ""
 "The Helblaster is a primitive type of crank-driven and unreliable machine "
 "gun. It has maximum range of 30cm. Its attacks value varies according to "
@@ -440,7 +448,7 @@ msgstr ""
 "plus elle est courte, plus le tir est dévastateur."
 
 #. type: Table
-#: en/revolution/modules/armies/pages/empire.adoc:150
+#: en/revolution/modules/armies/pages/empire.adoc:157
 #, no-wrap
 msgid ""
 "h|Range  |1–10cm |11–20cm |21–30cm\n"
@@ -450,7 +458,7 @@ msgstr ""
 "h|Attaques |8      |4       |2\n"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/empire.adoc:157
+#: en/revolution/modules/armies/pages/empire.adoc:164
 msgid ""
 "Targets struck by a Helblaster count their Armour value as one worse than "
 "normal – so 3+ counts as 4+, 4+ as 5+, whilst 6+ is ignored. When shooting "
@@ -464,7 +472,7 @@ msgstr ""
 "tableau suivant et appliquez son résultat avant de résoudre les effets."
 
 #. type: Table
-#: en/revolution/modules/armies/pages/empire.adoc:178
+#: en/revolution/modules/armies/pages/empire.adoc:185
 #, no-wrap
 msgid ""
 "|№ of 1s |Result\n"
@@ -506,13 +514,13 @@ msgstr ""
 "de Feu d'Enfer.\n"
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/empire.adoc:180
+#: en/revolution/modules/armies/pages/empire.adoc:187
 #, no-wrap
 msgid "[[steam-tank,†6]]6. Steam Tank"
 msgstr "[[steam-tank,†6]]6. Tank à Vapeur"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/empire.adoc:191
+#: en/revolution/modules/armies/pages/empire.adoc:198
 msgid ""
 "The Steam Tank forms a unit on its own, it moves up to 20cm, and must be "
 "given its own orders. The Steam Tank cannot be given a brigade order with "
@@ -536,7 +544,7 @@ msgstr ""
 "l'arrière contre l'ennemi le plus proche."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/empire.adoc:196
+#: en/revolution/modules/armies/pages/empire.adoc:203
 msgid ""
 "Count enemy armour values as one worse than normal when shot by a Steam "
 "Tank. So, for example, an armour value of 3+ counts as 4+, 5+ counts as 6+, "
@@ -549,7 +557,7 @@ msgstr ""
 "Un Tank à Vapeur peut tirer sur un ennemi qui le charge."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/empire.adoc:202
+#: en/revolution/modules/armies/pages/empire.adoc:209
 msgid ""
 "Because of its exceptionally heavy armour plating, a Steam Tank always "
 "counts as defended – so a 5 or 6 is normally required to inflict a hit from "
@@ -562,7 +570,7 @@ msgstr ""
 "Les Tanks à Vapeur ne peuvent être repoussés ou dispersés par des tirs."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/empire.adoc:209
+#: en/revolution/modules/armies/pages/empire.adoc:216
 msgid ""
 "If the player attempts to issue an order to a Steam Tank and rolls double "
 "six then the order is failed as usual and the machine does not move. Ignore "
@@ -578,7 +586,7 @@ msgstr ""
 "d’incidents."
 
 #. type: Table
-#: en/revolution/modules/armies/pages/empire.adoc:244
+#: en/revolution/modules/armies/pages/empire.adoc:251
 #, no-wrap
 msgid ""
 "h|1\n"
@@ -646,13 +654,13 @@ msgstr ""
 "pour représenter l’excès de vapeur dirigé vers ses armes.\n"
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/empire.adoc:246
+#: en/revolution/modules/armies/pages/empire.adoc:253
 #, no-wrap
 msgid "[[griffon,†7]]7. Griffon"
 msgstr "[[griffon,†7]]7. Griffon"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/empire.adoc:252
+#: en/revolution/modules/armies/pages/empire.adoc:259
 msgid ""
 "Generals, Wizards and Heroes can ride Griffons.  The Griffon can fly "
 "increasing its rider’s Movement from 60cm to 100cm. It adds +2 Attacks to "
@@ -667,13 +675,13 @@ msgstr ""
 "légère anxiété dans ses propres rangs)."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/empire.adoc:253
+#: en/revolution/modules/armies/pages/empire.adoc:260
 #, no-wrap
 msgid "[[war-altar,†8]]8. War Altar"
 msgstr "[[war-altar,†8]]8. Autel de Guerre"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/empire.adoc:262
+#: en/revolution/modules/armies/pages/empire.adoc:269
 #, fuzzy
 #| msgid ""
 #| "There is only one War Altar of Sigmar.  Consequently an army, no matter "
@@ -701,7 +709,7 @@ msgstr ""
 "qu’il utilise le pouvoir de l’Autel avant de lancer le sort."
 
 #. type: Title ==
-#: en/revolution/modules/armies/pages/empire.adoc:265
+#: en/revolution/modules/armies/pages/empire.adoc:272
 #, no-wrap
 msgid "Empire spells"
 msgstr "Sorts de l'Empire"

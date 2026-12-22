@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-02-15 15:01+0000\n"
 "Last-Translator: Calcipox <calcipox@proton.me>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_rules_pages_combat-at-a-glance/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -119,17 +119,11 @@ msgid "Draw!"
 msgstr ""
 
 #. type: Table
-#: en/revolution/modules/rules/pages/combat-at-a-glance.adoc:39
+#: en/revolution/modules/rules/pages/combat-at-a-glance.adoc:40
 msgid ""
 "|Both sides score the same hits.  |Both sides xref:combat.adoc#fall-"
 "backs[fall back] from zero cm (but at least 1cm from the enemy) to 3D6cm "
-"except for defended or fortified units.  |Combat ends."
-msgstr ""
-
-#. type: Block title
-#: en/revolution/modules/rules/pages/combat-at-a-glance.adoc:39
-#, no-wrap
-msgid "4+^a|"
+"except for defended or fortified units.  |Combat ends.  .4+^a|"
 msgstr ""
 
 #. type: Title ===
@@ -139,20 +133,14 @@ msgid "Win!"
 msgstr ""
 
 #. type: Table
-#: en/revolution/modules/rules/pages/combat-at-a-glance.adoc:49
+#: en/revolution/modules/rules/pages/combat-at-a-glance.adoc:50
 msgid ""
 "|One side scores more hits.  |Losers xref:combat.adoc#retreats[retreat] by "
 "the difference (divided by number of units in multiple combats rounded up).  "
 "|Winners xref:combat.adoc#fall-backs[fall back], "
 "xref:combat.adoc#stand[stand] or xref:combat.adoc#pursuit[pursue]/"
 "xref:combat.adoc#advance[advance].  |If winners fall back or stand, the "
-"combat ends."
-msgstr ""
-
-#. type: Block title
-#: en/revolution/modules/rules/pages/combat-at-a-glance.adoc:49
-#, no-wrap
-msgid "2+^a|"
+"combat ends.  .2+^a|"
 msgstr ""
 
 #. type: Title ===

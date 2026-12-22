@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_armies_pages_araby/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -34,7 +34,6 @@ msgstr ""
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:27
 #: en/revolution/modules/armies/pages/wood-elves.adoc:34
 #: en/revolution/modules/armies/partials/table-attributes.adoc:44
-#, no-wrap
 msgid "General"
 msgstr "Général"
 
@@ -55,7 +54,6 @@ msgstr "Général"
 #: en/revolution/modules/armies/pages/skaven.adoc:30
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:28
 #: en/revolution/modules/armies/partials/table-attributes.adoc:45
-#, no-wrap
 msgid "Hero"
 msgstr "Héros"
 
@@ -71,7 +69,7 @@ msgstr "Héros"
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -104,68 +102,68 @@ msgstr "Héros"
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr "Règles Spéciales"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:179
+#: en/revolution/modules/armies/pages/albion.adoc:176
 #: en/revolution/modules/armies/pages/araby.adoc:230
-#: en/revolution/modules/armies/pages/beastmen.adoc:203
+#: en/revolution/modules/armies/pages/beastmen.adoc:206
 #: en/revolution/modules/armies/pages/bretonnia.adoc:248
 #: en/revolution/modules/armies/pages/cathay.adoc:212
 #: en/revolution/modules/armies/pages/cathay.adoc:231
-#: en/revolution/modules/armies/pages/chaos.adoc:180
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:264
-#: en/revolution/modules/armies/pages/goblins.adoc:251
+#: en/revolution/modules/armies/pages/chaos.adoc:187
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:268
+#: en/revolution/modules/armies/pages/goblins.adoc:257
 #: en/revolution/modules/armies/pages/high-elves.adoc:212
-#: en/revolution/modules/armies/pages/kislev.adoc:264
-#: en/revolution/modules/armies/pages/norse.adoc:189
+#: en/revolution/modules/armies/pages/kislev.adoc:267
+#: en/revolution/modules/armies/pages/norse.adoc:192
 #: en/revolution/modules/armies/pages/orcs.adoc:235
-#: en/revolution/modules/armies/pages/skaven.adoc:244
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:225
+#: en/revolution/modules/armies/pages/skaven.adoc:250
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:228
 #: en/revolution/modules/armies/pages/wood-elves.adoc:241
 #: en/revolution/modules/armies/partials/empire-spells.adoc:47
 msgid "[.cost]#4+ to cast# [.points]#Range 30cm#"
 msgstr "[.cost]#4+ pour lancer# [.points]#Portée 30cm#"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:197
-#: en/revolution/modules/armies/pages/albion.adoc:210
+#: en/revolution/modules/armies/pages/albion.adoc:194
+#: en/revolution/modules/armies/pages/albion.adoc:207
 #: en/revolution/modules/armies/pages/araby.adoc:277
-#: en/revolution/modules/armies/pages/beastmen.adoc:218
-#: en/revolution/modules/armies/pages/beastmen.adoc:235
+#: en/revolution/modules/armies/pages/beastmen.adoc:221
+#: en/revolution/modules/armies/pages/beastmen.adoc:238
 #: en/revolution/modules/armies/pages/bretonnia.adoc:264
 #: en/revolution/modules/armies/pages/bretonnia.adoc:283
 #: en/revolution/modules/armies/pages/cathay.adoc:248
-#: en/revolution/modules/armies/pages/chaos.adoc:200
-#: en/revolution/modules/armies/pages/chaos.adoc:235
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:277
-#: en/revolution/modules/armies/pages/daemons.adoc:222
-#: en/revolution/modules/armies/pages/daemons.adoc:238
-#: en/revolution/modules/armies/pages/dark-elves.adoc:223
-#: en/revolution/modules/armies/pages/goblins.adoc:203
-#: en/revolution/modules/armies/pages/goblins.adoc:236
+#: en/revolution/modules/armies/pages/chaos.adoc:207
+#: en/revolution/modules/armies/pages/chaos.adoc:242
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:281
+#: en/revolution/modules/armies/pages/daemons.adoc:226
+#: en/revolution/modules/armies/pages/daemons.adoc:242
+#: en/revolution/modules/armies/pages/dark-elves.adoc:226
+#: en/revolution/modules/armies/pages/goblins.adoc:209
+#: en/revolution/modules/armies/pages/goblins.adoc:242
 #: en/revolution/modules/armies/pages/high-elves.adoc:196
 #: en/revolution/modules/armies/pages/high-elves.adoc:231
-#: en/revolution/modules/armies/pages/kislev.adoc:249
+#: en/revolution/modules/armies/pages/kislev.adoc:252
 #: en/revolution/modules/armies/pages/lizardmen.adoc:238
 #: en/revolution/modules/armies/pages/lizardmen.adoc:294
-#: en/revolution/modules/armies/pages/norse.adoc:201
-#: en/revolution/modules/armies/pages/norse.adoc:255
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:210
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:249
+#: en/revolution/modules/armies/pages/norse.adoc:204
+#: en/revolution/modules/armies/pages/norse.adoc:258
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:206
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:245
 #: en/revolution/modules/armies/pages/orcs.adoc:193
-#: en/revolution/modules/armies/pages/skaven.adoc:259
-#: en/revolution/modules/armies/pages/skaven.adoc:276
+#: en/revolution/modules/armies/pages/skaven.adoc:265
+#: en/revolution/modules/armies/pages/skaven.adoc:282
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:185
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:255
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:196
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:247
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:196
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:199
 #: en/revolution/modules/armies/pages/wood-elves.adoc:227
 #: en/revolution/modules/armies/pages/wood-elves.adoc:256
 #: en/revolution/modules/armies/partials/empire-spells.adoc:5
@@ -174,13 +172,13 @@ msgid "[.cost]#5+ to cast# [.points]#Range 30cm#"
 msgstr "[.cost]#5+ pour lancer# [.points]#Portée 30cm#"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:225
+#: en/revolution/modules/armies/pages/albion.adoc:222
 #: en/revolution/modules/armies/pages/araby.adoc:301
-#: en/revolution/modules/armies/pages/beastmen.adoc:251
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:249
-#: en/revolution/modules/armies/pages/daemons.adoc:256
+#: en/revolution/modules/armies/pages/beastmen.adoc:254
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:253
+#: en/revolution/modules/armies/pages/daemons.adoc:260
 #: en/revolution/modules/armies/pages/high-elves.adoc:179
-#: en/revolution/modules/armies/pages/skaven.adoc:309
+#: en/revolution/modules/armies/pages/skaven.adoc:315
 msgid "[.cost]#6+ to cast# [.points]#Range 30cm#"
 msgstr "[.cost]#6+ pour lancer# [.points]#Portée 30cm#"
 
@@ -195,7 +193,6 @@ msgstr "Arabie"
 #: en/revolution/modules/armies/pages/araby.adoc:19
 #: en/revolution/modules/armies/pages/dark-elves.adoc:19
 #: en/revolution/modules/armies/pages/high-elves.adoc:19
-#, no-wrap
 msgid "Spearmen"
 msgstr "Lanciers"
 
@@ -203,13 +200,11 @@ msgstr "Lanciers"
 #: en/revolution/modules/armies/pages/araby.adoc:20
 #: en/revolution/modules/armies/pages/bretonnia.adoc:20
 #: en/revolution/modules/armies/pages/kislev.adoc:23
-#, no-wrap
 msgid "Bowmen"
 msgstr "Archers"
 
 #. type: Attribute :guards:
 #: en/revolution/modules/armies/pages/araby.adoc:21
-#, no-wrap
 msgid "Guards"
 msgstr "Gardes"
 
@@ -219,31 +214,26 @@ msgstr "Gardes"
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:31
 #: en/revolution/modules/armies/pages/empire.adoc:25
 #: en/revolution/modules/armies/pages/witch-hunters.adoc:24
-#, no-wrap
 msgid "Knights"
 msgstr "Chevaliers"
 
 #. type: Attribute :desert-riders:
 #: en/revolution/modules/armies/pages/araby.adoc:23
-#, no-wrap
 msgid "Desert Riders"
 msgstr "Cavaliers du Désert"
 
 #. type: Attribute :camel-riders:
 #: en/revolution/modules/armies/pages/araby.adoc:24
-#, no-wrap
 msgid "Camel Riders"
 msgstr "Méharistes"
 
 #. type: Attribute :magic-carpets:
 #: en/revolution/modules/armies/pages/araby.adoc:25
-#, no-wrap
 msgid "Magic Carpets"
 msgstr "Tapis Volants"
 
 #. type: Attribute :elephants:
 #: en/revolution/modules/armies/pages/araby.adoc:26
-#, no-wrap
 msgid "Elephants"
 msgstr "Éléphants"
 
@@ -252,25 +242,21 @@ msgstr "Éléphants"
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:38
 #: en/revolution/modules/armies/pages/empire.adoc:32
 #: en/revolution/modules/armies/partials/table-attributes.adoc:46
-#, no-wrap
 msgid "Wizard"
 msgstr "Sorcier"
 
 #. type: Attribute :flying-carpet:
 #: en/revolution/modules/armies/pages/araby.adoc:30
-#, no-wrap
 msgid "Flying Carpet"
 msgstr "Tapis Volant"
 
 #. type: Attribute :elephant:
 #: en/revolution/modules/armies/pages/araby.adoc:31
-#, no-wrap
 msgid "Elephant"
 msgstr "Éléphant"
 
 #. type: Attribute :djinn:
 #: en/revolution/modules/armies/pages/araby.adoc:32
-#, no-wrap
 msgid "Djinn"
 msgstr "Djinn"
 
@@ -374,9 +360,9 @@ msgid ""
 msgstr ""
 "Les dirigeants arabiens lèvent leurs propres armées dans les grandes villes "
 "et au sein des tribus vivant dans les terres alentour. Les chefs de ces "
-"tribus sont appelés émirs, ou cheiks dans le cas des nomades du sud et de l’"
-"est. Ceux qui gouvernent les cités portent le titre de sultan, et celui d’"
-"Alhaka est reconnu comme le Grand Sultan, commandeur suprême de toute "
+"tribus sont appelés émirs, ou cheiks dans le cas des nomades du sud et de "
+"l’est. Ceux qui gouvernent les cités portent le titre de sultan, et celui "
+"d’Alhaka est reconnu comme le Grand Sultan, commandeur suprême de toute "
 "l’Arabie."
 
 #. type: Plain text
@@ -396,13 +382,13 @@ msgid ""
 msgstr ""
 "Les sultans sont fiers de leurs troupes et en particulier de leur cavalerie. "
 "La croyance veut que les chevaux arabiens descendent des coursiers elfiques "
-"qui furent amenés dans la région il y a des siècles. Ce sont des créatures d’"
-"une grande valeur, rapides et pleines de grâce. L’élite de l’infanterie "
+"qui furent amenés dans la région il y a des siècles. Ce sont des créatures "
+"d’une grande valeur, rapides et pleines de grâce. L’élite de l’infanterie "
 "arabienne est également très bien équipée, avec des armures d’acier poli, "
 "des tulwars tranchants et des vêtements de soie fine. Ces gardes prétoriens "
 "accompagnent les sultans lorsqu’ils quittent leurs palais féeriques et leur "
-"loyauté sans faille est amplement récompensée, les richesses et le luxe s’"
-"ajoutant au prestige. En plus de ces soldats réguliers et des troupes de "
+"loyauté sans faille est amplement récompensée, les richesses et le luxe "
+"s’ajoutant au prestige. En plus de ces soldats réguliers et des troupes de "
 "garnison, un sultan peut compter sur les forces irrégulières tirées des "
 "tribus du désert, à l’instar des méharistes des terres du sud et de l’est."
 
@@ -745,8 +731,8 @@ msgstr "Mirage"
 
 #. type: Plain text
 #: en/revolution/modules/armies/pages/araby.adoc:248
-#: en/revolution/modules/armies/pages/daemons.adoc:202
-#: en/revolution/modules/armies/pages/dark-elves.adoc:260
+#: en/revolution/modules/armies/pages/daemons.adoc:206
+#: en/revolution/modules/armies/pages/dark-elves.adoc:263
 #: en/revolution/modules/armies/pages/lizardmen.adoc:256
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:235
 msgid "[.cost]#4+ to cast# [.points]#Range 60cm#"
@@ -779,19 +765,19 @@ msgid ""
 "of his units or characters through it."
 msgstr ""
 "Pour pouvoir utiliser ce sort, le joueur aura besoin d’une unité "
-"supplémentaire choisie dans la liste d’armée arabienne : il peut s’agir d’"
-"infanterie, de cavalerie ou de monstres, peu importe. Cette unité représente "
-"l’illusion et est immédiatement placée à 60 cm ou moins du Sorcier, mais à "
-"plus de 20 cm de tout ennemi. L’illusion ne peut pas se déplacer ou "
-"combattre, puisqu’elle n’existe pas ! Cependant, elle affectera l’ennemi "
-"jusqu’à ce qu’il la charge, arrive à son contact par le biais des mouvements "
-"entraînés par un combat, effectue une avance sur elle ou se retrouve à son "
-"contact par n’importe quel autre moyen. Tant que l’ennemi est affecté, celle-"
-"ci inflige les pénalités de Commandement habituelles en raison de sa "
-"proximité, et les tireurs adverses doivent tirer sur elle si elle est la "
-"cible la plus proche. L’illusion ne peut bien entendu pas être blessée par "
-"les tirs ! Elle est immédiatement dissipée si le joueur arabien fait avancer "
-"une unité ou un personnage à travers elle."
+"supplémentaire choisie dans la liste d’armée arabienne : il peut s’agir "
+"d’infanterie, de cavalerie ou de monstres, peu importe. Cette unité "
+"représente l’illusion et est immédiatement placée à 60 cm ou moins du "
+"Sorcier, mais à plus de 20 cm de tout ennemi. L’illusion ne peut pas se "
+"déplacer ou combattre, puisqu’elle n’existe pas ! Cependant, elle affectera "
+"l’ennemi jusqu’à ce qu’il la charge, arrive à son contact par le biais des "
+"mouvements entraînés par un combat, effectue une avance sur elle ou se "
+"retrouve à son contact par n’importe quel autre moyen. Tant que l’ennemi est "
+"affecté, celle-ci inflige les pénalités de Commandement habituelles en "
+"raison de sa proximité, et les tireurs adverses doivent tirer sur elle si "
+"elle est la cible la plus proche. L’illusion ne peut bien entendu pas être "
+"blessée par les tirs ! Elle est immédiatement dissipée si le joueur arabien "
+"fait avancer une unité ou un personnage à travers elle."
 
 #. type: Plain text
 #: en/revolution/modules/armies/pages/araby.adoc:272

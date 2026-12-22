@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_armies_pages_vampire-counts/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -30,7 +30,7 @@ msgstr ""
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -63,47 +63,47 @@ msgstr ""
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr "Règles Spéciales"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:197
-#: en/revolution/modules/armies/pages/albion.adoc:210
+#: en/revolution/modules/armies/pages/albion.adoc:194
+#: en/revolution/modules/armies/pages/albion.adoc:207
 #: en/revolution/modules/armies/pages/araby.adoc:277
-#: en/revolution/modules/armies/pages/beastmen.adoc:218
-#: en/revolution/modules/armies/pages/beastmen.adoc:235
+#: en/revolution/modules/armies/pages/beastmen.adoc:221
+#: en/revolution/modules/armies/pages/beastmen.adoc:238
 #: en/revolution/modules/armies/pages/bretonnia.adoc:264
 #: en/revolution/modules/armies/pages/bretonnia.adoc:283
 #: en/revolution/modules/armies/pages/cathay.adoc:248
-#: en/revolution/modules/armies/pages/chaos.adoc:200
-#: en/revolution/modules/armies/pages/chaos.adoc:235
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:277
-#: en/revolution/modules/armies/pages/daemons.adoc:222
-#: en/revolution/modules/armies/pages/daemons.adoc:238
-#: en/revolution/modules/armies/pages/dark-elves.adoc:223
-#: en/revolution/modules/armies/pages/goblins.adoc:203
-#: en/revolution/modules/armies/pages/goblins.adoc:236
+#: en/revolution/modules/armies/pages/chaos.adoc:207
+#: en/revolution/modules/armies/pages/chaos.adoc:242
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:281
+#: en/revolution/modules/armies/pages/daemons.adoc:226
+#: en/revolution/modules/armies/pages/daemons.adoc:242
+#: en/revolution/modules/armies/pages/dark-elves.adoc:226
+#: en/revolution/modules/armies/pages/goblins.adoc:209
+#: en/revolution/modules/armies/pages/goblins.adoc:242
 #: en/revolution/modules/armies/pages/high-elves.adoc:196
 #: en/revolution/modules/armies/pages/high-elves.adoc:231
-#: en/revolution/modules/armies/pages/kislev.adoc:249
+#: en/revolution/modules/armies/pages/kislev.adoc:252
 #: en/revolution/modules/armies/pages/lizardmen.adoc:238
 #: en/revolution/modules/armies/pages/lizardmen.adoc:294
-#: en/revolution/modules/armies/pages/norse.adoc:201
-#: en/revolution/modules/armies/pages/norse.adoc:255
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:210
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:249
+#: en/revolution/modules/armies/pages/norse.adoc:204
+#: en/revolution/modules/armies/pages/norse.adoc:258
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:206
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:245
 #: en/revolution/modules/armies/pages/orcs.adoc:193
-#: en/revolution/modules/armies/pages/skaven.adoc:259
-#: en/revolution/modules/armies/pages/skaven.adoc:276
+#: en/revolution/modules/armies/pages/skaven.adoc:265
+#: en/revolution/modules/armies/pages/skaven.adoc:282
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:185
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:255
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:196
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:247
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:196
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:199
 #: en/revolution/modules/armies/pages/wood-elves.adoc:227
 #: en/revolution/modules/armies/pages/wood-elves.adoc:256
 #: en/revolution/modules/armies/partials/empire-spells.adoc:5
@@ -131,7 +131,7 @@ msgstr "Règles de l'Armée"
 #. type: Plain text
 #: en/revolution/modules/armies/pages/bretonnia.adoc:295
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:242
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:208
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:211
 #: en/revolution/modules/armies/partials/empire-spells.adoc:42
 msgid ""
 "The unit can be moved just as if it had received an order in the Command "
@@ -162,7 +162,6 @@ msgstr "Comtes Vampires"
 #. type: Attribute :skeletons:
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:18
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:18
-#, no-wrap
 msgid "Skeletons"
 msgstr "Squelettes"
 
@@ -258,73 +257,61 @@ msgstr "Éclair de Mort"
 
 #. type: Attribute :zombies:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:19
-#, no-wrap
 msgid "Zombies"
 msgstr "Zombies"
 
 #. type: Attribute :ghouls:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:20
-#, no-wrap
 msgid "Ghouls"
 msgstr "Goules"
 
 #. type: Attribute :grave-guard:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:21
-#, no-wrap
 msgid "Grave Guard"
 msgstr "Gardes des Cryptes"
 
 #. type: Attribute :ethereal-host:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:22
-#, no-wrap
 msgid "Ethereal Host"
 msgstr "Nuées Éthérées"
 
 #. type: Attribute :black-knights:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:23
-#, no-wrap
 msgid "Black Knights"
 msgstr "Chevaliers Noirs"
 
 #. type: Attribute :dire-wolves:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:24
-#, no-wrap
 msgid "Dire Wolves"
 msgstr "Loups Funestes"
 
 #. type: Attribute :fell-bats:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:25
-#, no-wrap
 msgid "Fell Bats"
 msgstr "Chauve-souris Vampires"
 
 #. type: Attribute :vampire-lord:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:26
-#, no-wrap
 msgid "Vampire Lord"
 msgstr "Seigneur Vampire"
 
 #. type: Attribute :vampire:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:27
-#, no-wrap
 msgid "Vampire"
 msgstr "Vampire"
 
 #. type: Attribute :necromancer:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:28
-#, no-wrap
 msgid "Necromancer"
 msgstr "Nécromancien"
 
 #. type: Attribute :winged-nightmare:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:29
-#, no-wrap
 msgid "Winged Nightmare"
 msgstr "Cauchemar Ailé"
 
 #. type: Attribute :black-coach:
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:30
-#, no-wrap
 msgid "Black Coach"
 msgstr "Carrosse Noir"
 
@@ -478,8 +465,8 @@ msgid ""
 "to support an unit of Ghouls charging on initiative."
 msgstr ""
 "Les morts-vivants n’agissent jamais par initiative. Une unité de morts-"
-"vivants ne peut se déplacer durant la phase d’ordre qu’après en avoir reçu l’"
-"ordre (sauf les Chauves-souris Vampires qui peuvent revenir comme "
+"vivants ne peut se déplacer durant la phase d’ordre qu’après en avoir reçu "
+"l’ordre (sauf les Chauves-souris Vampires qui peuvent revenir comme "
 "d’ordinaire). De plus les unités mort-vivantes ne peuvent faire une charge "
 "de soutien pour supporter une unité de Goules qui chargerait par initiative."
 

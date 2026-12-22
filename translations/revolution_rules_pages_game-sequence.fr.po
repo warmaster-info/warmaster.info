@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_rules_pages_game-sequence/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -22,7 +22,7 @@ msgstr ""
 #: en/revolution/modules/rules/pages/characters-at-a-glance.adoc:23
 #: en/revolution/modules/rules/pages/combat.adoc:2
 #: en/revolution/modules/rules/pages/game-sequence.adoc:78
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:89
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:91
 #, no-wrap
 msgid "Combat"
 msgstr "Combat"
@@ -117,16 +117,16 @@ msgid ""
 "either move on their initiative or in response to orders as they receive "
 "them.  |See xref::command.adoc[].  | a|"
 msgstr ""
-"[.bo5a]#Les troupes sont déplacées# |Le joueur dont c'est le tour [.bo5a]#"
-"peut déplacer ses forces lors de la# Phase de Commandement. Les [.bo5a]"
-"#Unités# peuvent se déplacer soit de leur propre initiative, soit en réponse "
-"aux ordres qu'elles reçoivent. |Voir xref::command.adoc[]. | a|"
+"[.bo5a]#Les troupes sont déplacées# |Le joueur dont c'est le tour "
+"[.bo5a]#peut déplacer ses forces lors de la# Phase de Commandement. Les "
+"[.bo5a]#Unités# peuvent se déplacer soit de leur propre initiative, soit en "
+"réponse aux ordres qu'elles reçoivent. |Voir xref::command.adoc[]. | a|"
 
 #. type: Title ==
 #: en/revolution/modules/rules/pages/game-sequence.adoc:64
 #: en/revolution/modules/rules/pages/shooting.adoc:2
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:159
-#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:77
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:170
+#: en/revolution/modules/rules/pages/unit-questions-and-answers.adoc:79
 #, no-wrap
 msgid "Shooting"
 msgstr "Tir"

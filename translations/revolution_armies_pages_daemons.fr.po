@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_armies_pages_daemons/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -27,7 +27,6 @@ msgstr ""
 #: en/revolution/modules/armies/pages/high-elves.adoc:32
 #: en/revolution/modules/armies/pages/orcs.adoc:38
 #: en/revolution/modules/armies/partials/table-attributes.adoc:40
-#, no-wrap
 msgid "Chariot"
 msgstr "Char"
 
@@ -43,7 +42,7 @@ msgstr "Char"
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -76,47 +75,47 @@ msgstr "Char"
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr "Règles Spéciales"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:197
-#: en/revolution/modules/armies/pages/albion.adoc:210
+#: en/revolution/modules/armies/pages/albion.adoc:194
+#: en/revolution/modules/armies/pages/albion.adoc:207
 #: en/revolution/modules/armies/pages/araby.adoc:277
-#: en/revolution/modules/armies/pages/beastmen.adoc:218
-#: en/revolution/modules/armies/pages/beastmen.adoc:235
+#: en/revolution/modules/armies/pages/beastmen.adoc:221
+#: en/revolution/modules/armies/pages/beastmen.adoc:238
 #: en/revolution/modules/armies/pages/bretonnia.adoc:264
 #: en/revolution/modules/armies/pages/bretonnia.adoc:283
 #: en/revolution/modules/armies/pages/cathay.adoc:248
-#: en/revolution/modules/armies/pages/chaos.adoc:200
-#: en/revolution/modules/armies/pages/chaos.adoc:235
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:277
-#: en/revolution/modules/armies/pages/daemons.adoc:222
-#: en/revolution/modules/armies/pages/daemons.adoc:238
-#: en/revolution/modules/armies/pages/dark-elves.adoc:223
-#: en/revolution/modules/armies/pages/goblins.adoc:203
-#: en/revolution/modules/armies/pages/goblins.adoc:236
+#: en/revolution/modules/armies/pages/chaos.adoc:207
+#: en/revolution/modules/armies/pages/chaos.adoc:242
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:281
+#: en/revolution/modules/armies/pages/daemons.adoc:226
+#: en/revolution/modules/armies/pages/daemons.adoc:242
+#: en/revolution/modules/armies/pages/dark-elves.adoc:226
+#: en/revolution/modules/armies/pages/goblins.adoc:209
+#: en/revolution/modules/armies/pages/goblins.adoc:242
 #: en/revolution/modules/armies/pages/high-elves.adoc:196
 #: en/revolution/modules/armies/pages/high-elves.adoc:231
-#: en/revolution/modules/armies/pages/kislev.adoc:249
+#: en/revolution/modules/armies/pages/kislev.adoc:252
 #: en/revolution/modules/armies/pages/lizardmen.adoc:238
 #: en/revolution/modules/armies/pages/lizardmen.adoc:294
-#: en/revolution/modules/armies/pages/norse.adoc:201
-#: en/revolution/modules/armies/pages/norse.adoc:255
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:210
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:249
+#: en/revolution/modules/armies/pages/norse.adoc:204
+#: en/revolution/modules/armies/pages/norse.adoc:258
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:206
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:245
 #: en/revolution/modules/armies/pages/orcs.adoc:193
-#: en/revolution/modules/armies/pages/skaven.adoc:259
-#: en/revolution/modules/armies/pages/skaven.adoc:276
+#: en/revolution/modules/armies/pages/skaven.adoc:265
+#: en/revolution/modules/armies/pages/skaven.adoc:282
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:185
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:255
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:196
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:247
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:196
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:199
 #: en/revolution/modules/armies/pages/wood-elves.adoc:227
 #: en/revolution/modules/armies/pages/wood-elves.adoc:256
 #: en/revolution/modules/armies/partials/empire-spells.adoc:5
@@ -125,20 +124,20 @@ msgid "[.cost]#5+ to cast# [.points]#Range 30cm#"
 msgstr "[.cost]#5+ pour lancer# [.points]#Portée 30cm#"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:225
+#: en/revolution/modules/armies/pages/albion.adoc:222
 #: en/revolution/modules/armies/pages/araby.adoc:301
-#: en/revolution/modules/armies/pages/beastmen.adoc:251
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:249
-#: en/revolution/modules/armies/pages/daemons.adoc:256
+#: en/revolution/modules/armies/pages/beastmen.adoc:254
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:253
+#: en/revolution/modules/armies/pages/daemons.adoc:260
 #: en/revolution/modules/armies/pages/high-elves.adoc:179
-#: en/revolution/modules/armies/pages/skaven.adoc:309
+#: en/revolution/modules/armies/pages/skaven.adoc:315
 msgid "[.cost]#6+ to cast# [.points]#Range 30cm#"
 msgstr "[.cost]#6+ pour lancer# [.points]#Portée 30cm#"
 
 #. type: Plain text
 #: en/revolution/modules/armies/pages/araby.adoc:248
-#: en/revolution/modules/armies/pages/daemons.adoc:202
-#: en/revolution/modules/armies/pages/dark-elves.adoc:260
+#: en/revolution/modules/armies/pages/daemons.adoc:206
+#: en/revolution/modules/armies/pages/dark-elves.adoc:263
 #: en/revolution/modules/armies/pages/lizardmen.adoc:256
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:235
 msgid "[.cost]#4+ to cast# [.points]#Range 60cm#"
@@ -161,9 +160,25 @@ msgstr "[.cost]#4+ pour lancer# [.points]#Portée 60cm#"
 msgid "Army rules"
 msgstr "Règles de l'Armée"
 
+#. type: Plain text
+#: en/revolution/modules/armies/pages/beastmen.adoc:145
+#: en/revolution/modules/armies/pages/chaos.adoc:150
+#: en/revolution/modules/armies/pages/daemons.adoc:153
+#: en/revolution/modules/armies/pages/dark-elves.adoc:138
+#: en/revolution/modules/armies/pages/dwarfs.adoc:177
+#: en/revolution/modules/armies/pages/empire.adoc:126
+#: en/revolution/modules/armies/pages/goblins.adoc:173
+#: en/revolution/modules/armies/pages/norse.adoc:103
+#: en/revolution/modules/armies/pages/skaven.adoc:154
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:136
+msgid ""
+"The Q&A has xref:rules:unit-questions-and-answers.adoc#flagellants-"
+"confusion[further information on fanatic-style unit drive-backs]."
+msgstr ""
+
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/chaos.adoc:149
-#: en/revolution/modules/armies/pages/daemons.adoc:189
+#: en/revolution/modules/armies/pages/chaos.adoc:156
+#: en/revolution/modules/armies/pages/daemons.adoc:193
 #: en/revolution/modules/armies/pages/high-elves.adoc:166
 #, no-wrap
 msgid "[[chariot-mount,†7]]7. Chariot Mount"
@@ -178,85 +193,71 @@ msgstr "Démons"
 
 #. type: Attribute :daemon-hordes:
 #: en/revolution/modules/armies/pages/daemons.adoc:20
-#, no-wrap
 msgid "Daemon Hordes"
 msgstr "Hordes Démoniaques"
 
 #. type: Attribute :daemon-swarm:
 #: en/revolution/modules/armies/pages/daemons.adoc:21
-#, no-wrap
 msgid "Daemon Swarm"
 msgstr "Nuées Démoniaques"
 
 #. type: Attribute :daemon-cavalry:
 #: en/revolution/modules/armies/pages/daemons.adoc:22
-#, no-wrap
 msgid "Daemon Cavalry"
 msgstr "Cavaleries Démoniaques"
 
 #. type: Attribute :daemon-hounds:
 #: en/revolution/modules/armies/pages/daemons.adoc:23
-#, no-wrap
 msgid "Daemon Hounds"
 msgstr "Chiens Démoniaques"
 
 #. type: Attribute :daemon-chariots:
 #: en/revolution/modules/armies/pages/daemons.adoc:24
-#, no-wrap
 msgid "Daemon Chariots"
 msgstr "Chars Démoniaques"
 
 #. type: Attribute :daemon-beasts:
 #: en/revolution/modules/armies/pages/daemons.adoc:25
-#, no-wrap
 msgid "Daemon Beasts"
 msgstr "Bêtes Démoniaques"
 
 #. type: Attribute :daemon-flyers:
 #: en/revolution/modules/armies/pages/daemons.adoc:26
-#, no-wrap
 msgid "Daemon Flyers"
 msgstr "Démons Volants"
 
 #. type: Attribute :greater-daemon:
 #: en/revolution/modules/armies/pages/daemons.adoc:27
-#, no-wrap
 msgid "Greater Daemon"
 msgstr "Démon Majeur"
 
 #. type: Attribute :daemon-overlord:
 #: en/revolution/modules/armies/pages/daemons.adoc:28
-#, no-wrap
 msgid "Daemon Overlord"
 msgstr "Prince Démon"
 
 #. type: Attribute :daemon-lord-hero:
 #: en/revolution/modules/armies/pages/daemons.adoc:29
-#, no-wrap
 msgid "Daemon Lord Hero"
 msgstr "Archidémon"
 
 #. type: Attribute :daemon-sorcerer:
 #: en/revolution/modules/armies/pages/daemons.adoc:30
-#, no-wrap
 msgid "Daemon Sorcerer"
 msgstr "Sorcier Démoniaque"
 
 #. type: Attribute :daemonic-wings:
 #: en/revolution/modules/armies/pages/daemons.adoc:31
-#, no-wrap
 msgid "Daemonic Wings"
 msgstr "Ailes Démoniaques"
 
 #. type: Attribute :favour-of-the-gods:
 #: en/revolution/modules/armies/pages/daemons.adoc:32
-#, no-wrap
 msgid "Favour of the Gods"
 msgstr "Faveur des Dieux"
 
 #. type: Attribute :wizard-powers:
 #: en/revolution/modules/armies/pages/daemons.adoc:34
-#, no-wrap
 msgid "Wizard Powers"
 msgstr "Pouvoirs Cabalistiques"
 
@@ -390,14 +391,24 @@ msgid "Daemonic Instability"
 msgstr "Instabilité Démoniaque"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:113
+#: en/revolution/modules/armies/pages/daemons.adoc:114
+#, fuzzy
+#| msgid ""
+#| "At the start of the player’s own Command phase, before making any "
+#| "initiatives moves, all friendly Daemon units that have taken at least 1 "
+#| "casualty (i.e. lost at least 1 stand out of 3) must make a ‘Daemonic "
+#| "Instability’ test. Roll a D6. If the unit has lost 2 stands (i.e. has "
+#| "only 1 stand remaining from 3)  and is further away than 20cm from a "
+#| "friendly Daemon Wizard deduct 1 from the roll."
 msgid ""
 "At the start of the player’s own Command phase, before making any "
 "initiatives moves, all friendly Daemon units that have taken at least 1 "
 "casualty (i.e. lost at least 1 stand out of 3) must make a ‘Daemonic "
 "Instability’ test. Roll a D6. If the unit has lost 2 stands (i.e. has only 1 "
 "stand remaining from 3)  and is further away than 20cm from a friendly "
-"Daemon Wizard deduct 1 from the roll."
+"Daemon Wizard [.qa]#(or Daemon Overlord with Wizard Powers, xref:rules:unit-"
+"questions-and-answers.adoc#daemonic-instability[Q&A])# deduct 1 from the "
+"roll."
 msgstr ""
 "Au début de la phase d’Ordres du joueur, avant les mouvements par "
 "initiative, toutes les unités démoniaques ayant subi au moins une perte "
@@ -407,7 +418,7 @@ msgstr ""
 "retirez 1 au résultat du dé."
 
 #. type: Table
-#: en/revolution/modules/armies/pages/daemons.adoc:139
+#: en/revolution/modules/armies/pages/daemons.adoc:140
 #, no-wrap
 msgid ""
 "h|0–1\n"
@@ -456,13 +467,13 @@ msgstr ""
 "ajouté s’il n’est pas possible de le placer de cette façon.\n"
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/daemons.adoc:144
+#: en/revolution/modules/armies/pages/daemons.adoc:145
 #, no-wrap
 msgid "[[daemon-swarms,†1]]1. Daemon Swarms"
 msgstr "[[daemon-swarms,†1]]1. Nuées Démoniaques"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:146
+#: en/revolution/modules/armies/pages/daemons.adoc:147
 msgid ""
 "These cannot be driven back by shooting and do not roll for drive backs."
 msgstr ""
@@ -470,23 +481,23 @@ msgstr ""
 "jets de repoussement."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:149
+#: en/revolution/modules/armies/pages/daemons.adoc:150
 msgid "A Daemon Swarm cannot be given a magic item."
 msgstr "Une Nuée Démoniaque ne peut pas porter un objet magique."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/daemons.adoc:150
+#: en/revolution/modules/armies/pages/daemons.adoc:154
 #, no-wrap
 msgid "[[daemon-flyers,†2]]2. Daemon Flyers"
 msgstr "[[daemon-flyers,†2]]2. Démons Volants"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:151
+#: en/revolution/modules/armies/pages/daemons.adoc:155
 msgid "These can fly."
 msgstr "Ils peuvent voler."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:156
+#: en/revolution/modules/armies/pages/daemons.adoc:160
 msgid ""
 "Daemon Flyers are an exception to the normal conventions for basing monsters "
 "in that they face the long edge of the stand in the same way as infantry "
@@ -497,13 +508,13 @@ msgstr ""
 "comme l’infanterie, et non face à une largeur de socle comme les monstres."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/daemons.adoc:157
+#: en/revolution/modules/armies/pages/daemons.adoc:161
 #, no-wrap
 msgid "[[greater-daemons,†3]]3. Greater Daemons"
 msgstr "[[greater-daemons,†3]]3. Démons Majeurs"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:160
+#: en/revolution/modules/armies/pages/daemons.adoc:164
 msgid ""
 "Greater Daemons can fly regardless of whether the actual model has wings – "
 "aerial propulsion is deemed feasible by sheer effort of will."
@@ -512,12 +523,12 @@ msgstr ""
 "volonté leur permet de s’élever dans les airs."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:162
+#: en/revolution/modules/armies/pages/daemons.adoc:166
 msgid "Greater Daemons cause terror in their enemies."
 msgstr "Ils provoquent la terreur."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:169
+#: en/revolution/modules/armies/pages/daemons.adoc:173
 msgid ""
 "A Greater Daemon that has accumulated 4–5 hits at the end of the Shooting or "
 "Combat phase and is no longer engaged in combat is deemed to have been badly "
@@ -532,13 +543,13 @@ msgstr ""
 "deux jusqu’à la fin de la bataille (3 Points de Vie et 4 Attaques)."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/daemons.adoc:170
+#: en/revolution/modules/armies/pages/daemons.adoc:174
 #, no-wrap
 msgid "[[daemon-overlord,†4]]4. Daemon Overlord"
 msgstr "[[daemon-overlord,†4]]4. Prince Démon"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:177
+#: en/revolution/modules/armies/pages/daemons.adoc:181
 msgid ""
 "The Daemon Overlord is the army’s General and has the option of having the "
 "powers of a Wizard for additional 25 points. If given magical powers the "
@@ -553,13 +564,13 @@ msgstr ""
 "l’armée et dispose d’un rayon de commandement de 100cm, comme tout Général."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/daemons.adoc:178
+#: en/revolution/modules/armies/pages/daemons.adoc:182
 #, no-wrap
 msgid "[[daemonic-wings,†5]]5. Daemonic Wings"
 msgstr "[[daemonic-wings,†5]]5. Ailes Démoniaques"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:183
+#: en/revolution/modules/armies/pages/daemons.adoc:187
 msgid ""
 "Some of the creatures of the deep vaults of hell may have wings, some of "
 "them fly on hovering discs and some even have the ability of disappearing "
@@ -572,13 +583,13 @@ msgstr ""
 "Démons peuvent gagner la capacité de voler."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/daemons.adoc:184
+#: en/revolution/modules/armies/pages/daemons.adoc:188
 #, no-wrap
 msgid "[[favour-of-the-gods,†6]]6. Favour of the Gods"
 msgstr "[[favour-of-the-gods,†6]]6. Faveur des Dieux"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:188
+#: en/revolution/modules/armies/pages/daemons.adoc:192
 msgid ""
 "Demon Overlord, Lord Heroes or Sorcerers can be given the Favour of the "
 "Gods. The character then gains +1 extra Attack and causes terror in its "
@@ -589,26 +600,26 @@ msgstr ""
 "décrit dans le livre des règles de Warmaster."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:191
+#: en/revolution/modules/armies/pages/daemons.adoc:195
 msgid ""
 "Demon Overlords, Lord Heroes and Sorcerers can ride Chariots. An extra +1 "
 "Attack is added to those of its rider."
 msgstr ""
 
 #. type: Title ==
-#: en/revolution/modules/armies/pages/daemons.adoc:196
+#: en/revolution/modules/armies/pages/daemons.adoc:200
 #, no-wrap
 msgid "Daemonic spells"
 msgstr "Sorts Démoniaques"
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/daemons.adoc:199
+#: en/revolution/modules/armies/pages/daemons.adoc:203
 #, no-wrap
 msgid "Summon Daemons"
 msgstr "Invocation de Démons"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:205
+#: en/revolution/modules/armies/pages/daemons.adoc:209
 msgid ""
 "_With a sulphurous blast of elemental power fresh Daemons emerge from the "
 "warp to reinforce their beleaguered kindred._"
@@ -618,7 +629,7 @@ msgstr ""
 "semblables._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:209
+#: en/revolution/modules/armies/pages/daemons.adoc:213
 msgid ""
 "This spell can be cast on any friendly Daemon unit originally of three "
 "stands that has lost one or two stands as casualties. It does not matter "
@@ -629,7 +640,7 @@ msgstr ""
 "voir pour lancer le sort."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:217
+#: en/revolution/modules/armies/pages/daemons.adoc:221
 msgid ""
 "The unit regains one stand. The regained stand is placed directly behind, in "
 "front or beside another stand from the same unit, and facing the same "
@@ -646,13 +657,13 @@ msgstr ""
 "reste de l’unité, le sort ne peut pas être lancé et ne fonctionnera pas."
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/daemons.adoc:219
+#: en/revolution/modules/armies/pages/daemons.adoc:223
 #, no-wrap
 msgid "Daemonic Rage"
 msgstr "Rage Démoniaque"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:225
+#: en/revolution/modules/armies/pages/daemons.adoc:229
 msgid ""
 "_A keening cry of pure power rises upon daemonic lips as magical energy "
 "surges through their eldritch bodies._"
@@ -661,19 +672,19 @@ msgstr ""
 "pouvoir du Chaos revigore leur corps._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:227
+#: en/revolution/modules/armies/pages/daemons.adoc:231
 #: en/revolution/modules/armies/pages/high-elves.adoc:201
 msgid "This spell affects every friendly unit within range."
 msgstr "Ce sort affecte toutes les unités amies à portée."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:229
+#: en/revolution/modules/armies/pages/daemons.adoc:233
 msgid "The spell lasts during the following Combat phase."
 msgstr ""
 "Les effets du sort durent jusqu’à la fin de la phase de combat suivante."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:233
+#: en/revolution/modules/armies/pages/daemons.adoc:237
 msgid ""
 "Every unit gains a bonus +1 attack. This attack can be allocated to any "
 "stand in the unit and can be allocated to a different stand in each combat "
@@ -684,13 +695,13 @@ msgstr ""
 "différent à chaque round de corps à corps."
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/daemons.adoc:235
+#: en/revolution/modules/armies/pages/daemons.adoc:239
 #, no-wrap
 msgid "Sorcerous Blast"
 msgstr "Rafale Magique"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:242
+#: en/revolution/modules/armies/pages/daemons.adoc:246
 msgid ""
 "_With a single gesture a bolt of black lightning leaps from fingertip to the "
 "foe, searing the enemy with a blast of dark power._"
@@ -699,8 +710,8 @@ msgstr ""
 "l’ennemi du bout de ses doigts._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:246
-#: en/revolution/modules/armies/pages/skaven.adoc:266
+#: en/revolution/modules/armies/pages/daemons.adoc:250
+#: en/revolution/modules/armies/pages/skaven.adoc:272
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:262
 msgid ""
 "This spell can be cast on an enemy unit. The Wizard must be able to see his "
@@ -711,7 +722,7 @@ msgstr ""
 "être lancé sur une unité engagée en combat."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:251
+#: en/revolution/modules/armies/pages/daemons.adoc:255
 msgid ""
 "The Sorcerous Blast is treated like three ordinary shooting attacks except "
 "that armour has no effect (all targets count as having no armour). A unit "
@@ -723,13 +734,13 @@ msgstr ""
 "comme par des tirs ordinaires."
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/daemons.adoc:253
+#: en/revolution/modules/armies/pages/daemons.adoc:257
 #, no-wrap
 msgid "Frenzy of Chaos"
 msgstr "Frénésie Chaotique"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:259
+#: en/revolution/modules/armies/pages/daemons.adoc:263
 msgid ""
 "_Rumbling thunderous power surges through the daemonic ranks driving all "
 "into a frenzied thirst for blood._"
@@ -738,7 +749,7 @@ msgstr ""
 "de carnage._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:263
+#: en/revolution/modules/armies/pages/daemons.adoc:267
 msgid ""
 "This spell can be cast upon a friendly unit which is engaged in combat and "
 "that is within range. The Sorcerer does not have to be able to see the "
@@ -748,7 +759,7 @@ msgstr ""
 "Sorcier n’est pas obligé de voir sa cible."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/daemons.adoc:269
+#: en/revolution/modules/armies/pages/daemons.adoc:273
 msgid ""
 "The effect lasts until the end of the following Combat phase.  The unit can "
 "re-roll any failed attacks in combat: take any dice that fail to score hits "

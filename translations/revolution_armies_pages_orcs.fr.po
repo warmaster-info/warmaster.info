@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-20 14:38+0200\n"
+"POT-Creation-Date: 2026-12-22 13:30+0100\n"
 "PO-Revision-Date: 2026-06-20 13:39+0000\n"
 "Last-Translator: Weblate Admin <editor@warmaster.info>\n"
-"Language-Team: French <http://weblate.warmaster.info/projects/warmaster/"
+"Language-Team: French <https://weblate.warmaster.info/projects/warmaster/"
 "revolution_armies_pages_orcs/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -23,7 +23,6 @@ msgstr ""
 #: en/revolution/modules/armies/pages/chaos.adoc:23
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:27
 #: en/revolution/modules/armies/pages/orcs.adoc:26
-#, no-wrap
 msgid "Ogres"
 msgstr "Ogres"
 
@@ -32,7 +31,6 @@ msgstr "Ogres"
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:33
 #: en/revolution/modules/armies/pages/goblins.adoc:25
 #: en/revolution/modules/armies/pages/orcs.adoc:30
-#, no-wrap
 msgid "Giant"
 msgstr "Géants"
 
@@ -45,7 +43,6 @@ msgstr "Géants"
 #: en/revolution/modules/armies/pages/high-elves.adoc:32
 #: en/revolution/modules/armies/pages/orcs.adoc:38
 #: en/revolution/modules/armies/partials/table-attributes.adoc:40
-#, no-wrap
 msgid "Chariot"
 msgstr "Char"
 
@@ -61,7 +58,7 @@ msgstr "Char"
 #: en/revolution/modules/armies/pages/chaos.adoc:105
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:113
 #: en/revolution/modules/armies/pages/daemons.adoc:98
-#: en/revolution/modules/armies/pages/daemons.adoc:142
+#: en/revolution/modules/armies/pages/daemons.adoc:143
 #: en/revolution/modules/armies/pages/dark-elves.adoc:117
 #: en/revolution/modules/armies/pages/dogs-of-war.adoc:123
 #: en/revolution/modules/armies/pages/dwarfs.adoc:123
@@ -94,85 +91,68 @@ msgstr "Char"
 #: en/revolution/modules/rules/pages/battlefields.adoc:478
 #: en/revolution/modules/rules/pages/battlefields.adoc:526
 #: en/revolution/modules/rules/pages/battlefields.adoc:603
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1480
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1539
-#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1569
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1440
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1499
+#: en/revolution/modules/rules/pages/siege-and-fortresses.adoc:1529
 #, no-wrap
 msgid "Special rules"
 msgstr "Règles Spéciales"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:132
-#: en/revolution/modules/armies/pages/chaos.adoc:112
-#: en/revolution/modules/armies/pages/orcs.adoc:142
-msgid ""
-"If an Ogre unit can use its initiative to charge an enemy unit of humans at "
-"the start of the Command phase then it must do so. This happens "
-"automatically and their commander can do nothing about it. ‘Humans’ "
-"encompasses all ‘men’ including Chaos Warriors and Marauders, but not "
-"Dwarfs, Elves etc."
-msgstr ""
-"Si une unité d’ogres peut utiliser son initiative pour charger une unité "
-"d’humains (littéralement humains… ce qui inclut les Guerriers et Maraudeurs "
-"du Chaos, mais pas les Nains, les Elfes et autres humanoïdes) au début de la "
-"phase d’Ordres, elle doit le faire, quels que soient les désirs de leur "
-"commandant."
-
-#. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:179
+#: en/revolution/modules/armies/pages/albion.adoc:176
 #: en/revolution/modules/armies/pages/araby.adoc:230
-#: en/revolution/modules/armies/pages/beastmen.adoc:203
+#: en/revolution/modules/armies/pages/beastmen.adoc:206
 #: en/revolution/modules/armies/pages/bretonnia.adoc:248
 #: en/revolution/modules/armies/pages/cathay.adoc:212
 #: en/revolution/modules/armies/pages/cathay.adoc:231
-#: en/revolution/modules/armies/pages/chaos.adoc:180
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:264
-#: en/revolution/modules/armies/pages/goblins.adoc:251
+#: en/revolution/modules/armies/pages/chaos.adoc:187
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:268
+#: en/revolution/modules/armies/pages/goblins.adoc:257
 #: en/revolution/modules/armies/pages/high-elves.adoc:212
-#: en/revolution/modules/armies/pages/kislev.adoc:264
-#: en/revolution/modules/armies/pages/norse.adoc:189
+#: en/revolution/modules/armies/pages/kislev.adoc:267
+#: en/revolution/modules/armies/pages/norse.adoc:192
 #: en/revolution/modules/armies/pages/orcs.adoc:235
-#: en/revolution/modules/armies/pages/skaven.adoc:244
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:225
+#: en/revolution/modules/armies/pages/skaven.adoc:250
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:228
 #: en/revolution/modules/armies/pages/wood-elves.adoc:241
 #: en/revolution/modules/armies/partials/empire-spells.adoc:47
 msgid "[.cost]#4+ to cast# [.points]#Range 30cm#"
 msgstr "[.cost]#4+ pour lancer# [.points]#Portée 30cm#"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/albion.adoc:197
-#: en/revolution/modules/armies/pages/albion.adoc:210
+#: en/revolution/modules/armies/pages/albion.adoc:194
+#: en/revolution/modules/armies/pages/albion.adoc:207
 #: en/revolution/modules/armies/pages/araby.adoc:277
-#: en/revolution/modules/armies/pages/beastmen.adoc:218
-#: en/revolution/modules/armies/pages/beastmen.adoc:235
+#: en/revolution/modules/armies/pages/beastmen.adoc:221
+#: en/revolution/modules/armies/pages/beastmen.adoc:238
 #: en/revolution/modules/armies/pages/bretonnia.adoc:264
 #: en/revolution/modules/armies/pages/bretonnia.adoc:283
 #: en/revolution/modules/armies/pages/cathay.adoc:248
-#: en/revolution/modules/armies/pages/chaos.adoc:200
-#: en/revolution/modules/armies/pages/chaos.adoc:235
-#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:277
-#: en/revolution/modules/armies/pages/daemons.adoc:222
-#: en/revolution/modules/armies/pages/daemons.adoc:238
-#: en/revolution/modules/armies/pages/dark-elves.adoc:223
-#: en/revolution/modules/armies/pages/goblins.adoc:203
-#: en/revolution/modules/armies/pages/goblins.adoc:236
+#: en/revolution/modules/armies/pages/chaos.adoc:207
+#: en/revolution/modules/armies/pages/chaos.adoc:242
+#: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:281
+#: en/revolution/modules/armies/pages/daemons.adoc:226
+#: en/revolution/modules/armies/pages/daemons.adoc:242
+#: en/revolution/modules/armies/pages/dark-elves.adoc:226
+#: en/revolution/modules/armies/pages/goblins.adoc:209
+#: en/revolution/modules/armies/pages/goblins.adoc:242
 #: en/revolution/modules/armies/pages/high-elves.adoc:196
 #: en/revolution/modules/armies/pages/high-elves.adoc:231
-#: en/revolution/modules/armies/pages/kislev.adoc:249
+#: en/revolution/modules/armies/pages/kislev.adoc:252
 #: en/revolution/modules/armies/pages/lizardmen.adoc:238
 #: en/revolution/modules/armies/pages/lizardmen.adoc:294
-#: en/revolution/modules/armies/pages/norse.adoc:201
-#: en/revolution/modules/armies/pages/norse.adoc:255
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:210
-#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:249
+#: en/revolution/modules/armies/pages/norse.adoc:204
+#: en/revolution/modules/armies/pages/norse.adoc:258
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:206
+#: en/revolution/modules/armies/pages/ogre-kingdoms.adoc:245
 #: en/revolution/modules/armies/pages/orcs.adoc:193
-#: en/revolution/modules/armies/pages/skaven.adoc:259
-#: en/revolution/modules/armies/pages/skaven.adoc:276
+#: en/revolution/modules/armies/pages/skaven.adoc:265
+#: en/revolution/modules/armies/pages/skaven.adoc:282
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:185
 #: en/revolution/modules/armies/pages/tomb-kings.adoc:255
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:196
 #: en/revolution/modules/armies/pages/vampire-counts.adoc:247
-#: en/revolution/modules/armies/pages/witch-hunters.adoc:196
+#: en/revolution/modules/armies/pages/witch-hunters.adoc:199
 #: en/revolution/modules/armies/pages/wood-elves.adoc:227
 #: en/revolution/modules/armies/pages/wood-elves.adoc:256
 #: en/revolution/modules/armies/partials/empire-spells.adoc:5
@@ -184,12 +164,11 @@ msgstr "[.cost]#5+ pour lancer# [.points]#Portée 30cm#"
 #: en/revolution/modules/armies/pages/chaos.adoc:24
 #: en/revolution/modules/armies/pages/goblins.adoc:21
 #: en/revolution/modules/armies/pages/orcs.adoc:25
-#, no-wrap
 msgid "Trolls"
 msgstr "Trolls"
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/chaos.adoc:113
+#: en/revolution/modules/armies/pages/chaos.adoc:110
 #: en/revolution/modules/armies/pages/goblins.adoc:126
 #: en/revolution/modules/armies/pages/orcs.adoc:126
 #, no-wrap
@@ -197,7 +176,7 @@ msgid "[[trolls,†2]]2. Trolls"
 msgstr "[[trolls,†2]]2. Trolls"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/chaos.adoc:123
+#: en/revolution/modules/armies/pages/chaos.adoc:120
 #: en/revolution/modules/armies/pages/orcs.adoc:136
 msgid ""
 "When trying to issue an order to a unit of Trolls or to a brigade that "
@@ -220,29 +199,37 @@ msgstr ""
 "le bénéfice de la régénération est perdu. Les touches régénérées comptent "
 "tout de même dans les résultats de combats."
 
+#. type: Plain text
+#: en/revolution/modules/armies/pages/chaos.adoc:123
+#: en/revolution/modules/armies/pages/goblins.adoc:141
+#: en/revolution/modules/armies/pages/orcs.adoc:139
+msgid ""
+"The Q&A has xref:rules:unit-questions-and-answers.adoc#trolls-"
+"regenerate[further information on regeneration]."
+msgstr ""
+
 #. type: Attribute :black-orcs:
 #: en/revolution/modules/armies/pages/chaos-dwarfs.adoc:25
 #: en/revolution/modules/armies/pages/orcs.adoc:23
-#, no-wrap
 msgid "Black Orcs"
 msgstr "Orques Noirs"
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dark-elves.adoc:195
+#: en/revolution/modules/armies/pages/dark-elves.adoc:198
 #: en/revolution/modules/armies/pages/orcs.adoc:163
 #, no-wrap
 msgid "[[chariot-mount,†9]]9. Chariot Mount"
 msgstr "[[chariot-mount,†9]]9. Char monté"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/dark-elves.adoc:246
+#: en/revolution/modules/armies/pages/dark-elves.adoc:249
 #: en/revolution/modules/armies/pages/orcs.adoc:176
 msgid "[.cost]#6+ to cast# [.points]#Range 50cm#"
 msgstr "[.cost]#6+ pour lancer# [.points]#Portée 50cm#"
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/dogs-of-war.adoc:161
-#: en/revolution/modules/armies/pages/orcs.adoc:137
+#: en/revolution/modules/armies/pages/dogs-of-war.adoc:164
+#: en/revolution/modules/armies/pages/orcs.adoc:140
 #, no-wrap
 msgid "[[ogres,†3]]3. Ogres"
 msgstr "[[ogres,†3]]3. Ogres"
@@ -259,35 +246,30 @@ msgstr "Gobelins"
 #. type: Attribute :wolf-riders:
 #: en/revolution/modules/armies/pages/goblins.adoc:22
 #: en/revolution/modules/armies/pages/orcs.adoc:28
-#, no-wrap
 msgid "Wolf Riders"
 msgstr "Chevaucheurs de Loup"
 
 #. type: Attribute :wolf-chariots:
 #: en/revolution/modules/armies/pages/goblins.adoc:23
 #: en/revolution/modules/armies/pages/orcs.adoc:29
-#, no-wrap
 msgid "Wolf Chariots"
 msgstr "Chars à Loups"
 
 #. type: Attribute :goblin-hero:
 #: en/revolution/modules/armies/pages/goblins.adoc:29
 #: en/revolution/modules/armies/pages/orcs.adoc:35
-#, no-wrap
 msgid "Goblin Hero"
 msgstr "Héros Gobelin"
 
 #. type: Attribute :goblin-shaman:
 #: en/revolution/modules/armies/pages/goblins.adoc:30
 #: en/revolution/modules/armies/pages/orcs.adoc:36
-#, no-wrap
 msgid "Goblin Shaman"
 msgstr "Chaman Gobelin"
 
 #. type: Attribute :wyvern:
 #: en/revolution/modules/armies/pages/goblins.adoc:32
 #: en/revolution/modules/armies/pages/orcs.adoc:37
-#, no-wrap
 msgid "Wyvern"
 msgstr "Vouivre"
 
@@ -309,27 +291,27 @@ msgstr ""
 "leur portée est réduite à 15 cm."
 
 #. type: Labeled list
-#: en/revolution/modules/armies/pages/goblins.adoc:168
+#: en/revolution/modules/armies/pages/goblins.adoc:174
 #: en/revolution/modules/armies/pages/orcs.adoc:146
 #, no-wrap
 msgid "[[giant,†5]]5. Giant"
 msgstr "[[giant,†5]]5. Géant"
 
 #. type: Title ===
-#: en/revolution/modules/armies/pages/goblins.adoc:214
+#: en/revolution/modules/armies/pages/goblins.adoc:220
 #: en/revolution/modules/armies/pages/orcs.adoc:213
 #, no-wrap
 msgid "Gerroff!!!"
 msgstr "Gerroff!!!"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/goblins.adoc:217
+#: en/revolution/modules/armies/pages/goblins.adoc:223
 #: en/revolution/modules/armies/pages/orcs.adoc:216
 msgid "[.cost]#5+ to cast# [.points]#Range 60cm#"
 msgstr "[.cost]#5+ pour lancer# [.points]#Portée 60cm#"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/goblins.adoc:224
+#: en/revolution/modules/armies/pages/goblins.adoc:230
 #: en/revolution/modules/armies/pages/orcs.adoc:184
 #: en/revolution/modules/armies/pages/orcs.adoc:223
 msgid ""
@@ -341,7 +323,7 @@ msgstr ""
 "puisse la voir ou non, mais pas sur une unité engagée au combat."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/goblins.adoc:231
+#: en/revolution/modules/armies/pages/goblins.adoc:237
 #: en/revolution/modules/armies/pages/orcs.adoc:230
 msgid ""
 "The enemy unit is driven back 1D6 × 5cm towards its own table edge. This is "
@@ -359,7 +341,7 @@ msgstr ""
 "Warmaster."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/goblins.adoc:254
+#: en/revolution/modules/armies/pages/goblins.adoc:260
 #: en/revolution/modules/armies/pages/orcs.adoc:238
 msgid ""
 "_The Shaman summons the power of the mighty Waaagh! to invigorate the "
@@ -369,7 +351,7 @@ msgstr ""
 "peaux vertes._"
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/goblins.adoc:264
+#: en/revolution/modules/armies/pages/goblins.adoc:270
 #: en/revolution/modules/armies/pages/orcs.adoc:248
 msgid ""
 "The spell lasts for the duration of the following Combat phase.  Every stand "
@@ -381,7 +363,7 @@ msgstr ""
 "d’Attaques."
 
 #. type: Plain text
-#: en/revolution/modules/armies/pages/norse.adoc:211
+#: en/revolution/modules/armies/pages/norse.adoc:214
 #: en/revolution/modules/armies/pages/orcs.adoc:202
 msgid ""
 "Draw an imaginary line 30cm long from the Shaman’s stand in any direction "
@@ -403,37 +385,31 @@ msgstr "Orques"
 
 #. type: Attribute :orc-warriors:
 #: en/revolution/modules/armies/pages/orcs.adoc:22
-#, no-wrap
 msgid "Orc Warriors"
 msgstr "Guerriers Orques"
 
 #. type: Attribute :boar-riders:
 #: en/revolution/modules/armies/pages/orcs.adoc:27
-#, no-wrap
 msgid "Boar Riders"
 msgstr "Chevaucheurs de Sangliers"
 
 #. type: Attribute :rock-lobber:
 #: en/revolution/modules/armies/pages/orcs.adoc:31
-#, no-wrap
 msgid "Rock Lobber"
 msgstr "Lance Rocs"
 
 #. type: Attribute :orc-general:
 #: en/revolution/modules/armies/pages/orcs.adoc:32
-#, no-wrap
 msgid "Orc General"
 msgstr "Général Orque"
 
 #. type: Attribute :orc-hero:
 #: en/revolution/modules/armies/pages/orcs.adoc:33
-#, no-wrap
 msgid "Orc Hero"
 msgstr "Héros Orque"
 
 #. type: Attribute :orc-shaman:
 #: en/revolution/modules/armies/pages/orcs.adoc:34
-#, no-wrap
 msgid "Orc Shaman"
 msgstr "Chaman Orque"
 
@@ -454,10 +430,10 @@ msgid ""
 msgstr ""
 "image:orcs/logo.webp[width=90,height=102,float=\"right\"] Jadis, les orques "
 "régnaient sur la totalité du Vieux Monde, ainsi que sur les lointaines "
-"terres du sud et de l’est. Leurs tribus s’affrontaient, conquéraient et s’"
-"absorbaient en une longue bataille continue qui dura d’innombrables siècles. "
-"“Innombrable” est le mot, car les orques étaient alors et demeurent des "
-"êtres primitifs et sauvages, qui n’ont jamais maîtrisé l’écriture et ne "
+"terres du sud et de l’est. Leurs tribus s’affrontaient, conquéraient et "
+"s’absorbaient en une longue bataille continue qui dura d’innombrables "
+"siècles. “Innombrable” est le mot, car les orques étaient alors et demeurent "
+"des êtres primitifs et sauvages, qui n’ont jamais maîtrisé l’écriture et ne "
 "savent pas compter au-delà de trois. Cette bataille perpétuelle dura jusqu’à "
 "ce que les tribus humaines s’unissent et s’allient aux nains pour repousser "
 "les orques des régions situées à l’ouest des Montagnes du Bord du Monde. Par "
@@ -733,10 +709,23 @@ msgid ""
 "spell can be cast regardless of whether the Shaman can see the target or not."
 msgstr ""
 "Ce sort peut être lancé sur toute unité amie peau-verte (Orques, Gobelins, "
-"Orques Noirs, Gobelins sur Loup, Orques sur Sanglier, et tout autre type d’"
-"Orque ou de Gobelin, mais pas les Trolls, les Géants, les Ogres et les "
+"Orques Noirs, Gobelins sur Loup, Orques sur Sanglier, et tout autre type "
+"d’Orque ou de Gobelin, mais pas les Trolls, les Géants, les Ogres et les "
 "troupes n’étant pas des peaux-vertes) engagée au combat et à portée du "
 "chaman, qu’il puisse la voir ou non."
+
+#~ msgid ""
+#~ "If an Ogre unit can use its initiative to charge an enemy unit of humans "
+#~ "at the start of the Command phase then it must do so. This happens "
+#~ "automatically and their commander can do nothing about it. ‘Humans’ "
+#~ "encompasses all ‘men’ including Chaos Warriors and Marauders, but not "
+#~ "Dwarfs, Elves etc."
+#~ msgstr ""
+#~ "Si une unité d’ogres peut utiliser son initiative pour charger une unité "
+#~ "d’humains (littéralement humains… ce qui inclut les Guerriers et "
+#~ "Maraudeurs du Chaos, mais pas les Nains, les Elfes et autres humanoïdes) "
+#~ "au début de la phase d’Ordres, elle doit le faire, quels que soient les "
+#~ "désirs de leur commandant."
 
 #~ msgid ""
 #~ "The Wolf Rider’s range is restricted to 15cm.  Wolf Riders have 360° "
